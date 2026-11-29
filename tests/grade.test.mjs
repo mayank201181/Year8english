@@ -40,8 +40,8 @@ const allQas = [
   ...COMPREHENSIVE.qaPapers.flatMap((p) => p.questions),
 ];
 
-test('all 1,444 MCQs have 4 unique shuffle-safe options and valid answerIndex', () => {
-  assert.equal(allMcqs.length, 1444);
+test('all 2,084 MCQs have 4 unique shuffle-safe options and valid answerIndex', () => {
+  assert.equal(allMcqs.length, 2084);
   const shuffleUnsafe = /\b(all of the above|none of the above|both options|both a and b|neither a nor b)\b/i;
   for (const q of allMcqs) {
     assert.equal(q.options.length, 4, `${q.id} options length`);

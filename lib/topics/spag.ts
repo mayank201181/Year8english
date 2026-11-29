@@ -1,4 +1,5 @@
 import type { Topic } from "../types";
+import { spagExtraMcqPapers } from "./extra/spag-mcq56";
 
 export const spag: Topic = {
   id: "spag",
@@ -779,6 +780,7 @@ export const spag: Topic = {
           { id: "spg-mcq-p4-q20", question: "Which sentence is grammatically correct in formal English?", options: ["Neither the teacher nor the students was ready.", "Neither the teacher or the students were ready.", "Neither the teacher nor the students were ready.", "Neither the teacher nor the students is ready."], answerIndex: 2, hint: "With neither...nor, the verb agrees with the nearer subject.", explanation: "'Students' is nearer the verb and plural, so 'were' is correct, and 'neither' pairs with 'nor', not 'or'. The option ‘Neither the teacher or the students were ready.’ has the right verb but the wrong pairing.", guideRef: "tense-agreement-voice" },
         ],
       },
+      ...spagExtraMcqPapers,
     ],
     qaPapers: [
       {

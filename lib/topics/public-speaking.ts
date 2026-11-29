@@ -1,4 +1,5 @@
 import type { Topic } from "../types";
+import { publicSpeakingExtraMcqPapers } from "./extra/public-speaking-mcq56";
 
 // ---- Key texts (all public domain or original), reused in the guide, passages and papers ----
 
@@ -1819,6 +1820,7 @@ export const publicSpeaking: Topic = {
           },
         ],
       },
+      ...publicSpeakingExtraMcqPapers,
     ],
     qaPapers: [
       {

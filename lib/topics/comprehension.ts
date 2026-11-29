@@ -1,4 +1,5 @@
 import type { Topic, Passage, Paper, MCQ, QA } from "../types";
+import { comprehensionExtraMcqPapers } from "./extra/comprehension-mcq56";
 
 // ---------------------------------------------------------------------------
 // Passages (public-domain extracts quoted accurately, plus ORIGINAL texts)
@@ -2642,7 +2643,7 @@ export const comprehension: Topic = {
   },
 
   questionBank: {
-    mcqPapers: [mcqP1, mcqP2, mcqP3, mcqP4],
+    mcqPapers: [mcqP1, mcqP2, mcqP3, mcqP4, ...comprehensionExtraMcqPapers],
     qaPapers: [qaP1, qaP2, qaP3, qaP4],
   },
 };

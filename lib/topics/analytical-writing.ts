@@ -1,4 +1,5 @@
 import type { Topic } from "../types";
+import { analyticalWritingExtraMcqPapers } from "./extra/analytical-writing-mcq56";
 
 export const analyticalWriting: Topic = {
   id: "analytical-writing",
@@ -1884,6 +1885,7 @@ export const analyticalWriting: Topic = {
           },
         ],
       },
+      ...analyticalWritingExtraMcqPapers,
     ],
     qaPapers: [
       {

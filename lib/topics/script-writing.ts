@@ -1,4 +1,5 @@
 import type { Topic, Passage } from "../types";
+import { scriptWritingExtraMcqPapers } from "./extra/script-writing-mcq56";
 
 // ---- Shared passages (used in the guide, the "Read the texts" list and the papers) ----
 
@@ -1961,6 +1962,7 @@ export const scriptWriting: Topic = {
           },
         ],
       },
+      ...scriptWritingExtraMcqPapers,
     ],
     qaPapers: [
       {

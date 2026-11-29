@@ -1,4 +1,5 @@
 import type { Topic } from "../types";
+import { theNovelExtraMcqPapers } from "./extra/the-novel-mcq56";
 
 // Term 3: Reading the Novel. Public-domain extracts (Dickens d.1870, Stevenson d.1894,
 // Charlotte Brontë d.1855, Frances Hodgson Burnett d.1924) are printed in full; modern class
@@ -1819,6 +1820,7 @@ export const theNovel: Topic = {
           },
         ],
       },
+      ...theNovelExtraMcqPapers,
     ],
     qaPapers: [
       {

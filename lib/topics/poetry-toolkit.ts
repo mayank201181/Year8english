@@ -1,4 +1,5 @@
 import type { Topic } from "../types";
+import { poetryToolkitExtraMcqPapers } from "./extra/poetry-toolkit-mcq56";
 
 export const poetryToolkit: Topic = {
   id: "poetry-toolkit",
@@ -1769,6 +1770,7 @@ export const poetryToolkit: Topic = {
           },
         ],
       },
+      ...poetryToolkitExtraMcqPapers,
     ],
     qaPapers: [
       {

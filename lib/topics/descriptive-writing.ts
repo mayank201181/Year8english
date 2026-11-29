@@ -1,4 +1,5 @@
 import type { Topic } from "../types";
+import { descriptiveWritingExtraMcqPapers } from "./extra/descriptive-writing-mcq56";
 
 export const descriptiveWriting: Topic = {
   id: "descriptive-writing",
@@ -1887,6 +1888,7 @@ export const descriptiveWriting: Topic = {
           },
         ],
       },
+      ...descriptiveWritingExtraMcqPapers,
     ],
     qaPapers: [
       {

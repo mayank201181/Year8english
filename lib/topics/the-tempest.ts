@@ -1,4 +1,5 @@
 import type { Topic } from "../types";
+import { theTempestExtraMcqPapers } from "./extra/the-tempest-mcq56";
 
 // ---- Key extracts (Shakespeare: public domain) ----
 
@@ -1690,6 +1691,7 @@ export const theTempest: Topic = {
           },
         ],
       },
+      ...theTempestExtraMcqPapers,
     ],
     qaPapers: [
       {

@@ -1,4 +1,5 @@
 import type { Topic } from "../types";
+import { romeoAndJulietExtraMcqPapers } from "./extra/romeo-and-juliet-mcq56";
 
 export const romeoAndJuliet: Topic = {
   id: "romeo-and-juliet",
@@ -1744,6 +1745,7 @@ export const romeoAndJuliet: Topic = {
           },
         ],
       },
+      ...romeoAndJulietExtraMcqPapers,
     ],
 
     qaPapers: [

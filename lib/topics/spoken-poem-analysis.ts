@@ -1,4 +1,5 @@
 import type { Topic } from "../types";
+import { spokenPoemAnalysisExtraMcqPapers } from "./extra/spoken-poem-analysis-mcq56";
 
 export const spokenPoemAnalysis: Topic = {
   id: "spoken-poem-analysis",
@@ -1995,6 +1996,7 @@ export const spokenPoemAnalysis: Topic = {
           },
         ],
       },
+      ...spokenPoemAnalysisExtraMcqPapers,
     ],
     qaPapers: [
       {

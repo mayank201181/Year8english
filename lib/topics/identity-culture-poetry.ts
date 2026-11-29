@@ -1,4 +1,5 @@
 import type { Topic } from "../types";
+import { identityCulturePoetryExtraMcqPapers } from "./extra/identity-culture-poetry-mcq56";
 
 // ---------------------------------------------------------------------------
 // Texts. Public-domain poems are printed in full; the three Singapore poems are
@@ -2019,6 +2020,7 @@ export const identityCulturePoetry: Topic = {
           },
         ],
       },
+      ...identityCulturePoetryExtraMcqPapers,
     ],
     qaPapers: [
       {

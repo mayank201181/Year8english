@@ -1,4 +1,5 @@
 import type { Topic, MCQ, QA, Passage } from "../types";
+import { discursiveWritingExtraMcqPapers } from "./extra/discursive-writing-mcq56";
 
 // ---------------------------------------------------------------------------
 // Paper passages
@@ -2680,6 +2681,7 @@ export const discursiveWriting: Topic = {
       { id: "dis-mcq-p2", title: "MCQ Paper 2", questions: mcqP2 },
       { id: "dis-mcq-p3", title: "MCQ Paper 3", passage: zooEssay, questions: mcqP3 },
       { id: "dis-mcq-p4", title: "MCQ Paper 4", questions: mcqP4 },
+      ...discursiveWritingExtraMcqPapers,
     ],
     qaPapers: [
       { id: "dis-qa-p1", title: "Written Paper 1", questions: qaP1 },

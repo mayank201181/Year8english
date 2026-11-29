@@ -1,4 +1,5 @@
 import type { Topic } from "../types";
+import { poetryWritingExtraMcqPapers } from "./extra/poetry-writing-mcq56";
 
 // Writing Poetry & Commentary — Year 8 English, Term 2 (Identity and Culture).
 // All poems labelled "Original" were written for this app. Public-domain poems are
@@ -1805,6 +1806,7 @@ export const poetryWriting: Topic = {
           },
         ],
       },
+      ...poetryWritingExtraMcqPapers,
     ],
     qaPapers: [
       {
