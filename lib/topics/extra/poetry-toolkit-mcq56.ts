@@ -573,7 +573,7 @@ export const poetryToolkitExtraMcqPapers: Paper<MCQ>[] = [
       {
         id: "ptk-mcq-p6-q17",
         extract: "Under the void deck\nan old man folds his newspaper,\nunhurried, smiling,\nas if the storm were only\nan old friend, arriving late.\n(Monsoon, Four O'Clock)",
-        question: "In the opening stanza of 'Monsoon, Four O'Clock', the sky 'clenches like a fist' and aunties 'shout the laundry in'. How does this closing section shift the poem's mood?",
+        question: "In the opening stanza of 'Monsoon, Four O'Clock', the sky 'clenches like a fist' and aunties 'shout the laundry in'. How does the poem's closing section shift this mood?",
         options: [
           "From tense, threatening urgency to unhurried, affectionate calm",
           "From peaceful reflection to sudden panic as the rain floods the street",

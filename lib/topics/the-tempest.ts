@@ -1088,7 +1088,7 @@ export const theTempest: Topic = {
             ],
             answerIndex: 1,
             hint: "Look for gentle sounds rather than curses.",
-            explanation: "The 'sweet airs' speech (3.2) is soft, musical and tender. The other three are curses or threats, which support a very different view of Caliban.",
+            explanation: "The 'sweet airs' speech (3.2) is soft, musical and tender. The other three are curses or a gloating boast about attacking Miranda, which support a very different view of Caliban.",
             guideRef: "caliban",
           },
           {
@@ -1763,7 +1763,7 @@ export const theTempest: Topic = {
             question: "Summarise how Prospero and Miranda came to be on the island, and who helped them survive.",
             marks: 4,
             hint: "Four people or events: the usurper, his ally, the boat, the kind lord.",
-            modelAnswer: "Twelve years ago Prospero's brother Antonio seized his dukedom of Milan. He was helped by Alonso, King of Naples. Prospero and three-year-old Miranda were put out to sea in a rotten boat. The kind lord Gonzalo secretly gave them food, water, clothes and Prospero's books, so they survived and reached the island.",
+            modelAnswer: "Twelve years ago Prospero's brother Antonio seized his dukedom of Milan. He was helped by Alonso, King of Naples. Prospero and Miranda, who was not yet three years old, were put out to sea in a rotten boat. The kind lord Gonzalo secretly gave them food, water, clothes and Prospero's books, so they survived and reached the island.",
             markScheme: [
               { point: "Antonio usurped/seized the dukedom", keywords: ["antonio", "usurp", "seized", "took", "overthrew", "brother"] },
               { point: "Alonso helped Antonio", keywords: ["alonso", "naples", "king", "helped"] },
@@ -2019,7 +2019,7 @@ export const theTempest: Topic = {
             question: "Explain how this extract could support a postcolonial reading of The Tempest.",
             marks: 5,
             hint: "Think: original inhabitant, newcomer, exchange of knowledge, language, slavery, real history.",
-            modelAnswer: "Caliban claims the island as its original inhabitant, by inheritance from Sycorax. A newcomer arrives and at first is kind, but uses the islander's knowledge of 'The fresh springs, brine-pits' to survive and then takes the land. Prospero imposes his own language ('You taught me language'), which Caliban turns into a weapon. The native is then labelled a 'slave' and 'Filth' and imprisoned. This mirrors European colonisation of the Americas in Shakespeare's time, when settlers took inhabited lands and called the people 'savages'.",
+            modelAnswer: "Caliban claims the island as its original inhabitant, by inheritance from Sycorax. A newcomer arrives and at first is kind, but uses the islander's knowledge of 'The fresh springs, brine-pits' to survive and then takes the land. The newcomers impose their own language ('You taught me language'), which Caliban turns into a weapon. The native is then labelled a 'slave' and 'Filth' and imprisoned. This mirrors European colonisation of the Americas in Shakespeare's time, when settlers took inhabited lands and called the people 'savages'.",
             markScheme: [
               { point: "Caliban as original inhabitant/rightful owner", keywords: ["original", "inhabitant", "native", "inherit", "sycorax", "mine"] },
               { point: "Newcomer exploits shared knowledge and takes land", keywords: ["knowledge", "springs", "took", "taken", "exploit", "land"] },

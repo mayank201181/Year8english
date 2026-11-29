@@ -694,7 +694,7 @@ const mcqP3: Paper<MCQ> = {
       answerIndex: 2,
       hint: "Find the list after 'ten-year clean-up'.",
       explanation:
-        "The clean-up involved 'moving pig farms, relocating hawkers and dredging the riverbed'. The article says the otters returned by themselves; nothing suggests they were brought in.",
+        "The clean-up involved 'moving pig farms, relocating hawkers and dredging the riverbed'. The article says that once the fish returned, 'so did the otters'; nothing suggests they were brought in.",
       guideRef: "retrieval-inference",
     },
     {
@@ -892,7 +892,7 @@ const mcqP3: Paper<MCQ> = {
         "A date, an address and 'Dear Sir'",
       ],
       answerIndex: 1,
-      hint: "Look at the bold opening line and the sentence under it.",
+      hint: "Look at the capitalised opening line and the sentence under it.",
       explanation:
         "The capitalised headline, the attention-grabbing standfirst, facts mixed with opinion and 'you' are typical of a feature article. A date and 'Dear Sir' are features of a formal letter.",
       guideRef: "non-fiction-viewpoint",
@@ -1419,7 +1419,7 @@ const qaP1: Paper<QA> = {
       marks: 5,
       hint: "Find evidence of comedy AND evidence of menace, then weigh them.",
       modelAnswer:
-        "I largely agree, although the comedy is stronger than the fear. Dickens clearly wants us to laugh: the pun that rain 'came down handsomely' and Scrooge 'never did' is a joke at his expense, and the hyperbole that he 'iced his office in the dog-days' is absurd. The image of guide dogs dragging their owners 'into doorways' is almost slapstick. However, there is also menace: Scrooge is an 'old sinner', 'hard and sharp as flint', and the dogs call him an 'evil eye, dark master', which makes him sound almost devilish. Overall, the humour keeps Scrooge from being simply terrifying. He is a figure we mock as well as dislike, which makes his later change believable and entertaining.",
+        "I largely agree, although the comedy is stronger than the fear. Dickens clearly wants us to laugh: the pun that rain 'came down handsomely' and Scrooge 'never did' is a joke at his expense, and the hyperbole that he 'iced his office in the dog-days' is absurd. The image of guide dogs dragging their owners 'into doorways' is almost slapstick. However, there is also menace: Scrooge is an 'old sinner', 'hard and sharp as flint', and the dogs seem to say 'No eye at all is better than an evil eye, dark master!', which makes him sound almost devilish. Overall, the humour keeps Scrooge from being simply terrifying. He is a figure we mock as well as dislike, which makes his later change believable and entertaining.",
       markScheme: [
         { point: "Clear judgement on 'how far'", keywords: ["agree", "disagree", "largely", "partly", "to some extent", "overall"] },
         { point: "Evidence and explanation of humour", keywords: ["pun", "came down", "laugh", "comic", "humour", "funny", "dog-days"] },
@@ -1535,7 +1535,7 @@ const qaP2: Paper<QA> = {
       marks: 4,
       hint: "Look at 'stretched away ... into shadow', the list of objects, the gecko, and the traffic.",
       modelAnswer:
-        "The room 'stretched away from him into shadow', which makes the shop seem long, dark and lifeless, as if Daniel faces a void. The list 'the wooden counter, the empty glass jars, the calendar still turned to March' moves from object to object as his eyes adjust, and the adjectives 'empty' and 'still' show a place frozen in time. The onomatopoeic 'A gecko clicked' emphasises the silence, because a tiny sound is all there is. Finally, the traffic 'went on as if nothing had happened', a contrast suggesting the outside world is indifferent to Daniel's private loss.",
+        "The room 'stretched away from him into shadow', which makes the shop seem long, dark and lifeless, as if Daniel faces a void. The list 'the wooden counter, the empty glass jars, the calendar still turned to March' moves from object to object as his eyes adjust, and the words 'empty' and 'still' show a place frozen in time. The onomatopoeic 'A gecko clicked' emphasises the silence, because a tiny sound is all there is. Finally, the traffic 'went on as if nothing had happened', a contrast suggesting the outside world is indifferent to Daniel's private loss.",
       markScheme: [
         { point: "'stretched ... into shadow': long, dark, lifeless", keywords: ["shadow", "stretched", "dark", "lifeless", "void", "gloom"] },
         { point: "List of objects / 'empty', 'still': frozen in time", keywords: ["list", "empty", "still turned", "frozen", "calendar", "jars"] },
@@ -2038,7 +2038,7 @@ const qaP4: Paper<QA> = {
       marks: 5,
       hint: "Is it an advert? Look for both appealing and unappealing details, and the reflective ending.",
       modelAnswer:
-        "I only partly agree. Some details are certainly appealing: the vivid wildlife at Chek Jawa and the humorous characters make the island sound charming, and readers may want to go. However, the writer also includes honest, unglamorous details ('battered mountain bikes', 'sweat running into my eyes'), which an advert would leave out. The ending is not a call to action like 'Go now!', but a quiet personal reflection on preferring nature to the city. So I think the main purpose is to entertain and to share a personal experience that makes readers think about modern city life; persuading them to visit is only a side effect.",
+        "I only partly agree. Some details are certainly appealing: the vivid wildlife at Chek Jawa and the humorous characters make the island sound charming, and readers may want to go. However, the writer also includes honest, unglamorous details ('battered mountain bikes', 'the sweat is running into my eyes'), which an advert would leave out. The ending is not a call to action like 'Go now!', but a quiet personal reflection on preferring nature to the city. So I think the main purpose is to entertain and to share a personal experience that makes readers think about modern city life; persuading them to visit is only a side effect.",
       markScheme: [
         { point: "Clear judgement", keywords: ["agree", "disagree", "partly", "to some extent", "largely", "only partly"] },
         { point: "Evidence of persuasive / appealing details", keywords: ["appealing", "charming", "wildlife", "chek jawa", "want to go", "attractive"] },

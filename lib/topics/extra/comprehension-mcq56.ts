@@ -420,7 +420,7 @@ export const comprehensionExtraMcqPapers: Paper<MCQ>[] = [
         options: [
           "He is new, shown in: \"It was not because he was long used to it. He was a newcomer in the land, a chechaquo, and this was his first winter.\"",
           "He must be a seasoned polar veteran, although no line in the passage explicitly states his background or journeys.",
-          "Calling him 'a chechaquo' on 'his first winter' implies his lack of local experience blinds him to the Yukon's real danger.",
+          "Calling him 'a chechaquo' in 'his first winter' implies his lack of local experience blinds him to the Yukon's real danger.",
           "Because London calls the trail 'little-travelled', we should copy out the whole opening paragraph without explaining clues.",
         ],
         answerIndex: 2,

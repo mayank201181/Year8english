@@ -1321,7 +1321,7 @@ export const poetryWriting: Topic = {
             ],
             answerIndex: 1,
             hint: "What does the train do — and what does the reader do at the line break?",
-            explanation: "The enjambment makes the reader halt, mirroring the train stopping 'unwontedly' (unusually). The train has stopped, so 'moving very fast' is the opposite of the effect.",
+            explanation: "The sentence runs on over the line break, so 'Unwontedly' is held back for a beat and then stopped dead by the full stop after it, which mirrors the train stopping 'unwontedly' (unusually). The train has stopped, so 'moving very fast' is the opposite of the effect.",
             guideRef: "line-breaks",
           },
           {
@@ -1651,7 +1651,7 @@ export const poetryWriting: Topic = {
             ],
             answerIndex: 2,
             hint: "Look for a judgement, a reason, a weakness AND a specific fix.",
-            explanation: "The option ‘The ending works because the drawer image returns from stanza two,…’ makes a balanced judgement with evidence, identifies a specific weakness and proposes a concrete improvement. Claiming perfection ‘I think my poem is perfect and I would not change anything.’ shows no critical awareness, and the option ‘Some parts are good and some parts…’ is too vague to earn credit.",
+            explanation: "The option ‘The ending works because the drawer image returns from stanza two,…’ makes a balanced judgement with evidence, identifies a specific weakness and proposes a concrete improvement. Claiming perfection (the option ‘I think my poem is perfect and I would not change anything.’) shows no critical awareness, and the option ‘Some parts are good and some parts…’ is too vague to earn credit.",
             guideRef: "writing-commentary",
           },
           {
@@ -1665,7 +1665,7 @@ export const poetryWriting: Topic = {
             ],
             answerIndex: 1,
             hint: "Technique-spotting alone earns little.",
-            explanation: "Naming a technique earns very little; marks come from quoting it and explaining its effect and purpose. Listing more techniques ‘A longer list of other techniques used’ would add breadth but still no depth.",
+            explanation: "Naming a technique earns very little; marks come from quoting it and explaining its effect and purpose. Listing more techniques (the option ‘A longer list of other techniques used’) would add breadth but still no depth.",
             guideRef: "writing-commentary",
           },
           {
@@ -1693,7 +1693,7 @@ export const poetryWriting: Topic = {
             ],
             answerIndex: 2,
             hint: "Raw material first, polishing last.",
-            explanation: "Ideas come first, then a free draft, then shaping, cutting and sharpening. Choosing rhymes before a subject ‘Choose a rhyme scheme → find rhyming words → think of a subject’ is a recipe for forced rhyme.",
+            explanation: "Ideas come first, then a free draft, then shaping, cutting and sharpening. Choosing rhymes before a subject (the option ‘Choose a rhyme scheme → find rhyming words → think of a subject’) is a recipe for forced rhyme.",
             guideRef: "drafting-redrafting",
           },
           {
@@ -1801,7 +1801,7 @@ export const poetryWriting: Topic = {
             ],
             answerIndex: 2,
             hint: "Look for a decision that keeps a benefit AND fixes the problem — with a reason.",
-            explanation: "The option ‘'I switched to half-rhymes such as 'stone / gone', which kept a…’ identifies the problem, chooses a precise solution (half-rhyme), gives an example and explains the effect: sound is kept, meaning is freed. Removing every rhyming line ‘'I removed every line that rhymed.'’ is drastic and unexplained.",
+            explanation: "The option ‘'I switched to half-rhymes such as 'stone / gone', which kept a…’ identifies the problem, chooses a precise solution (half-rhyme), gives an example and explains the effect: sound is kept, meaning is freed. Removing every rhyming line (the option ‘'I removed every line that rhymed.'’) is drastic and unexplained.",
             guideRef: "drafting-redrafting",
           },
         ],

@@ -1125,7 +1125,7 @@ export const hamlet: Topic = {
             question: "Which item in Hamlet's list of life's injustices refers to the legal system?",
             options: ["the law's delay", "the pangs of despised love", "the proud man's contumely", "the whips and scorns of time"],
             answerIndex: 0,
-            hint: "Which phrase mentions courts directly?",
+            hint: "Which phrase mentions the law directly?",
             explanation:
               "'The law's delay' complains that justice is slow, which is ironic in a play about Hamlet's own slow justice. 'The proud man's contumely' is about arrogant insults, not law.",
             guideRef: "to-be-or-not-to-be",
@@ -1142,7 +1142,7 @@ export const hamlet: Topic = {
           },
           {
             id: "ham-mcq-p2-q16",
-            question: "How does the speech end?",
+            question: "What happens immediately after the lines printed in this extract?",
             options: [
               "Hamlet draws his sword",
               "Hamlet notices Ophelia: 'Soft you now! / The fair Ophelia!'",
@@ -1876,7 +1876,7 @@ export const hamlet: Topic = {
             modelAnswer:
               "Shakespeare uses a list of four negative adjectives, 'weary, stale, flat and unprofitable', to show how completely Hamlet has lost interest in life. 'Stale' and 'flat' suggest food or drink that has gone off, so the world now tastes lifeless to him, while 'unprofitable' suggests nothing is worth the effort. The slow rhythm of the list, with each word heavier than the last, mirrors his exhaustion and depression.",
             markScheme: [
-              { point: "Identifies the list of adjectives / listing", keywords: ["list", "adjectives", "four", "tricolon", "listing", "accumulat"] },
+              { point: "Identifies the list of adjectives / listing", keywords: ["list", "adjectives", "four", "listing", "accumulat"] },
               { point: "Explains connotations of stale / flat / unprofitable", keywords: ["stale", "flat", "food", "drink", "gone off", "lifeless", "pointless", "worthless"] },
               { point: "Links to despair / loss of interest / rhythm", keywords: ["depress", "despair", "bored", "no interest", "exhaust", "tired", "slow", "rhythm"] },
             ],
@@ -2268,7 +2268,7 @@ export const hamlet: Topic = {
             marks: 3,
             hint: "Compare what Yorick's lips and face used to do with what the skull looks like now.",
             modelAnswer:
-              "Shakespeare contrasts the lively Yorick of the past with the bare skull of the present. Hamlet remembers 'flashes of merriment, that were wont to set the table on a roar', where 'flashes' suggests bright, sudden energy and 'roar' a whole room laughing. Then 'and now' turns to the skull's 'grinning', a grim joke because a skull has no lips and always appears to grin. The contrast shows how death strips away everything that made a person who they were, and it horrifies Hamlet: 'my gorge rises at it'.",
+              "Shakespeare contrasts the lively Yorick of the past with the bare skull of the present. Hamlet remembers 'flashes of merriment, that were wont to set the table on a roar', where 'flashes' suggests bright, sudden energy and 'roar' a whole room laughing. Then 'Not one now, to mock your own grinning?' turns to the skull itself, a grim joke because a skull has no lips and always appears to grin. The contrast shows how death strips away everything that made a person who they were, and it horrifies Hamlet: 'my gorge rises at it'.",
             markScheme: [
               { point: "Identifies past vs present contrast", keywords: ["contrast", "past", "present", "used to", "now", "before", "juxtapos"] },
               { point: "Analyses a specific word (flashes / roar / grinning / lips)", keywords: ["flashes", "roar", "grinning", "lips", "merriment", "chap-fallen", "gibes"] },
@@ -2489,10 +2489,10 @@ export const hamlet: Topic = {
             marks: 3,
             hint: "Notice the sounds, and think of a cockerel crowing over a beaten rival.",
             modelAnswer:
-              "The alliteration of 'potent poison' uses heavy plosive 'p' sounds that suggest the force of the poison hitting him. The verb 'o'er-crows' personifies the poison as a victorious cockerel crowing over a defeated rival, suggesting it triumphs over his 'spirit'. This links to the poison imagery that has run through the play since his father was poisoned: the corruption Claudius began finally overcomes Hamlet too.",
+              "The alliteration of 'potent poison' uses heavy plosive 'p' sounds that suggest the force of the poison hitting him. The verb 'o'er-crows' is a metaphor that presents the poison as a victorious cockerel crowing over a defeated rival, suggesting it triumphs over his 'spirit'. This links to the poison imagery that has run through the play since his father was poisoned: the corruption Claudius began finally overcomes Hamlet too.",
             markScheme: [
               { point: "Alliteration / plosive sounds of 'potent poison'", keywords: ["alliteration", "plosive", "potent poison", "p sound", "harsh sound"] },
-              { point: "'O'er-crows' as personification / triumph / cockerel", keywords: ["crow", "cockerel", "personif", "triumph", "victor", "overpower", "defeat"] },
+              { point: "'O'er-crows' as metaphor / triumph / cockerel", keywords: ["crow", "cockerel", "metaphor", "triumph", "victor", "overpower", "defeat"] },
               { point: "Link to poison imagery across the play", keywords: ["poison", "father", "ear", "claudius", "imagery", "corruption", "throughout"] },
             ],
             commonError: "Not knowing 'o'er-crows' and skipping it. Use the glossary: it is the most interesting word in the line.",

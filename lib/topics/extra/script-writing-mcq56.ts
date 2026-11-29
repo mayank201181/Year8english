@@ -512,7 +512,7 @@ export const scriptWritingExtraMcqPapers: Paper<MCQ>[] = [
       },
       {
         id: "scr-mcq-p6-q13",
-        question: "A student writes a missing scene set in Act 4 of 'Hamlet' in which Ophelia confronts Polonius face to face after Hamlet has returned from England. Why does this adaptation lose marks?",
+        question: "A student writes a missing scene set in Act 4 of 'Hamlet' in which Ophelia confronts Polonius face to face after Hamlet has been sent to England. Why does this adaptation lose marks?",
         options: [
           "Because missing scenes are not allowed to centre on sidelined female voices",
           "Because school adaptations must always move the setting into modern times",

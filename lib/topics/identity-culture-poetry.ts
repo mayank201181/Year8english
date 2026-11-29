@@ -1196,7 +1196,7 @@ export const identityCulturePoetry: Topic = {
             answerIndex: 1,
             hint: "Stanza 1: displayed … brocade … jade.",
             explanation:
-              "Lines 2, 4 and 6 rhyme (displayed/brocade/jade; rice/spice/dice), while lines 1, 3 and 5 do not. This steady, chiming rhyme on alternate lines helps give the poem its song-like feel. Couplets (the option ‘Lines 1 and 2, 3 and 4, 5 and 6’) would need neighbouring lines to rhyme.",
+              "Lines 2, 4 and 6 rhyme (displayed/brocade/jade; rice/spice/dice), while lines 1, 3 and 5 usually do not (stanza four’s ‘musicians/magicians’ is an extra rhyme). This steady, chiming rhyme on alternate lines helps give the poem its song-like feel. Couplets (the option ‘Lines 1 and 2, 3 and 4, 5 and 6’) would need neighbouring lines to rhyme.",
             guideRef: "form-voice",
           },
           {
@@ -1227,7 +1227,7 @@ export const identityCulturePoetry: Topic = {
           },
           {
             id: "idc-mcq-p2-q08",
-            question: "Naidu published this poem in 1912, when India was ruled by Britain, and she was a leader in the independence movement. How might this context shape a reading of the poem?",
+            question: "Naidu published this poem in 1912, when India was ruled by Britain; she went on to become a leader of the independence movement. How might this context shape a reading of the poem?",
             options: [
               "The poem is secretly an attack on Indian traders.",
               "The poem praises British goods sold in Indian markets.",
@@ -1359,7 +1359,7 @@ export const identityCulturePoetry: Topic = {
           {
             id: "idc-mcq-p2-q17",
             extract:
-              "From ‘Hawker Centre, 7 p.m.’: Uncle’s wok roars up in orange flame, / auntie calls ‘Kopitiam—come, sit, sit!’ ... Tamil, Hokkien, Malay, Mandarin, / Singlish stitching every table in.",
+              "From ‘Hawker Centre, 7 p.m.’: “Uncle, one kopi-O kosong, can?” / “Can, can. You sit first, I bring.” ... Hokkien, Malay, Tamil, English, / stirred in one pot",
             question: "Which is the best SIMILARITY between ‘In the Bazaars of Hyderabad’ and the original poem ‘Hawker Centre, 7 p.m.’?",
             options: [
               "Both are written entirely in Singlish.",
@@ -1370,7 +1370,7 @@ export const identityCulturePoetry: Topic = {
             answerIndex: 1,
             hint: "Think about setting and attitude.",
             explanation:
-              "Both poems use a lively public space — a bazaar, a hawker centre — to celebrate a culture with pride. The option ‘Both are written entirely in Singlish.’ is wrong because Naidu writes in formal Standard English and even the hawker poem only uses Singlish in its dialogue.",
+              "Both poems use a lively public space — a bazaar, a hawker centre — to celebrate a culture with pride. The option ‘Both are written entirely in Singlish.’ is wrong because Naidu writes in formal Standard English and even the hawker poem is mostly in Standard English, with Singlish mainly in its dialogue.",
             guideRef: "comparing-poems",
           },
           {
@@ -1475,7 +1475,7 @@ export const identityCulturePoetry: Topic = {
             answerIndex: 3,
             hint: "Read it with the line before: ‘whose flame / Is…’",
             explanation:
-              "The flame IS ‘the imprisoned lightning’ — a metaphor (the torch was electrically lit) suggesting enormous power held under gentle control. The storm option reads the image literally.",
+              "The flame IS ‘the imprisoned lightning’ — a metaphor (lightning tamed, perhaps hinting at the new electric light) suggesting enormous power held under gentle control. The storm option reads the image literally.",
             guideRef: "connotation-zoom",
           },
           {
@@ -1604,7 +1604,7 @@ export const identityCulturePoetry: Topic = {
           },
           {
             id: "idc-mcq-p3-q13",
-            question: "Grace Nichols’s ‘Hurricane Hits England’ ends with the line ‘the earth is the earth is the earth’. What does this repetition suggest?",
+            question: "Grace Nichols’s ‘Hurricane Hits England’ ends with the words ‘the earth is the earth is the earth’. What does this repetition suggest?",
             options: [
               "The speaker is confused and repeating herself.",
               "The speaker realises she can belong anywhere, because the whole earth is one home.",
@@ -1660,7 +1660,7 @@ export const identityCulturePoetry: Topic = {
           },
           {
             id: "idc-mcq-p3-q17",
-            question: "In the final line of Tagore’s poem, who is addressed as ‘my Father’?",
+            question: "Tagore’s poem ends: ‘Where the mind is led forward by thee into ever-widening thought and action— / Into that heaven of freedom, my Father, let my country awake.’ Who is addressed as ‘my Father’?",
             options: ["The British king", "God", "Tagore’s own father", "The reader"],
             answerIndex: 1,
             hint: "Earlier the mind is ‘led forward by thee’. The poem comes from a collection of ‘song offerings’.",
@@ -1670,7 +1670,7 @@ export const identityCulturePoetry: Topic = {
           },
           {
             id: "idc-mcq-p3-q18",
-            question: "Tagore’s whole poem is a single sentence. What is the main effect?",
+            question: "Tagore’s whole poem is a single sentence: seven clauses beginning ‘Where…’, starting with ‘Where the mind is without fear and the head is held high;’, lead up to the final line, ‘Into that heaven of freedom, my Father, let my country awake.’ What is the main effect?",
             options: [
               "It builds a long chain of hopes that reaches its main verb only in the final prayer, giving the ending great force.",
               "It makes the poem confusing and impossible to follow.",
@@ -1960,7 +1960,7 @@ export const identityCulturePoetry: Topic = {
           },
           {
             id: "idc-mcq-p4-q17",
-            question: "What is the main effect of Dickinson’s many dashes in ‘I’m Nobody! Who are you?’?",
+            question: "Dickinson’s poem begins ‘I’m Nobody! Who are you? / Are you – Nobody – too?’ and later says ‘How dreary – to be – Somebody! / How public – like a Frog – / To tell one’s name – the livelong June – / To an admiring Bog!’ What is the main effect of her many dashes?",
             options: [
               "They show the poem is unfinished.",
               "They replace all the rhymes.",
@@ -1990,7 +1990,7 @@ export const identityCulturePoetry: Topic = {
           },
           {
             id: "idc-mcq-p4-q19",
-            question: "CHALLENGE: The poem’s dialogue is in Singlish, but its narration is in Standard English. What is the best explanation of this choice?",
+            question: "CHALLENGE: The poem’s dialogue is in Singlish, but most of its narration is in Standard English. What is the best explanation of this choice?",
             options: [
               "The poet could not decide which language to use.",
               "Standard English is used to show the narration is more important than the dialogue.",
@@ -2000,7 +2000,7 @@ export const identityCulturePoetry: Topic = {
             answerIndex: 3,
             hint: "If the speaker can do both, what does that prove to the cousin?",
             explanation:
-              "Because the speaker clearly commands Standard English, her use of Singlish is a deliberate expression of belonging — which defeats the ‘broken English’ insult. The option ‘Standard English is used to show the narration is more important…’ is tempting but the poem treats Singlish as precious, not as less important.",
+              "Because the speaker clearly commands Standard English, the speaker’s use of Singlish is a deliberate expression of belonging — which defeats the ‘broken English’ insult. The option ‘Standard English is used to show the narration is more important…’ is tempting but the poem treats Singlish as precious, not as less important.",
             guideRef: "language-identity",
           },
           {
@@ -2261,7 +2261,7 @@ export const identityCulturePoetry: Topic = {
             marks: 3,
             hint: "What is the kolam designed to do? What happens to the speaker straight after?",
             modelAnswer:
-              "The kolam’s looping lines are drawn ‘so that nothing gets lost’, presenting the grandmother’s tradition as something that holds things together. The very next stanza opens ‘But I get lost’, repeating the word to create a sharp contrast: the tradition keeps everything safe except the grandchild, who cannot follow her stories. The short sentence and the stanza break emphasise the speaker’s sense of disconnection from her heritage.",
+              "The kolam’s looping lines are drawn ‘so that nothing gets lost’, presenting the grandmother’s tradition as something that holds things together. The very next stanza opens ‘But I get lost’, repeating the word to create a sharp contrast: the tradition keeps everything safe except the grandchild, who cannot follow her stories. The short sentence and the stanza break emphasise the speaker’s sense of disconnection from their heritage.",
             markScheme: [
               { point: "Explains the kolam as protecting/holding things together", keywords: ["kolam", "nothing gets lost", "protect", "hold together", "safe", "tradition"] },
               { point: "Identifies the contrast created by repeating ‘lost’", keywords: ["contrast", "repetition", "repeated", "but i get lost", "irony", "ironic"] },
@@ -2273,11 +2273,11 @@ export const identityCulturePoetry: Topic = {
           {
             id: "idc-qa-p2-q04",
             extract: "past the last bus stop of words I know,\ninto a village I have only seen\nin a photograph with a folded corner.",
-            question: "Analyse how these lines present the speaker’s distance from her grandmother’s past.",
+            question: "Analyse how these lines present the speaker’s distance from their grandmother’s past.",
             marks: 3,
             hint: "Think about the bus-route metaphor and the details of the photograph.",
             modelAnswer:
-              "The metaphor ‘the last bus stop of words I know’ presents vocabulary as a bus route: the grandmother’s stories travel beyond where the speaker’s Tamil can take her, so she is left behind. The village is only known through ‘a photograph’, a second-hand, frozen image, and the ‘folded corner’ suggests it is old, much-handled and slightly damaged — like the speaker’s fading link to that past. Together these images show that her heritage feels real but out of reach.",
+              "The metaphor ‘the last bus stop of words I know’ presents vocabulary as a bus route: the grandmother’s stories travel beyond where the speaker’s Tamil can take her, so the speaker is left behind. The village is only known through ‘a photograph’, a second-hand, frozen image, and the ‘folded corner’ suggests it is old, much-handled and slightly damaged — like the speaker’s fading link to that past. Together these images show that their heritage feels real but out of reach.",
             markScheme: [
               { point: "Analyses the bus-stop metaphor (vocabulary as a route that ends)", keywords: ["bus stop", "metaphor", "route", "journey", "left behind", "limit", "vocabulary"] },
               { point: "Analyses the photograph as second-hand / distant knowledge", keywords: ["photograph", "only seen", "second-hand", "picture", "never visited", "image"] },
@@ -2293,7 +2293,7 @@ export const identityCulturePoetry: Topic = {
             marks: 3,
             hint: "Look at the length of the first sentences, then the simile.",
             modelAnswer:
-              "The short sentences ‘I nod. I smile.’ suggest polite, automatic responses, as if the speaker is pretending to understand. The simile ‘like rain / caught in cupped hands’ shows she is trying hard to hold on to the language, but ‘most of it running through’ suggests most of the meaning slips away however hard she tries. The image is gentle and sad rather than angry, showing longing rather than rejection of her heritage.",
+              "The short sentences ‘I nod. I smile.’ suggest polite, automatic responses, as if the speaker is pretending to understand. The simile ‘like rain / caught in cupped hands’ shows the speaker is trying hard to hold on to the language, but ‘most of it running through’ suggests most of the meaning slips away however hard they try. The image is gentle and sad rather than angry, showing longing rather than rejection of their heritage.",
             markScheme: [
               { point: "Comments on short sentences (polite, automatic, pretending)", keywords: ["short sentence", "short sentences", "pretend", "polite", "automatic", "fake", "nod"] },
               { point: "Identifies and explains the simile (rain in cupped hands)", keywords: ["simile", "rain", "cupped hands", "hold on", "trying"] },
@@ -2309,9 +2309,9 @@ export const identityCulturePoetry: Topic = {
             marks: 4,
             hint: "What does the speaker do for the first time? What does the simile reveal?",
             modelAnswer:
-              "This stanza is the turning point because, for the first time, the speaker speaks Tamil instead of English. The adverbs ‘slowly, badly’ show it is difficult and imperfect, which makes the effort more touching. Her question, ‘are you tired?’, shows care for her grandmother. The simile ‘her face opened like a door’ shows the grandmother’s joy, and the twist that the speaker ‘had not known’ it ‘was shut’ reveals that there had been a hidden barrier between them all along — one that a single sentence in the mother tongue can open.",
+              "This stanza is the turning point because, for the first time, the speaker speaks Tamil instead of English. The adverbs ‘slowly, badly’ show it is difficult and imperfect, which makes the effort more touching. The speaker’s question, ‘are you tired?’, shows care for her grandmother. The simile ‘her face opened like a door’ shows the grandmother’s joy, and the twist that the speaker ‘had not known’ it ‘was shut’ reveals that there had been a hidden barrier between them all along — one that a single sentence in the mother tongue can open.",
             markScheme: [
-              { point: "Identifies the change: speaker speaks Tamil/her grandmother’s language for the first time", keywords: ["first time", "her own language", "speaks tamil", "in tamil", "turning point", "change"] },
+              { point: "Identifies the change: speaker speaks Tamil/their grandmother’s language for the first time", keywords: ["first time", "her own language", "speaks tamil", "in tamil", "turning point", "change"] },
               { point: "Comments on ‘slowly, badly’ (effort, imperfect)", keywords: ["slowly", "badly", "effort", "imperfect", "difficult", "tries"] },
               { point: "Analyses the door simile (opening, joy, welcome)", keywords: ["door", "simile", "opened", "joy", "welcome", "happy"] },
               { point: "Explains the hidden barrier (‘had not known was shut’)", keywords: ["shut", "hidden", "barrier", "had not known", "closed", "did not realise"] },
@@ -2326,7 +2326,7 @@ export const identityCulturePoetry: Topic = {
             marks: 4,
             hint: "Why a bangle? Why ‘given me years ago’? Why ‘finally’?",
             modelAnswer:
-              "The simile compares the speaker’s ‘clumsy sentence’ to a bangle, so language becomes a precious piece of jewellery that can be worn. The idea that it was ‘given me years ago’ suggests heritage is a gift already offered by her grandmother, waiting to be accepted. ‘Finally put it on’ implies the speaker has at last chosen to wear her heritage, and the grandmother holding her ‘wrist’ is a tender, physical gesture of approval. The ending suggests heritage does not need to be perfect to be meaningful — even a clumsy attempt is treasured.",
+              "The simile compares the speaker’s ‘clumsy sentence’ to a bangle, so language becomes a precious piece of jewellery that can be worn. The idea that it was ‘given me years ago’ suggests heritage is a gift already offered by her grandmother, waiting to be accepted. ‘Finally put it on’ implies the speaker has at last chosen to wear their heritage, and the grandmother holding the speaker’s ‘wrist’ is a tender, physical gesture of approval. The ending suggests heritage does not need to be perfect to be meaningful — even a clumsy attempt is treasured.",
             markScheme: [
               { point: "Identifies the bangle simile/comparison of language to jewellery", keywords: ["bangle", "simile", "jewellery", "jewelry", "comparison"] },
               { point: "Explains heritage as a gift passed down (given years ago)", keywords: ["gift", "given", "passed down", "inherit", "years ago", "heirloom"] },
@@ -2342,7 +2342,7 @@ export const identityCulturePoetry: Topic = {
             marks: 3,
             hint: "Track three moments: the opening, the middle stanzas, and the ending.",
             modelAnswer:
-              "At the beginning, the speaker only answers in English, so the two languages are like rivers that ‘never quite agree to meet’. In the middle she feels lost, catching only ‘one word in five’. By the end she has tried to speak Tamil herself, and her grandmother’s delight shows the gap can be crossed: the poem moves from separation and frustration to connection and acceptance.",
+              "At the beginning, the speaker only answers in English, so the two languages are like rivers that ‘never quite agree to meet’. In the middle the speaker feels lost, catching only ‘one word in five’. By the end the speaker has tried to speak Tamil, and the grandmother’s delight shows the gap can be crossed: the poem moves from separation and frustration to connection and acceptance.",
             markScheme: [
               { point: "Beginning: separation — answers in English / rivers never meet", keywords: ["beginning", "start", "english", "never meet", "separate", "rivers"] },
               { point: "Middle: lost, understands little (one word in five)", keywords: ["middle", "lost", "one word in five", "struggle", "does not understand", "frustrat"] },
@@ -2357,7 +2357,7 @@ export const identityCulturePoetry: Topic = {
             marks: 4,
             hint: "Bhatt uses a plant metaphor and fears the tongue will ‘rot’; the Paati poem uses rivers, rain and a bangle.",
             modelAnswer:
-              "Both poems explore the fear of losing a heritage language, and both end hopefully. Bhatt presents the loss in violent, bodily terms: the mother tongue might ‘rot and die’, and it regrows as ‘a stump of a shoot’ that ‘blossoms out of my mouth’. In contrast, ‘In Paati’s Language’ presents the loss more gently, through images of rain ‘running through’ cupped hands. Another difference is how the language returns: in Bhatt’s poem it grows back by itself while she dreams, whereas the speaker in ‘In Paati’s Language’ has to make a deliberate, clumsy effort, rewarded by her grandmother’s joy.",
+              "Both poems explore the fear of losing a heritage language, and both end hopefully. Bhatt presents the loss in violent, bodily terms: the mother tongue might ‘rot and die’, and it regrows as ‘a stump of a shoot’ that ‘blossoms out of my mouth’. In contrast, ‘In Paati’s Language’ presents the loss more gently, through images of rain ‘running through’ cupped hands. Another difference is how the language returns: in Bhatt’s poem it grows back by itself while she dreams, whereas the speaker in ‘In Paati’s Language’ has to make a deliberate, clumsy effort, rewarded by their grandmother’s joy.",
             markScheme: [
               { point: "Shared idea: fear of losing heritage language / hopeful endings", keywords: ["both", "fear", "loss", "losing", "similarly", "hopeful"] },
               { point: "Bhatt evidence and analysis (rot, stump, blossoms, plant metaphor)", keywords: ["rot", "stump", "shoot", "blossom", "plant", "die"] },

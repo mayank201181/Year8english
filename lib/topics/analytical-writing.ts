@@ -731,7 +731,7 @@ export const analyticalWriting: Topic = {
             answerIndex: 1,
             hint: "Think of the pundit, not the fan.",
             explanation:
-              "Analysis explains HOW a writer creates meaning and WHY. Listing techniques ‘Listing as many techniques as you can find in the extract’ is tempting, but without explaining effects it is only feature spotting.",
+              "Analysis explains HOW a writer creates meaning and WHY. Listing techniques (the option ‘Listing as many techniques as you can find in the extract’) is tempting, but without explaining effects it is only feature spotting.",
             guideRef: "analysis-not-retelling",
           },
           {
@@ -757,7 +757,7 @@ export const analyticalWriting: Topic = {
             answerIndex: 0,
             hint: "Where do you earn most of the marks?",
             explanation:
-              "The Explain section is where you analyse methods and effects, so it should be the longest. Evidence ‘Evidence’ is tempting, but long quotations leave less room for analysis.",
+              "The Explain section is where you analyse methods and effects, so it should be the longest. The option ‘Evidence’ is tempting, but long quotations leave less room for analysis.",
             guideRef: "peel-petal",
           },
           {
@@ -772,7 +772,7 @@ export const analyticalWriting: Topic = {
             answerIndex: 2,
             hint: "It is like the topic sentence of the paragraph.",
             explanation:
-              "The Point is a clear, arguable claim that answers the question. Summarising the scene ‘To summarise what happens in the scene’ is tempting, but that is retelling, not a point.",
+              "The Point is a clear, arguable claim that answers the question. Summarising the scene (the option ‘To summarise what happens in the scene’) is tempting, but that is retelling, not a point.",
             guideRef: "peel-petal",
           },
           {
@@ -798,7 +798,7 @@ export const analyticalWriting: Topic = {
             answerIndex: 3,
             hint: "Look for a comparison word.",
             explanation:
-              "It compares Scrooge to flint using 'as', so it is a simile. Metaphor ‘Metaphor’ is the tempting wrong answer: a metaphor would say Scrooge IS flint, without 'like' or 'as'.",
+              "It compares Scrooge to flint using 'as', so it is a simile. The option ‘Metaphor’ is the tempting wrong answer: a metaphor would say Scrooge IS flint, without 'like' or 'as'.",
             guideRef: "terminology-and-verbs",
           },
           {
@@ -808,7 +808,7 @@ export const analyticalWriting: Topic = {
             answerIndex: 0,
             hint: "Does he say she is LIKE the sun, or that she IS the sun?",
             explanation:
-              "Saying Juliet IS the sun is a metaphor. Simile ‘a simile’ is tempting, but a simile needs 'like' or 'as'.",
+              "Saying Juliet IS the sun is a metaphor. The option ‘a simile’ is tempting, but a simile needs 'like' or 'as'.",
             guideRef: "terminology-and-verbs",
           },
           {
@@ -833,7 +833,7 @@ export const analyticalWriting: Topic = {
             answerIndex: 3,
             hint: "The word hints at something rather than stating it outright.",
             explanation:
-              "'Implies' fits because 'cold' hints at mercilessness without stating it. 'Proves' ‘proves’ is tempting because it sounds confident, but a single word cannot prove an interpretation; it suggests one.",
+              "'Implies' fits because 'cold' hints at mercilessness without stating it. The option ‘proves’ is tempting because it sounds confident, but a single word cannot prove an interpretation; it suggests one.",
             guideRef: "terminology-and-verbs",
           },
           {
@@ -858,7 +858,7 @@ export const analyticalWriting: Topic = {
             answerIndex: 0,
             hint: "Which word opens up a second possible meaning?",
             explanation:
-              "'Alternatively' introduces a different reading. 'For example' ‘For example,’ is tempting because it is a useful phrase, but it introduces evidence, not a new interpretation.",
+              "'Alternatively' introduces a different reading. The option ‘For example,’ is tempting because it is a useful phrase, but it introduces evidence, not a new interpretation.",
             guideRef: "alternative-interpretations",
           },
           {
@@ -903,7 +903,7 @@ export const analyticalWriting: Topic = {
             answerIndex: 0,
             hint: "It's your argument in a sentence or two.",
             explanation:
-              "A thesis is the arguable answer your whole essay proves. A list of techniques ‘A list of the techniques you will discuss’ is a common weak introduction, not a thesis, because it makes no argument.",
+              "A thesis is the arguable answer your whole essay proves. A list of techniques (the option ‘A list of the techniques you will discuss’) is a common weak introduction, not a thesis, because it makes no argument.",
             guideRef: "thesis",
           },
           {
@@ -964,7 +964,7 @@ export const analyticalWriting: Topic = {
             answerIndex: 0,
             hint: "Snip it, slip it, unzip it.",
             explanation:
-              "Short quotations focus on exactly the words you will analyse. Paraphrasing ‘None: always paraphrase instead’ is tempting to save time, but without the writer's actual words you cannot analyse their choices.",
+              "Short quotations focus on exactly the words you will analyse. Paraphrasing (the option ‘None: always paraphrase instead’) is tempting to save time, but without the writer's actual words you cannot analyse their choices.",
             guideRef: "embedding-quotations",
           },
           {
@@ -1035,7 +1035,7 @@ export const analyticalWriting: Topic = {
             answerIndex: 2,
             hint: "It has a frown and a wrinkled lip.",
             explanation:
-              "'Visage' means face. 'A statue's base' ‘a statue's base’ is the pedestal, mentioned later in the poem.",
+              "'Visage' means face. The option ‘a statue's base’ is the pedestal, mentioned later in the poem.",
             guideRef: "zooming-in",
           },
           {
@@ -1045,7 +1045,7 @@ export const analyticalWriting: Topic = {
             answerIndex: 1,
             hint: "Picture someone sneering at you.",
             explanation:
-              "A sneer is a scornful, mocking expression, so it connotes contempt. 'Sadness and regret' ‘sadness and regret’ might fit the ruined statue, but not the expression itself.",
+              "A sneer is a scornful, mocking expression, so it connotes contempt. The option ‘sadness and regret’ might fit the ruined statue, but not the expression itself.",
             guideRef: "zooming-in",
           },
           {
@@ -1145,7 +1145,7 @@ export const analyticalWriting: Topic = {
             answerIndex: 1,
             hint: "Listen to the first letters.",
             explanation:
-              "Both words begin with 'l', so this is alliteration. Oxymoron ‘Oxymoron’ is wrong: 'lone' and 'level' do not contradict each other.",
+              "Both words begin with 'l', so this is alliteration. The option ‘Oxymoron’ is wrong: 'lone' and 'level' do not contradict each other.",
             guideRef: "terminology-and-verbs",
           },
           {
@@ -1155,7 +1155,7 @@ export const analyticalWriting: Topic = {
             answerIndex: 2,
             hint: "Which verb means 'makes it stand out'?",
             explanation:
-              "'Emphasises' is precise: the vast desert makes the smallness of power stand out. 'Tells' ‘tells’ is vague and suggests the poem states it directly, which it does not.",
+              "'Emphasises' is precise: the vast desert makes the smallness of power stand out. The option ‘tells’ is vague and suggests the poem states it directly, which it does not.",
             guideRef: "terminology-and-verbs",
           },
           {
@@ -1245,7 +1245,7 @@ export const analyticalWriting: Topic = {
             answerIndex: 0,
             hint: "Square brackets show a change made INSIDE a quotation.",
             explanation:
-              "In A the capital 'S' of 'Stand' is changed to lower case so the quotation fits the sentence, and the brackets show the change. The option ‘The traveller says that the legs [stand…’ is tempting, but it uses brackets instead of quotation marks, so the quotation is not marked at all.",
+              "In the option ‘The traveller says that the legs '[s]tand…’ the capital 'S' of 'Stand' is changed to lower case so the quotation fits the sentence, and the brackets show the change. The option ‘The traveller says that the legs [stand…’ is tempting, but it uses brackets instead of quotation marks, so the quotation is not marked at all.",
             guideRef: "embedding-quotations",
           },
           {
@@ -1400,7 +1400,7 @@ export const analyticalWriting: Topic = {
             answerIndex: 0,
             hint: "Which word holds two ideas in tension?",
             explanation:
-              "'Although' lets you hold two ideas at once ('Although Prospero seems wise, …'). 'Also' ‘Also’ only adds another idea; it doesn't create tension between them.",
+              "'Although' lets you hold two ideas at once ('Although Prospero seems wise, …'). The option ‘Also’ only adds another idea; it doesn't create tension between them.",
             guideRef: "thesis",
           },
           {
@@ -1425,7 +1425,7 @@ export const analyticalWriting: Topic = {
             answerIndex: 1,
             hint: "A shadow arrives before the person.",
             explanation:
-              "'Foreshadows' means hints at future events. 'Evokes' ‘evokes’ means calls up a feeling or image; it is not about the future.",
+              "'Foreshadows' means hints at future events. The option ‘evokes’ means calls up a feeling or image; it is not about the future.",
             guideRef: "terminology-and-verbs",
           },
           {
@@ -1435,7 +1435,7 @@ export const analyticalWriting: Topic = {
             answerIndex: 3,
             hint: "It shares a root with 'vocal': to call out.",
             explanation:
-              "'Evokes' means calls up a feeling or image. 'Implies' ‘implies’ is close, but it means hints at a meaning, not calls up a sensation.",
+              "'Evokes' means calls up a feeling or image. The option ‘implies’ is close, but it means hints at a meaning, not calls up a sensation.",
             guideRef: "terminology-and-verbs",
           },
           {
@@ -1450,7 +1450,7 @@ export const analyticalWriting: Topic = {
             answerIndex: 0,
             hint: "Two contrasting ideas side by side.",
             explanation:
-              "Placing contrasting ideas side by side is juxtaposition: the source of life is called deadly. Simile ‘Simile’ is wrong as there is no 'like' or 'as'.",
+              "Placing contrasting ideas side by side is juxtaposition: the source of life is called deadly. The option ‘Simile’ is wrong as there is no 'like' or 'as'.",
             guideRef: "terminology-and-verbs",
           },
           {
@@ -1465,7 +1465,7 @@ export const analyticalWriting: Topic = {
             answerIndex: 2,
             hint: "Which phrase opens a second possibility?",
             explanation:
-              "'On the other hand, a modern audience might' signals a different reading. 'This shows that' ‘This shows that’ presents one meaning as fact.",
+              "'On the other hand, a modern audience might' signals a different reading. The option ‘This shows that’ presents one meaning as fact.",
             guideRef: "alternative-interpretations",
           },
           {
@@ -1550,7 +1550,7 @@ export const analyticalWriting: Topic = {
             answerIndex: 3,
             hint: "Tentative language weighs possibilities.",
             explanation:
-              "'Definitely' expresses certainty, so it is not tentative. 'Arguably' ‘arguably’ may look strong, but it actually admits that others could disagree.",
+              "'Definitely' expresses certainty, so it is not tentative. The option ‘arguably’ may look strong, but it actually admits that others could disagree.",
             guideRef: "alternative-interpretations",
           },
           {
@@ -1651,7 +1651,7 @@ export const analyticalWriting: Topic = {
             answerIndex: 2,
             hint: "Which word sets two things against each other?",
             explanation:
-              "'Whereas' contrasts two ideas. 'Equally' ‘equally’ might look like a balancing word, but it signals that two things are the same.",
+              "'Whereas' contrasts two ideas. The option ‘equally’ might look like a balancing word, but it signals that two things are the same.",
             guideRef: "essay-structure-comparison",
           },
           {
@@ -1712,7 +1712,7 @@ export const analyticalWriting: Topic = {
             answerIndex: 2,
             hint: "Focus on 'thinking makes it so'.",
             explanation:
-              "Hamlet argues that thinking gives things their value, which suggests his dark thoughts make Denmark feel like a prison. A misreads the line: he says nothing is good OR bad in itself.",
+              "Hamlet argues that thinking gives things their value, which suggests his dark thoughts make Denmark feel like a prison. The option ‘He thinks everything in Denmark is good.’ misreads the line: he says nothing is good OR bad in itself.",
             guideRef: "zooming-in",
           },
           {
@@ -1865,7 +1865,7 @@ export const analyticalWriting: Topic = {
             answerIndex: 0,
             hint: "Look for a similarity, a difference and an interpretation.",
             explanation:
-              "A finds a similarity (death), a difference (erased vs passed on) and explores meaning through precise words. The option ‘London' is longer than 'Ozymandias'.’ may be factually true, but it compares length, not meaning or method.",
+              "The option ‘Both poems end on images of death…’ finds a similarity (death), a difference (erased vs passed on) and explores meaning through precise words. The option ‘London' is longer than 'Ozymandias'.’ may be factually true, but it compares length, not meaning or method.",
             guideRef: "essay-structure-comparison",
           },
           {
@@ -1898,7 +1898,7 @@ export const analyticalWriting: Topic = {
           text:
             "Be not afeard; the isle is full of noises,\nSounds and sweet airs, that give delight and hurt not.\nSometimes a thousand twangling instruments\nWill hum about mine ears; and sometime voices\nThat, if I then had waked after long sleep,\nWill make me sleep again: and then, in dreaming,\nThe clouds methought would open and show riches\nReady to drop upon me, that when I waked\nI cried to dream again.",
           note:
-            "Caliban, whom Prospero calls a monster and enslaves, comforts the frightened Stephano and Trinculo when they hear Ariel's invisible music. afeard = afraid; airs = tunes (also breezes); methought = it seemed to me.",
+            "Caliban, whom Prospero enslaves and calls a 'poisonous slave' (Stephano and Trinculo call him a 'monster'), comforts the frightened Stephano and Trinculo when they hear Ariel's invisible music. afeard = afraid; airs = tunes (also breezes); methought = it seemed to me.",
         },
         questions: [
           {
@@ -1952,7 +1952,7 @@ export const analyticalWriting: Topic = {
             marks: 4,
             hint: "Why would anyone cry on waking up? Think about what his waking life is like.",
             modelAnswer:
-              "The line reveals that Caliban's dreams are far happier than his reality. The verb 'cried' suggests heartbreak or longing, as though waking is a painful loss. This implies that his waking life, enslaved and insulted by Prospero, is miserable, so he can only find riches and freedom in sleep. The short, simple line ends the speech on a note of sadness that invites the audience to sympathise with a character Prospero calls a monster.",
+              "The line reveals that Caliban's dreams are far happier than his reality. The verb 'cried' suggests heartbreak or longing, as though waking is a painful loss. This implies that his waking life, enslaved and insulted by Prospero, is miserable, so he can only find riches and freedom in sleep. The short, simple line ends the speech on a note of sadness that invites the audience to sympathise with a character others dismiss as a monster.",
             markScheme: [
               { point: "Explains the meaning: his dreams are better than reality / he wants to escape", keywords: ["dreams", "reality", "escape", "better than", "prefers", "awake"] },
               { point: "Zooms in on 'cried' (sadness, longing, loss)", keywords: ["cried", "sadness", "longing", "heartbreak", "loss", "upset", "weep", "yearn"] },
@@ -2050,7 +2050,7 @@ export const analyticalWriting: Topic = {
             marks: 3,
             hint: "In Act 1 he says language is only good for cursing. What does he use it for in Act 3?",
             modelAnswer:
-              "In Act 1 Caliban bitterly claims that his only 'profit' from language is the ability to curse. Yet in Act 3 he uses language to create some of the most beautiful poetry in the play, describing 'sweet airs' and clouds full of riches. This contrast suggests that Caliban's angry words in Act 1 come from his treatment by Prospero, and that he is capable of far more than the savage both he and Prospero claim he is.",
+              "In Act 1 Caliban bitterly claims that his only 'profit' from language is the ability to curse. Yet in Act 3 he uses language to create some of the most beautiful poetry in the play, describing 'sweet airs' and clouds full of riches. This contrast suggests that Caliban's angry words in Act 1 come from his treatment by Prospero, and that he is capable of far more than the savage Prospero and Miranda claim he is.",
             markScheme: [
               { point: "Explains the Act 1 claim: language used only to curse", keywords: ["curse", "cursing", "profit", "insult", "anger", "bitter"] },
               { point: "Contrasts this with the beautiful, poetic language of Act 3", keywords: ["poetic", "poetry", "beautiful", "lyrical", "sweet airs", "gentle", "contrast", "whereas"] },
@@ -2188,7 +2188,7 @@ export const analyticalWriting: Topic = {
             marks: 4,
             hint: "Embed the quotations, explain the sound and image, then link to the poem's message.",
             modelAnswer:
-              "The alliterative phrases 'boundless and bare' and 'lone and level' slow the final lines down, and the soft, liquid 'l' sounds and long vowels of 'lone and level' make the desert seem to stretch on endlessly. The adjectives 'bare' and 'lone' evoke total emptiness, so nothing of the king's empire is left. This vast, silent landscape emphasises how small and temporary Ozymandias's power was compared with time.",
+              "The alliterative phrases 'boundless and bare' and 'lone and level' slow the final lines down, and the soft, liquid 'l' sounds and the long 'o' of 'lone' make the desert seem to stretch on endlessly. The adjectives 'bare' and 'lone' evoke total emptiness, so nothing of the king's empire is left. This vast, silent landscape emphasises how small and temporary Ozymandias's power was compared with time.",
             markScheme: [
               { point: "Embeds the quotations in a sentence", keywords: ["boundless and bare", "lone and level", "boundless", "level sands"] },
               { point: "Explains the effect of the sound (slow, soft, drawn out)", keywords: ["slow", "soft", "long", "drawn out", "calm", "smooth", "lingering"] },
@@ -2644,7 +2644,7 @@ export const analyticalWriting: Topic = {
             marks: 3,
             hint: "Use a comparative connective. Compare attitudes AND methods.",
             modelAnswer:
-              "Hamlet sees the world as 'an unweeded garden', full of corruption and decay, whereas Miranda calls it a 'brave new world', full of wonder. Both speak in exclamations, but Hamlet's express disgust while Miranda's express joyful amazement. Ironically, Miranda is looking at men who betrayed her father, so perhaps both views are shaped more by the speaker's feelings than by the world itself.",
+              "Hamlet sees the world as 'an unweeded garden', full of corruption and decay, whereas Miranda calls it a 'brave new world', full of wonder. Both speak in exclamations, but Hamlet's express disgust while Miranda's express joyful amazement. Ironically, Miranda is looking at a group that includes the men who betrayed her father, so perhaps both views are shaped more by the speaker's feelings than by the world itself.",
             markScheme: [
               { point: "Explains Hamlet's negative view with evidence", keywords: ["unweeded", "rank", "stale", "decay", "corrupt", "disgust", "negative"] },
               { point: "Explains Miranda's positive view with evidence", keywords: ["brave new world", "wonder", "amaze", "optimis", "joy", "hopeful", "positive"] },

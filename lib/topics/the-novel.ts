@@ -1335,7 +1335,7 @@ export const theNovel: Topic = {
             answerIndex: 1,
             hint: "Look at the repeated word ‘because’ and the words before it.",
             explanation:
-              "‘Chill… silent… solemn’ are each followed by ‘because…’, a tripled pattern that piles up reasons why the room is cut off from life and warmth. It is a statement, not a question, and it describes the present situation rather than flashing back.",
+              "‘Chill… silent… solemn’ are each followed by ‘because…’, a tripled pattern that piles up reasons why the room is cut off from life and warmth. It is a statement, not a question, and it describes the room as it was at that moment in the story rather than flashing back to an earlier time.",
             guideRef: "setting-atmosphere",
           },
           {
@@ -2450,7 +2450,7 @@ export const theNovel: Topic = {
             marks: 4,
             hint: "Beginning → turning point → end, then a sentence on why.",
             modelAnswer:
-              "At the start, the simile ‘solitary as an oyster’ shows Scrooge shut away from others inside a hard shell. The spirits’ visions are the turning point: seeing his own lonely past and the Cratchits’ struggles forces him to feel sympathy. By Stave Five, the triple repetition of ‘good’ shows his change is complete, reaching every role he has: friend, employer and man. The movement from isolation to connection shows Dickens’s message that anyone can choose generosity.",
+              "At the start, the simile ‘solitary as an oyster’ shows Scrooge shut away from others inside a hard shell. The spirits’ visions are the turning point: seeing his own lonely past and the Cratchits’ struggles forces him to feel sympathy. By Stave Five, the tripled ‘as good a…’ (followed by ‘the good old city’) shows his change is complete, reaching every role he has: friend, employer and man. The movement from isolation to connection shows Dickens’s message that anyone can choose generosity.",
             markScheme: [
               { point: "Explains the starting point: isolation (oyster)", keywords: ["oyster", "solitary", "isolated", "alone", "shell", "closed"] },
               { point: "Explains the turning point: spirits’ visions cause change", keywords: ["spirits", "visions", "turning point", "cratchits", "past", "sympathy", "shown"] },

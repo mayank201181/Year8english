@@ -754,7 +754,7 @@ export const publicSpeaking: Topic = {
             answerIndex: 3,
             hint: "Look for two opposite ideas balanced against each other.",
             explanation:
-              "'Action, not words' sets two opposites side by side: antithesis. The option ‘We will fight, we will win, we will celebrate.’ is a tricolon with anaphora, the second a rhetorical question, and the third hyperbole.",
+              "'Action, not words' sets two opposites side by side: antithesis. ‘We will fight, we will win, we will celebrate.’ is a tricolon with anaphora, ‘Isn't it time we acted?’ is a rhetorical question, and ‘This is the worst problem in the history of the universe.’ is hyperbole.",
             guideRef: "persuasive-devices",
           },
           {
@@ -2164,7 +2164,7 @@ export const publicSpeaking: Topic = {
             marks: 3,
             hint: "Are there facts, statistics or reasoned arguments in the speech?",
             modelAnswer:
-              "Logos is the weakest appeal: Henry offers almost no facts, evidence or reasoning about why the attack will succeed. This is a deliberate choice suited to the moment (kairos). The soldiers are exhausted and frightened mid-battle; a calm, logical argument about tactics would not give them courage. Instead Henry relies on pathos (pride, shame, excitement) and ethos (the king as their 'dear friend'), because what they need is energy and belief, not information.",
+              "Logos is the weakest appeal: Henry offers almost no facts, evidence or reasoning about why the attack will succeed. This is a deliberate choice suited to the moment (kairos). The soldiers are exhausted and frightened mid-battle; a calm, logical argument about tactics would not give them courage. Instead Henry relies on pathos (pride, shame, excitement) and ethos (the king who calls them 'dear friends'), because what they need is energy and belief, not information.",
             markScheme: [
               { point: "Identifies logos as the weakest appeal", keywords: ["logos", "logic", "no facts", "no evidence", "reasoning"] },
               { point: "Explains the situation does not suit logic (kairos, mid-battle, emotion needed)", keywords: ["kairos", "moment", "battle", "no time", "frightened", "exhausted", "emotion", "urgent"] },
@@ -2443,10 +2443,10 @@ export const publicSpeaking: Topic = {
             marks: 3,
             hint: "Her advisers warned her about going among armed crowds. How does she respond?",
             modelAnswer:
-              "Elizabeth rejects her advisers' warnings, saying she does not want to live distrusting her 'faithful and loving people', which shows she trusts her soldiers completely and flatters their loyalty. 'Let tyrants fear' is a short, blunt declarative sentence that contrasts with her long, flowing sentences, so it lands with force. It implies that only tyrants need to fear their own people, presenting Elizabeth as a just ruler and, by contrast, hinting that her enemy, Spain, is the tyrant.",
+              "Elizabeth rejects her advisers' warnings, saying she does not want to live distrusting her 'faithful and loving people', which shows she trusts her soldiers completely and flatters their loyalty. 'Let tyrants fear' is a short, blunt imperative sentence that contrasts with her long, flowing sentences, so it lands with force. It implies that only tyrants need to fear their own people, presenting Elizabeth as a just ruler and, by contrast, hinting that her enemy, Spain, is the tyrant.",
             markScheme: [
               { point: "Explains her trust in the soldiers (rejecting advisers' warnings)", keywords: ["trust", "faithful", "loyal", "not afraid", "advisers", "distrust"] },
-              { point: "Analyses the short declarative sentence and its force", keywords: ["short", "blunt", "declarative", "simple sentence", "contrast", "punch", "bold"] },
+              { point: "Analyses the short imperative sentence and its force", keywords: ["short", "blunt", "imperative", "command", "simple sentence", "contrast", "punch", "bold"] },
               { point: "Explains the implication: she is a just ruler, not a tyrant (Spain is the tyrant)", keywords: ["tyrant", "just", "fair", "good ruler", "spain", "enemy", "brave"] },
             ],
             commonError: "Reading 'Let tyrants fear' as a threat to her own soldiers rather than a contrast between herself and tyrants.",

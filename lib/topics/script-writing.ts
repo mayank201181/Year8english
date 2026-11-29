@@ -1135,7 +1135,7 @@ export const scriptWriting: Topic = {
             answerIndex: 2,
             hint: "Look at how she praises Paris.",
             explanation:
-              "The Nurse gushes, piling up exclamations and comparisons (the eagle's eye) in a chatty, practical voice. Short single-word replies are actually Juliet's style in this exchange ('Amen!').",
+              "The Nurse gushes, piling up exclamations and comparisons (the eagle's eye) in a chatty, practical voice. Short single-word replies (Juliet's 'Amen!', the Nurse's 'What?') are brief moments in this exchange, not the Nurse's distinctive voice, which shows in her long, gushing persuasion.",
             guideRef: "dialogue-voice",
           },
           {
@@ -1435,7 +1435,7 @@ export const scriptWriting: Topic = {
             answerIndex: 0,
             hint: "It is about height on stage.",
             explanation:
-              "Using height to show who has power is called levels. Proxemics would be about distance, not height, and none of the other options describe staging.",
+              "Using height to show who has power is called levels. Stichomythia, embedded stage directions and cliffhangers are features of the dialogue or plot, not ways of positioning actors at different heights.",
             guideRef: "stagecraft",
           },
           {
@@ -1525,7 +1525,7 @@ export const scriptWriting: Topic = {
             answerIndex: 2,
             hint: "A missing scene shows something that happens offstage in the original.",
             explanation:
-              "Ophelia's night alone is never shown by Shakespeare, so it fills a gap. The option ‘Moving the balcony scene to a block of flats in London’, the options ‘Turning the Capulets and Montagues into rival…’ and ‘Replacing the swords in the fight scenes…’ all change the setting or objects of existing scenes: they are modernisations.",
+              "Ophelia's night alone is never shown by Shakespeare, so it fills a gap. The options ‘Moving the balcony scene to a block of flats in London’, ‘Turning the Capulets and Montagues into rival football clubs’ and ‘Replacing the swords in the fight scenes with phones’ all change the setting or objects of existing scenes: they are modernisations.",
             guideRef: "adapting-shakespeare",
           },
           {
@@ -1910,7 +1910,7 @@ export const scriptWriting: Topic = {
             answerIndex: 3,
             hint: "Which one hints instead of announcing?",
             explanation:
-              "The hesitation, avoiding eye contact and hiding behind 'Everyone says so' suggest guilt without stating it. The option ‘NURSE: I feel very guilty about the advice I gave you.’ to the option ‘NURSE: I think I made a mistake…’ announce the feeling directly, which removes the subtext.",
+              "The hesitation, avoiding eye contact and hiding behind 'Everyone says so' suggest guilt without stating it. The other three options announce the feeling directly ('I feel very guilty', 'I am sorry', 'I regret it'), which removes the subtext.",
             guideRef: "dramatic-devices",
           },
           {
@@ -2097,7 +2097,7 @@ export const scriptWriting: Topic = {
             marks: 5,
             hint: "What does each character know? What has happened? How do they feel?",
             modelAnswer:
-              "1. Juliet is secretly married to Romeo, and the Nurse knows this because she helped arrange it. 2. Romeo has been banished to Mantua for killing Tybalt. 3. Juliet's father has ordered her to marry Paris. 4. Juliet no longer trusts the Nurse after her advice to marry Paris, so she must hide her plans from her. 5. The Nurse does not know about Juliet's visit to the Friar's 'remedy' (the potion plan), so she cannot mention it.",
+              "1. Juliet is secretly married to Romeo, and the Nurse knows this because she helped arrange it. 2. Romeo has been banished to Mantua for killing Tybalt. 3. Juliet's father has ordered her to marry Paris. 4. Juliet no longer trusts the Nurse after her advice to marry Paris, so she must hide her plans from her. 5. The Nurse knows Juliet went to the Friar, but believes it was for confession; she does not know about his 'remedy' (the potion plan), so she cannot mention it.",
             markScheme: [
               { point: "Juliet is secretly married to Romeo (Nurse knows)", keywords: ["married to romeo", "secret marriage", "secretly married", "husband", "wedding to romeo"] },
               { point: "Romeo is banished (to Mantua) for killing Tybalt", keywords: ["banished", "mantua", "tybalt", "exile"] },

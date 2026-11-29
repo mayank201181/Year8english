@@ -748,7 +748,7 @@ export const shakespeareLanguage: Topic = {
             answerIndex: 1,
             hint: "It is a market town in Warwickshire on the River Avon, and he died there too.",
             explanation:
-              "Shakespeare was baptised in Stratford-upon-Avon in April 1564 and died there in 1616. London is the tempting answer because he made his career and fortune there, but he was born, married and buried in Stratford.",
+              "Shakespeare was baptised in Stratford-upon-Avon in April 1564 and died there in 1616. London is the tempting answer because he made his career and fortune there, but he was born and buried in Stratford, and his family home remained there.",
             guideRef: "life-and-times",
           },
           {
@@ -1231,7 +1231,7 @@ export const shakespeareLanguage: Topic = {
             answerIndex: 2,
             hint: "In an ABAB pattern, line 2 rhymes with line 4.",
             explanation:
-              "The first quatrain rhymes ABAB: dignity/mutiny ‘mutiny’ and scene/unclean ‘dignity’. 'Dignity' is tempting because it is near, but it rhymes with 'mutiny' in line 3.",
+              "The first quatrain rhymes ABAB: 'dignity' (line 1) rhymes with 'mutiny' (line 3), and 'scene' (line 2) rhymes with 'unclean' (line 4). 'Dignity' is tempting because it is near, but it rhymes with 'mutiny', not 'scene'.",
             guideRef: "verse-prose-rhyme",
           },
           {
@@ -1771,12 +1771,12 @@ export const shakespeareLanguage: Topic = {
           },
           {
             id: "shk-mcq-p4-q15",
-            question: "According to the Oxford English Dictionary, Shakespeare is the earliest recorded user of which of these words?",
+            question: "Which of these words is often said to have been first recorded in Shakespeare, because it appears in Macbeth?",
             options: ["Water", "Mother", "King", "Assassination"],
             answerIndex: 3,
             hint: "Basic everyday words go back to Old English, a thousand years ago.",
             explanation:
-              "The OED's earliest recorded example of 'assassination' is in Macbeth ('If th' assassination / Could trammel up the consequence'). Words like 'water', 'mother' and 'king' existed in Old English centuries before Shakespeare.",
+              "'Assassination' appears in Macbeth ('If th' assassination / Could trammel up the consequence') and is often credited to Shakespeare, but researchers have since found an earlier use in a 1572 letter by Sir Thomas Smith, which is why careful writers say 'earliest recorded user' rather than 'inventor'. Words like 'water', 'mother' and 'king' existed in Old English centuries before Shakespeare.",
             guideRef: "archaic-language",
           },
           {
@@ -2319,7 +2319,7 @@ export const shakespeareLanguage: Topic = {
             marks: 2,
             hint: "Count the syllables in 'it is' and in ''tis'.",
             modelAnswer:
-              "''Tis' means 'it is'. Shakespeare uses contractions like this to squeeze two syllables into one, so the line keeps to the ten-syllable rhythm of iambic pentameter; they were also normal in everyday speech at the time, making the verse sound natural.",
+              "''Tis' means 'it is'. Shakespeare uses contractions like this to squeeze two syllables into one, so the line keeps the regular da-DUM pattern of iambic pentameter instead of gaining an extra unstressed syllable; they were also normal in everyday speech at the time, making the verse sound natural.",
             markScheme: [
               { point: "'Tis = it is", keywords: ["it is", "it's", "it is short for", "means it is"] },
               { point: "Purpose: fit the metre / syllable count / natural speech", keywords: ["metre", "meter", "rhythm", "syllable", "pentameter", "natural", "fit"] },
@@ -2571,11 +2571,11 @@ export const shakespeareLanguage: Topic = {
             marks: 3,
             hint: "Changing a word's job, adding to a word, and joining words together.",
             modelAnswer:
-              "First, functional shift: using a word as a different word class, such as turning the noun 'uncle' into a verb in 'nor uncle me no uncle' (Richard II). Second, adding prefixes or suffixes to existing words, such as 'lone' + '-ly' to give 'lonely', or 'daunt' + '-less' to give 'dauntless'. Third, compounding, joining two words together, such as 'eye' + 'ball' to make 'eyeball'.",
+              "First, functional shift: using a word as a different word class, such as turning the noun 'uncle' into a verb in 'nor uncle me no uncle' (Richard II). Second, adding prefixes or suffixes to existing words, such as 'lone' + '-ly' to give 'lonely', or 'daunt' + '-less' to give 'dauntless'. Third, compounding, joining two words together, such as 'lack' + 'lustre' to make 'lack-lustre' (As You Like It, 'a lack-lustre eye').",
             markScheme: [
               { point: "Functional shift / changing word class, with example", keywords: ["functional shift", "word class", "noun into a verb", "noun as a verb", "uncle", "verb"] },
               { point: "Prefixes/suffixes, with example", keywords: ["prefix", "suffix", "lonely", "dauntless", "-less", "-ly", "un-"] },
-              { point: "Compounding, with example", keywords: ["compound", "joining", "eyeball", "bedroom", "two words", "cold-blooded"] },
+              { point: "Compounding, with example", keywords: ["compound", "joining", "lack-lustre", "eyeball", "bedroom", "two words", "cold-blooded"] },
             ],
             commonError: "Listing words without explaining how they were formed.",
             guideRef: "archaic-language",

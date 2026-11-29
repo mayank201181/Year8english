@@ -1017,7 +1017,7 @@ export const descriptiveWriting: Topic = {
               "It is unusually warm for November",
             ],
             answerIndex: 0,
-            hint: "Use the glossary — and think of someone you cannot calm down.",
+            hint: "Think of someone you cannot calm down, however hard you try.",
             explanation:
               "'Implacable' means impossible to calm or appease, so the weather feels relentless and almost hostile, like an enemy who will not be pacified. The option ‘It changes from hour to hour’ is tempting because bad weather can be changeable, but 'implacable' stresses the opposite — that it will not ease at all.",
             guideRef: "precise-vocabulary",
@@ -1868,7 +1868,7 @@ export const descriptiveWriting: Topic = {
             answerIndex: 0,
             hint: "Which plan is organised by the clock?",
             explanation:
-              "Plan A moves from dawn to midday to dusk, so time organises the paragraphs. The option ‘Background → midground → foreground’ is tempting because it is also a sound structure, but it moves through space (a drone-to-zoom approach), not through time.",
+              "The plan ‘Dawn mist on Swan Lake → midday heat…’ moves from dawn to midday to dusk, so time organises the paragraphs. The option ‘Background → midground → foreground’ is tempting because it is also a sound structure, but it moves through space (a drone-to-zoom approach), not through time.",
             guideRef: "structure",
           },
           {
@@ -2444,7 +2444,7 @@ export const descriptiveWriting: Topic = {
           {
             id: "dsc-qa-p3-q10",
             question:
-              "Shakespeare's theatres had no realistic special effects or modern lighting. How does language do the work of scenery in Miranda's speech?",
+              "Shakespeare's theatres had only simple sound effects, with no realistic scenery or modern lighting. How does language do the work of scenery in Miranda's speech?",
             marks: 4,
             hint: "What can the audience 'see' and 'hear' through her words alone?",
             modelAnswer:

@@ -812,7 +812,7 @@ export const romeoAndJuliet: Topic = {
             options: ["Tybalt", "Mercutio", "Benvolio", "The Nurse"],
             answerIndex: 1,
             hint: "He is a kinsman of the Prince and a friend of Romeo.",
-            explanation: "Mercutio is related to Prince Escalus. He is Romeo's friend, which tempts people to call him a Montague, but that is why his curse falls on 'both your houses'.",
+            explanation: "Mercutio is related to Prince Escalus. He is Romeo's friend, which tempts people to call him a Montague, but because he belongs to neither house, his dying curse falls on 'both your houses'.",
             guideRef: "characters",
           },
           {
@@ -895,7 +895,7 @@ export const romeoAndJuliet: Topic = {
           },
           {
             id: "rj-mcq-p1-q19",
-            question: "Which scene contains the secret wedding of Romeo and Juliet?",
+            question: "In which scene does Friar Laurence take Romeo and Juliet away to be secretly married?",
             options: ["Act 1 Scene 5", "Act 2 Scene 2", "Act 3 Scene 5", "Act 2 Scene 6"],
             answerIndex: 3,
             hint: "It closes the 'love' act, just before the street fight.",
@@ -963,7 +963,7 @@ export const romeoAndJuliet: Topic = {
             ],
             answerIndex: 3,
             hint: "Look at who speaks lines 1 to 4, then lines 5 to 8.",
-            explanation: "Romeo has lines 1 to 4, Juliet 5 to 8, and they share lines 9 to 14. The structure shows them building one poem together. The option ‘They alternate single lines throughout’ describes only the final section.",
+            explanation: "Romeo has lines 1 to 4, Juliet 5 to 8, and they share lines 9 to 14. The structure shows them building one poem together. The option ‘They alternate single lines throughout’ is wrong: only in the last six lines do they trade short speeches, and even there Romeo speaks two lines together (lines 11–12).",
             guideRef: "love",
           },
           {
@@ -1427,7 +1427,7 @@ export const romeoAndJuliet: Topic = {
             options: ["About four days", "About four weeks", "About nine months", "About a year"],
             answerIndex: 0,
             hint: "It runs from a Sunday to early on a Thursday morning.",
-            explanation: "Shakespeare compressed the story into about four days. Nine months is how long it lasts in his source, Brooke's poem.",
+            explanation: "Shakespeare compressed the story into about four days. In his source, Brooke's poem, the story stretches over many months.",
             guideRef: "fate-time",
           },
           {
@@ -2285,9 +2285,9 @@ export const romeoAndJuliet: Topic = {
             marks: 4,
             hint: "Think about the time-span, the wedding dates, characters' words about time, and near-misses at the tomb.",
             modelAnswer:
-              "First, Shakespeare compresses the action into about four days, far shorter than the nine months in his source, so events pile on top of each other. Second, characters constantly rush: the lovers marry the day after meeting, and Capulet brings Juliet's wedding to Paris forward from Thursday to Wednesday. Third, the language is full of time words and warnings, such as the Friar's 'Wisely and slow. They stumble that run fast.' Finally, the near-miss in the tomb, where Juliet wakes just after Romeo dies, shows how rushing proves fatal. The effect is to make the tragedy feel unstoppable.",
+              "First, Shakespeare compresses the action into about four days, far shorter than the many months in his source, so events pile on top of each other. Second, characters constantly rush: the lovers marry the day after meeting, and Capulet brings Juliet's wedding to Paris forward from Thursday to Wednesday. Third, the language is full of time words and warnings, such as the Friar's 'Wisely and slow. They stumble that run fast.' Finally, the near-miss in the tomb, where Juliet wakes just after Romeo dies, shows how rushing proves fatal. The effect is to make the tragedy feel unstoppable.",
             markScheme: [
-              { point: "Compressed time-span (about four days)", keywords: ["four days", "short time", "compressed", "few days", "nine months", "week"] },
+              { point: "Compressed time-span (about four days)", keywords: ["four days", "short time", "compressed", "few days", "many months", "months", "week"] },
               { point: "Characters rush decisions (marriage / wedding moved forward)", keywords: ["marry quickly", "next day", "wednesday", "brought forward", "rushes", "capulet"] },
               { point: "Language / warnings about time", keywords: ["wisely and slow", "too rash", "too sudden", "stumble", "time", "lightning"] },
               { point: "Near-misses / effect of haste", keywords: ["minutes", "wakes", "too late", "just after", "near-miss", "timing", "unstoppable"] },
@@ -2503,9 +2503,9 @@ export const romeoAndJuliet: Topic = {
             marks: 3,
             hint: "Think about time, Juliet's age, and how sympathetic the lovers are.",
             modelAnswer:
-              "First, Shakespeare compressed the time from about nine months to about four days, which makes the action feel rushed and unstoppable and makes haste a theme. Second, he made Juliet younger, not yet fourteen instead of nearly sixteen, which makes her seem more vulnerable and her courage more striking. He also made the lovers more sympathetic: Brooke's poem treats their deaths partly as a warning against disobedience, whereas Shakespeare blames the feud and the adults, so the audience pities the lovers.",
+              "First, Shakespeare compressed the time from many months to about four days, which makes the action feel rushed and unstoppable and makes haste a theme. Second, he made Juliet younger, not yet fourteen instead of nearly sixteen, which makes her seem more vulnerable and her courage more striking. He also made the lovers more sympathetic: Brooke's poem treats their deaths partly as a warning against disobedience, whereas Shakespeare blames the feud and the adults, so the audience pities the lovers.",
             markScheme: [
-              { point: "Change 1: time compressed (nine months to four days)", keywords: ["four days", "nine months", "compressed", "shorter", "time", "faster"] },
+              { point: "Change 1: time compressed (many months to four days)", keywords: ["four days", "many months", "months", "compressed", "shorter", "time", "faster"] },
               { point: "Change 2: Juliet younger OR lovers more sympathetic OR Mercutio developed", keywords: ["younger", "fourteen", "sixteen", "sympathetic", "mercutio", "less blame"] },
               { point: "Explains the effect of the changes", keywords: ["haste", "rushed", "vulnerable", "pity", "blames the feud", "effect", "audience"] },
             ],

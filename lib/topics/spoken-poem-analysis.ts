@@ -933,7 +933,7 @@ export const spokenPoemAnalysis: Topic = {
             answerIndex: 1,
             hint: "Check 'came'/'name' and 'dry'/'sky'.",
             explanation:
-              "'Came'/'name', 'dry'/'sky' and 'mistier'/'Gloucestershire' show lines 2 and 4 rhyming (stanza 1 has a half-rhyme, 'afternoon'/'June'). Free verse is tempting because the rhymes are gentle and the tone conversational, but the pattern is regular.",
+              "'Afternoon'/'June', 'came'/'name' and 'dry'/'sky' show lines 2 and 4 rhyming (the final stanza has only a half-rhyme, 'mistier'/'Gloucestershire'). Free verse is tempting because the rhymes are gentle and the tone conversational, but the pattern is regular.",
             guideRef: "spot-the-shift",
           },
           {

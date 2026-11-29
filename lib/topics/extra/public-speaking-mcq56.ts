@@ -358,7 +358,7 @@ export const publicSpeakingExtraMcqPapers: Paper<MCQ>[] = [
         answerIndex: 1,
         hint: "Think about how rhetoric passed from Aristotle in ancient Greece into Tudor classrooms.",
         explanation:
-          "Rhetoric has been formally studied since Aristotle in 4th-century BC Greece, and Tudor grammar-school boys (almost certainly including Shakespeare) were drilled in rhetorical techniques for years. Students often mistakenly assume Shakespeare invented these devices purely for the theatre rather than drawing on deep classical training.",
+          "Rhetoric was formally studied in ancient Greece, and Aristotle set out its key ideas in the 4th century BC, and Tudor grammar-school boys (almost certainly including Shakespeare) were drilled in rhetorical techniques for years. Students often mistakenly assume Shakespeare invented these devices purely for the theatre rather than drawing on deep classical training.",
         guideRef: "writing-for-the-ear",
       },
       {

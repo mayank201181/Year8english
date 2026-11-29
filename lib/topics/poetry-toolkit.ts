@@ -894,7 +894,7 @@ export const poetryToolkit: Topic = {
             answerIndex: 2,
             hint: "Are 'b' and 'k' gentle sounds or hard ones?",
             explanation:
-              "'the option ‘They imitate birdsong’' and 'k' are plosives: hard, abrupt sounds that make the line feel heavy and exhausting, like the soldiers trudging. A 'soft, soothing' effect would come from sounds like 's', 'm' or 'l'.",
+              "'B' and 'k' are plosives: hard, abrupt sounds that make the line feel heavy and exhausting, like the soldiers trudging. A 'soft, soothing' effect would come from sounds like 's', 'm' or 'l'.",
             guideRef: "sound",
           },
           {
@@ -911,10 +911,10 @@ export const poetryToolkit: Topic = {
           {
             id: "ptk-mcq-p1-q17",
             extract: "The cold wind whipped the black, cracked rocks.",
-            question: "The 'k' sounds at the END of 'black', 'cracked' and 'rocks' are an example of...",
+            question: "The 'ck' sound inside 'black', 'cracked' and 'rocks' (not at the start of the words) is an example of...",
             options: ["consonance", "alliteration", "assonance", "onomatopoeia"],
             answerIndex: 0,
-            hint: "The sound is not at the start of the words.",
+            hint: "Look at where the 'ck' sits in each word: not at the start.",
             explanation:
               "Repeated consonant sounds within or at the end of words are consonance. Alliteration is tempting, but it needs the sound at the START of the words (as in 'wind whipped').",
             guideRef: "sound",
@@ -1284,7 +1284,7 @@ export const poetryToolkit: Topic = {
             question: "What is the rhyme scheme of lines 1 to 8?",
             options: ["ABAB CDCD", "ABBA ABBA", "AABB CCDD", "ABCB DEFE"],
             answerIndex: 1,
-            hint: "away ‘ABAB CDCD’, land ‘ABBA ABBA’, hand, stay...",
+            hint: "away (A), land (B), hand, stay...",
             explanation:
               "away / land / hand / stay / day / planned / understand / pray gives ABBA ABBA, the classic Petrarchan octave. ABAB CDCD is the Shakespearean pattern.",
             guideRef: "rhyme",
@@ -2351,14 +2351,14 @@ export const poetryToolkit: Topic = {
             marks: 6,
             hint: "Both poems turn ('But', 'Yet'). Compare what each speaker decides, and the tone of each ending.",
             modelAnswer:
-              "Both poems turn before their endings: 'The Name I Carry' at 'But home', and 'Remember' at 'Yet'. In each case the turn leads to a resolution. Rossetti's speaker resolves her fear of being forgotten by letting go: 'Better by far you should forget and smile', where the antithesis of 'forget' and 'remember' presents forgetting as an act of love. In contrast, the speaker of 'The Name I Carry' resolves her pain by holding on more firmly, saying her grandmother's name 'loud, in full'. Both endings are calm and controlled: Rossetti's balanced iambic pentameter and the modern poem's steady rhymes ('stone / own') create a sense of peace. However, the meaning of what is passed on differs: Rossetti hopes only a 'vestige' of her thoughts survives, while the name is passed on whole. One poem accepts that memory fades; the other insists that heritage can be kept alive.",
+              "Both poems turn before their endings: 'The Name I Carry' at 'But home', and 'Remember' at 'Yet'. In each case the turn leads to a resolution. Rossetti's speaker resolves her fear of being forgotten by letting go: 'Better by far you should forget and smile', where the antithesis of 'forget' and 'remember' presents forgetting as an act of love. In contrast, the speaker of 'The Name I Carry' resolves her pain by holding on more firmly, saying her grandmother's name 'loud, in full'. Both endings are calm and controlled: Rossetti's balanced iambic pentameter and the modern poem's steady rhymes ('stone / own') create a sense of peace. However, the meaning of what is passed on differs: Rossetti accepts that memory of her may fade and asks her loved one not to 'grieve', while the name is passed on whole. One poem accepts that memory fades; the other insists that heritage can be kept alive.",
             markScheme: [
               { point: "Identifies the turn or volta in both poems", keywords: ["volta", "turn", "yet if", "but home", "shift"] },
               { point: "Analyses Rossetti's resolution (letting go, forget and smile)", keywords: ["forget and smile", "let go", "letting go", "selfless", "antithesis", "release"] },
               { point: "Analyses the modern speaker's resolution (holding on, saying the name)", keywords: ["loud", "in full", "hold on", "claim", "pride", "stepping stone"] },
               { point: "Compares tone or form of the endings", keywords: ["calm", "controlled", "peace", "rhyme", "pentameter", "tone", "resolved"] },
               { point: "Uses comparative connectives", keywords: ["whereas", "in contrast", "similarly", "both", "however", "while"] },
-              { point: "Reaches an overall comparative judgement about memory or inheritance", keywords: ["memory fades", "kept alive", "heritage", "inheritance", "accept", "overall", "vestige"] },
+              { point: "Reaches an overall comparative judgement about memory or inheritance", keywords: ["memory fades", "kept alive", "heritage", "inheritance", "accept", "overall", "fade"] },
             ],
             commonError: "Writing about one poem and then the other in separate blocks without ever comparing them directly.",
             guideRef: "whole-poem",
@@ -2520,7 +2520,7 @@ export const poetryToolkit: Topic = {
             marks: 4,
             hint: "What is missing from the chain technique, evidence, effect, meaning?",
             modelAnswer:
-              "The answer is feature spotting: it names a technique and quotes, but 'effective' and 'makes the reader want to read on' are generic comments that could apply to any poem. It never explains what the sound does.\n\nRewrite: Owen's onomatopoeic phrase 'rapid rattle' imitates the relentless clatter of machine-gun fire, and the harsh repeated 'r' and 't' sounds make the line itself seem to shoot. This turns the guns into the only 'mourners' at the soldiers' deaths, exposing the brutal, impersonal way they died.",
+              "The answer is feature spotting: it names a technique and quotes, but 'effective' and 'makes the reader want to read on' are generic comments that could apply to any poem. It never explains what the sound does.\n\nRewrite: Owen's alliterative 'rapid rattle', with the onomatopoeic 'rattle' and 'stuttering', imitates the relentless clatter of machine-gun fire, and the harsh repeated 'r' and 't' sounds make the line itself seem to shoot. This turns the guns into the only mourners at the soldiers' deaths, exposing the brutal, impersonal way they died.",
             markScheme: [
               { point: "Identifies the problem: feature spotting or generic comment", keywords: ["feature spotting", "generic", "vague", "doesn't explain", "does not explain", "no effect", "could apply to any"] },
               { point: "Rewrite explains what the sound imitates", keywords: ["gunfire", "machine gun", "guns", "imitates", "clatter", "shooting"] },
