@@ -390,12 +390,12 @@ export const poetryToolkitExtraMcqPapers: Paper<MCQ>[] = [
           "Soft 'm' and 'l' sounds and gentle assonance lull the reader into a quiet daydream",
           "Internal rhyme and eye rhyme create a light-hearted, musical dance rhythm",
           "Long pauses and whispering sibilance conceal the noise of the fighting",
-          "Alliteration ('rifles' rapid rattle'), onomatopoeia and sharp 't' plosives work together to mimic rapid machine-gun fire",
+          "Alliteration ('rifles' rapid rattle'), onomatopoeia and sharp 't' plosives work together to mimic rapid rifle fire",
         ],
         answerIndex: 3,
         hint: "Read the line aloud and listen to the 'r' openings, the noise-words and the sharp 't' bursts.",
         explanation:
-          "Owen layers 'r' alliteration ('rifles' rapid rattle'), onomatopoeia ('stuttering', 'rattle') and abrupt 't' plosives so the reader can literally hear the clatter of machine guns. Treating sound devices as mere decoration or claiming soft soothing effects ignores how the harsh sounds enact the violence.",
+          "Owen layers 'r' alliteration ('rifles' rapid rattle'), onomatopoeia ('stuttering', 'rattle') and abrupt 't' plosives so the reader can literally hear the clatter of rifle fire. Treating sound devices as mere decoration or claiming soft soothing effects ignores how the harsh sounds enact the violence.",
         guideRef: "sound",
       },
       {
