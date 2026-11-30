@@ -2446,7 +2446,7 @@ export const SHORTS: ShortClip[] = [
       {
         "t": 235.07,
         "who": "romeo",
-        "text": "Romeo: I've literally just married your cousin thirty minutes ago, Tybalt, so I love thee! (Dramatic irony: Mercutio doesn't know why!)"
+        "text": "Romeo: I've literally just married your cousin an hour ago, Tybalt, so I love thee! (Dramatic irony: Mercutio doesn't know why!)"
       },
       {
         "t": 243.39,
@@ -3041,7 +3041,7 @@ export const SHORTS: ShortClip[] = [
       {
         "t": 275.22,
         "who": "will",
-        "text": "Will: When the Nurse tells Juliet to marry Paris or 'beshrew' her soul, Juliet answers one word: 'Amen!' Polite on top; a secret curse underneath!"
+        "text": "Will: When the Nurse swears her advice to marry Paris comes from her heart and soul, 'else beshrew them both', Juliet answers one word: 'Amen!' Polite on top; a secret curse underneath!"
       },
       {
         "t": 284.77,
@@ -4761,7 +4761,7 @@ export const SHORTS: ShortClip[] = [
       {
         "t": 229.96,
         "who": "suitcase",
-        "text": "Suitcase: In Grace Nichols's *Island Man*, a Caribbean man in London wakes to 'the sound of the sea' on his 'emerald island' before traffic drags him to 'Another London day'."
+        "text": "Suitcase: In Grace Nichols's *Island Man*, a Caribbean man in London wakes to 'the sound of blue surf' on his 'emerald island' before traffic drags him to 'Another London day'."
       },
       {
         "t": 242.14,
@@ -4846,7 +4846,7 @@ export const SHORTS: ShortClip[] = [
       {
         "t": 357.78,
         "who": "mrh",
-        "text": "Mr H: In 1912, Rabindranath Tagore — first non-European Nobel laureate in 1913 — built one prayer-sentence of anaphora, repeating 'Where...' seven times!"
+        "text": "Mr H: In 1912, Rabindranath Tagore — first non-European winner of the Nobel Prize in Literature, in 1913 — built one prayer-sentence of anaphora, repeating 'Where...' seven times!"
       },
       {
         "t": 370.29,
@@ -5316,7 +5316,7 @@ export const SHORTS: ShortClip[] = [
       {
         "t": 213.45,
         "who": "mrh",
-        "text": "Mr H: A real haiku captures one present moment, with a season word, kigo, and a cutting dash, kireji. No explaining."
+        "text": "Mr H: A real haiku captures one present moment, with a season word, kigo, and a cutting word, kireji. No explaining."
       },
       {
         "t": 222.18,
@@ -6011,7 +6011,7 @@ export const SHORTS: ShortClip[] = [
       {
         "t": 235.53,
         "who": "mei",
-        "text": "Mei: Then 'only the name' enjambs across the stanza break into wild flowers and birds! Two stars — no, three!"
+        "text": "Mei: Then 'only the name' enjambs across the stanza break into willows, willow-herb and grass! Two stars — no, three!"
       }
     ]
   },
@@ -8371,7 +8371,7 @@ export const SHORTS: ShortClip[] = [
       {
         "t": 38.02,
         "who": "will",
-        "text": "Will: In 1599 I wrecked an entire ship on a bare wooden stage using nothing but words. Today Mei gives description one star."
+        "text": "Will: In 1611 I wrecked an entire ship on a bare wooden stage using nothing but words. Today Mei gives description one star."
       },
       {
         "t": 47.31,
@@ -8536,7 +8536,7 @@ export const SHORTS: ShortClip[] = [
       {
         "t": 214.01,
         "who": "mrh",
-        "text": "Mr H: One warning: don't cram five similes into one sentence. Purple prose Tangled in mixed metaphors blurs the picture."
+        "text": "Mr H: One warning: don't cram five similes into one sentence. Purple prose tangled in mixed metaphors blurs the picture."
       },
       {
         "t": 222.82,
@@ -8726,7 +8726,7 @@ export const SHORTS: ShortClip[] = [
       {
         "t": 398.75,
         "who": "will",
-        "text": "Will: Dickens opens Bleak House with a two-word minor sentence: 'Fog everywhere.' No main verb — the fog simply sits there."
+        "text": "Will: Dickens begins the second paragraph of Bleak House with a two-word minor sentence: 'Fog everywhere.' No main verb — the fog simply sits there."
       },
       {
         "t": 407.14,
@@ -8976,7 +8976,7 @@ export const SHORTS: ShortClip[] = [
       {
         "t": 32.04,
         "who": "zoom",
-        "text": "Zoom: Zoom. Jeweller's loupe. Worse: you copied sixteen words of Will's poetry and explained none of them."
+        "text": "Zoom: Zoom. Jeweller's loupe. Worse: you copied seventeen words of Will's poetry and explained none of them."
       },
       {
         "t": 39.38,
@@ -9421,7 +9421,7 @@ export const SHORTS: ShortClip[] = [
       {
         "t": 543.68,
         "who": "mei",
-        "text": "Mei: Analytical Writing: four stars. Unpacking one word is way faster than copying sixteen."
+        "text": "Mei: Analytical Writing: four stars. Unpacking one word is way faster than copying seventeen."
       },
       {
         "t": 550.29,
@@ -9606,7 +9606,7 @@ export const SHORTS: ShortClip[] = [
     "index": 2,
     "totalInTopic": 8,
     "title": "Word classes, roots and RAVEN",
-    "summary": "Mr H: Lewis Carroll wrote: ''Twas brillig, and the slithy toves did gyre in the wabe.' Nonsense words — yet you know their word classes. Mei: Because of their jobs! 'Toves' follows 'the', so it's a...",
+    "summary": "Mr H: Lewis Carroll wrote: ''Twas brillig, and the slithy toves did gyre and gimble in the wabe.' Nonsense words — yet you know their word classes. Mei: Because of their jobs! 'Toves' follows 'the', so it's a...",
     "startSec": 56.95,
     "endSec": 138.3,
     "durationSec": 81.35,
@@ -9616,7 +9616,7 @@ export const SHORTS: ShortClip[] = [
       {
         "t": 58.75,
         "who": "mrh",
-        "text": "Mr H: Lewis Carroll wrote: ''Twas brillig, and the slithy toves did gyre in the wabe.' Nonsense words — yet you know their word classes."
+        "text": "Mr H: Lewis Carroll wrote: ''Twas brillig, and the slithy toves did gyre and gimble in the wabe.' Nonsense words — yet you know their word classes."
       },
       {
         "t": 68.24,
@@ -9771,7 +9771,7 @@ export const SHORTS: ShortClip[] = [
       {
         "t": 257.55,
         "who": "semi",
-        "text": "Semicolon: Never write ', however,'. Put me or Full Stop in front: 'I was tired; however, I kept going.'"
+        "text": "Semicolon: Never join two sentences with ', however,'. Put me or Full Stop in front: 'I was tired; however, I kept going.'"
       },
       {
         "t": 263.05,
@@ -9781,7 +9781,7 @@ export const SHORTS: ShortClip[] = [
       {
         "t": 273.96,
         "who": "kevin",
-        "text": "Kevin: Use me for lists — a missing Oxford comma cost a dairy company five million dollars in 2017! — and around removable non-defining clauses!"
+        "text": "Kevin: Use me for lists — a missing Oxford comma cost a dairy company five million dollars in 2018! — and around removable non-defining clauses!"
       },
       {
         "t": 284.03,

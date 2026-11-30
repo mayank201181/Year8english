@@ -23,7 +23,7 @@ const BAZAARS = {
   title: "In the Bazaars of Hyderabad",
   source: "Sarojini Naidu, The Bird of Time (1912) — public domain",
   text:
-    "What do you sell, O ye merchants?\nRichly your wares are displayed.\nTurbans of crimson and silver,\nTunics of purple brocade,\nMirrors with panels of amber,\nDaggers with handles of jade.\n\nWhat do you weigh, O ye vendors?\nSaffron and lentil and rice.\nWhat do you grind, O ye maidens?\nSandalwood, henna, and spice.\nWhat do you call, O ye pedlars?\nChessmen and ivory dice.\n\nWhat do you make, O ye goldsmiths?\nWristlet and anklet and ring,\nBells for the feet of blue pigeons\nFrail as a dragon-fly's wing,\nGirdles of gold for the dancers,\nScabbards of gold for the king.\n\nWhat do you cry, O ye fruitmen?\nCitron, pomegranate, and plum.\nWhat do you play, O musicians?\nCithar, sarangi and drum.\nWhat do you chant, O magicians?\nSpells for aeons to come.\n\nWhat do you weave, O ye flower-girls\nWith tassels of azure and red?\nCrowns for the brow of a bridegroom,\nChaplets to garland his bed,\nSheets of white blossoms new-gathered\nTo perfume the sleep of the dead.",
+    "What do you sell, O ye merchants?\nRichly your wares are displayed.\nTurbans of crimson and silver,\nTunics of purple brocade,\nMirrors with panels of amber,\nDaggers with handles of jade.\n\nWhat do you weigh, O ye vendors?\nSaffron and lentil and rice.\nWhat do you grind, O ye maidens?\nSandalwood, henna, and spice.\nWhat do you call, O ye pedlars?\nChessmen and ivory dice.\n\nWhat do you make, O ye goldsmiths?\nWristlet and anklet and ring,\nBells for the feet of blue pigeons\nFrail as a dragon-fly's wing,\nGirdles of gold for the dancers,\nScabbards of gold for the king.\n\nWhat do you cry, O ye fruitmen?\nCitron, pomegranate, and plum.\nWhat do you play, O musicians?\nCithar, sarangi and drum.\nWhat do you chant, O magicians?\nSpells for the aeons to come.\n\nWhat do you weave, O ye flower-girls\nWith tassels of azure and red?\nCrowns for the brow of a bridegroom,\nChaplets to garland his bed,\nSheets of white blossoms new-garnered\nTo perfume the sleep of the dead.",
   note:
     "Sarojini Naidu (1879–1949), nicknamed ‘the Nightingale of India’, was a poet and a leader in India’s struggle for independence from British rule. Hyderabad is a historic city in southern India famous for its markets. Glossary: wares = goods for sale; brocade = rich cloth woven with raised patterns; girdles = decorated belts; scabbards = sword sheaths; citron = a large lemon-like fruit; cithar, sarangi = stringed instruments; aeons = ages; chaplets = garlands for the head.",
 };
@@ -424,7 +424,7 @@ export const identityCulturePoetry: Topic = {
       themes: ["culture", "pride", "heritage"],
     },
     {
-      quote: "Sheets of white blossoms new-gathered / To perfume the sleep of the dead.",
+      quote: "Sheets of white blossoms new-garnered / To perfume the sleep of the dead.",
       source: "Sarojini Naidu, ‘In the Bazaars of Hyderabad’, final two lines",
       analysis:
         "The final stanza moves from wedding garlands to funeral flowers, so the market contains the whole cycle of life. ‘Sleep of the dead’ is a gentle euphemism, and ‘perfume’ appeals to smell, making even death part of a beautiful, continuing culture.",
@@ -1405,7 +1405,7 @@ export const identityCulturePoetry: Topic = {
           },
           {
             id: "idc-mcq-p2-q20",
-            extract: "Sheets of white blossoms new-gathered\nTo perfume the sleep of the dead.",
+            extract: "Sheets of white blossoms new-garnered\nTo perfume the sleep of the dead.",
             question: "‘The sleep of the dead’ is an example of…",
             options: ["Euphemism", "Onomatopoeia", "Oxymoron", "Hyperbole"],
             answerIndex: 0,

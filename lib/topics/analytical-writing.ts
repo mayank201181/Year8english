@@ -251,7 +251,7 @@ export const analyticalWriting: Topic = {
       text:
         "O, that this too too solid flesh would melt,\nThaw and resolve itself into a dew!\nOr that the Everlasting had not fix'd\nHis canon 'gainst self-slaughter! O God! God!\nHow weary, stale, flat and unprofitable,\nSeem to me all the uses of this world!\nFie on't! ah fie! 'tis an unweeded garden,\nThat grows to seed; things rank and gross in nature\nPossess it merely. That it should come to this!",
       note:
-        "Hamlet is alone after his mother has married his uncle Claudius barely two months after his father's death. 'solid' is the First Folio (1623) reading; the 1604 Quarto has 'sallied', which many editors print as 'sullied' (stained). the Everlasting = God; canon = law; self-slaughter = suicide; rank = foul-smelling, overgrown; merely = completely.",
+        "Hamlet is alone after his mother has married his uncle Claudius within a month of his father's death. 'solid' is the First Folio (1623) reading; the 1604 Quarto has 'sallied', which many editors print as 'sullied' (stained). the Everlasting = God; canon = law; self-slaughter = suicide; rank = foul-smelling, overgrown; merely = completely.",
     },
   ],
 
@@ -364,7 +364,7 @@ export const analyticalWriting: Topic = {
         "Shakespeare presents Romeo's love for Juliet as worshipful and all-consuming from the opening of the balcony scene. Seeing her at the window, Romeo declares that 'Juliet is the sun'. This metaphor places Juliet at the centre of his universe: just as the sun gives light and life to the earth, she now seems to be the source of everything that matters to him. The noun 'sun' connotes light, warmth and life itself, suggesting that before Juliet, Romeo was living in darkness, which is striking given that only hours earlier he was lovesick for Rosaline. Perhaps, then, Shakespeare is hinting that Romeo's feelings are as extreme as they are sudden. Yet the image also carries danger: the sun cannot be touched without burning, which subtly foreshadows how this blazing love will destroy them both.",
       annotations: [
         "Point uses the question's key words ('presents', 'feelings') and makes an arguable claim ('worshipful and all-consuming').",
-        "Evidence is two words, embedded smoothly in Romeo's sentence.",
+        "Evidence is four words, embedded smoothly in the writer's own sentence.",
         "Explains the method (metaphor), zooms in on 'sun' and its connotations.",
         "Uses tentative language ('Perhaps') and context within the play (Rosaline) for a perceptive twist.",
         "Final sentence links to the tragedy and the theme of fate, ending with a precise verb ('foreshadows').",
@@ -623,7 +623,7 @@ export const analyticalWriting: Topic = {
         answerIndex: 3,
         hint: "Read each option aloud. Which flows as one grammatical sentence with analysis attached?",
         explanation:
-          "The option ‘Hamlet finds life 'weary, stale, flat and…’ weaves the quotation into Hamlet's sentence and immediately analyses the list. The option ‘Hamlet is depressed. 'How weary, stale, flat…’ is the tempting one because it uses the right quotation, but it leaves a long quotation hanging between two sentences and analyses nothing.",
+          "The option ‘Hamlet finds life 'weary, stale, flat and…’ weaves the quotation into the writer's own sentence and immediately analyses the list. The option ‘Hamlet is depressed. 'How weary, stale, flat…’ is the tempting one because it uses the right quotation, but it leaves a long quotation hanging between two sentences and analyses nothing.",
         guideRef: "embedding-quotations",
       },
       {

@@ -388,7 +388,7 @@ export const spokenPoemAnalysis: Topic = {
         "Each point zooms in on short, embedded quotations and explains effect (e.g. 'only' proved wrong by the list).",
         "Terminology (polysyndeton, caesura, enjambment, quatrain) is always attached to an effect.",
         "Personal response is genuine and tentative, uses context as a bonus ('I'm not sure Thomas meant that…') rather than the main point.",
-        "The conclusion returns to the thesis but adds a final thought, so the talk feels like a journey. About 550 words: roughly four minutes at a calm pace.",
+        "The conclusion returns to the thesis but adds a final thought, so the talk feels like a journey. About 500 words: roughly four minutes at a calm pace.",
       ],
     },
     {
@@ -712,7 +712,7 @@ export const spokenPoemAnalysis: Topic = {
             keywords: ["peace", "nature", "escape", "city", "longing", "natural", "calm"],
           },
         ],
-        commonError: "Calling it simply 'alliteration' (there is a b-sound echo with 'bee-rows', but the key feature is the compound adjective) and not explaining what it suggests.",
+        commonError: "Calling it simply 'alliteration' (there is a b-sound echo with 'bean-rows', but the key feature is the compound adjective) and not explaining what it suggests.",
         guideRef: "second-read-annotate",
       },
       {

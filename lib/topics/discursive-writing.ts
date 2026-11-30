@@ -2029,7 +2029,7 @@ const qaP4: QA[] = [
     marks: 4,
     hint: "What kind of words are in each list, and how do they build?",
     modelAnswer:
-      "In Extract 1, the list 'squeezing, wrenching, grasping, scraping, clutching, covetous' is made of harsh verbs turned into adjectives, which suggests constant grabbing and greed, and the sounds are rough and spiky. In Extract 2, the list 'as good a friend, as good a master, and as good a man' builds through repetition of 'good', rising from friend to master to man, and then widens out to 'city, town, or borough, in the good old world'. The contrast suggests a complete reversal: the first list closes in on Scrooge's selfishness, while the second opens outwards, showing his goodness spreading to the whole world.",
+      "In Extract 1, the list 'squeezing, wrenching, grasping, scraping, clutching, covetous' is made mostly of harsh verbs turned into adjectives, which suggests constant grabbing and greed, and the sounds are rough and spiky. In Extract 2, the list 'as good a friend, as good a master, and as good a man' builds through repetition of 'good', rising from friend to master to man, and then widens out to 'city, town, or borough, in the good old world'. The contrast suggests a complete reversal: the first list closes in on Scrooge's selfishness, while the second opens outwards, showing his goodness spreading to the whole world.",
     markScheme: [
       { point: "Analyses the Extract 1 list (harsh, greed)", keywords: ["squeezing", "grasping", "harsh", "greed", "grabbing", "verbs", "clutching"] },
       { point: "Analyses the Extract 2 list (repetition of 'good', building)", keywords: ["as good a", "repetition", "repeated", "friend", "master", "builds"] },
@@ -2504,7 +2504,7 @@ export const discursiveWriting: Topic = {
       topic: "Building a body paragraph",
       device: "PEER: Point, Evidence, Explain, Reply",
       explanation:
-        "Make a Point, support it with Evidence, Explain what the evidence shows, then Reply to the opposing view (a counter-argument or rebuttal). The 'Reply' is what makes PEEL discursive.",
+        "Make a Point, support it with Evidence, Explain what the evidence shows, then Reply to the opposing view (a counter-argument or rebuttal). The 'Reply' is what makes PEER discursive.",
     },
     {
       topic: "Writing the conclusion",

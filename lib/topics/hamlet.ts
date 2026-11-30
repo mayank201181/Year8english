@@ -98,7 +98,7 @@ export const hamlet: Topic = {
       heading: "Soliloquies: thinking out loud",
       discovery: {
         problem:
-          "Read the first two lines of the soliloquy below aloud twice: once quickly and angrily, once slowly and wearily. Which reading suits the words better? Look at 'too too solid flesh' and 'weary, stale, flat and unprofitable' for clues.",
+          "Read the first six lines of the soliloquy below aloud twice: once quickly and angrily, once slowly and wearily. Which reading suits the words better? Look at 'too too solid flesh' and 'weary, stale, flat and unprofitable' for clues.",
         idea:
           "The slow, exhausted reading fits. The repetition 'too too' makes his body feel heavy, and the list of four adjectives drags, each one flatter than the last. Hamlet is not angry yet; he is depressed. A soliloquy lets the actor reveal mood through rhythm as much as meaning, and the audience learns Hamlet's private feelings before any ghost appears.",
       },
@@ -503,7 +503,7 @@ export const hamlet: Topic = {
       emoji: "💬",
       title: "Words we still use",
       detail:
-        "'To thine own self be true', 'neither a borrower nor a lender be', 'method in his madness', 'the lady doth protest too much', 'in my mind's eye' and 'brevity is the soul of wit' all come from Hamlet (some in altered form: Gertrude actually says 'The lady protests too much, methinks'). You use Shakespeare without knowing it.",
+        "'To thine own self be true', 'neither a borrower nor a lender be', 'method in his madness', 'the lady doth protest too much', 'in my mind's eye' and 'brevity is the soul of wit' all come from Hamlet (some in altered form: Gertrude actually says 'The lady doth protest too much, methinks', with 'methinks' at the end). You use Shakespeare without knowing it.",
     },
     {
       emoji: "🏰",

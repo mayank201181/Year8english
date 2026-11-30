@@ -72,7 +72,7 @@ export const descriptiveWritingExtras: TopicExtras = {
   bonusDiagrams: [
     {
       title: "Punctuation as timing",
-      svg: `<svg viewBox="0 0 360 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Punctuation as timing: comma short pause, semicolon balanced pause, colon held breath before a reveal, dash sudden jolt, full stop full stop">
+      svg: `<svg viewBox="0 0 360 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Punctuation as timing: comma short pause, semicolon balanced pause, colon held breath before a reveal, dash sudden jolt, full stop complete halt">
   <text x="180" y="20" font-size="14" font-weight="bold" text-anchor="middle" fill="#1f2937">Punctuation as timing</text>
   <text x="14" y="50" font-size="13" font-weight="bold" fill="#1e3a8a">,</text>
   <rect x="40" y="38" width="30" height="16" rx="4" fill="#bfdbfe"/>
