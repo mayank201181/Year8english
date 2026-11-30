@@ -2418,8 +2418,8 @@ export const SHORTS: ShortClip[] = [
     "title": "Mad blood and fortune's fool",
     "summary": "Kevin: In Act 2, Friar Laurence agrees to marry them secretly to end the feud, warning: 'Wisely and slow. They stumble that run fast.' Good pause! Mr H: And right before the wedding: 'These violent...",
     "startSec": 202.08,
-    "endSec": 273.47,
-    "durationSec": 71.39,
+    "endSec": 273.38,
+    "durationSec": 71.3,
     "embedHref": "/lessons/sitcom-romeo-and-juliet.html?embed=1#turning",
     "chapterId": "turning",
     "captions": [
@@ -2449,22 +2449,22 @@ export const SHORTS: ShortClip[] = [
         "text": "Romeo: I've literally just married your cousin an hour ago, Tybalt, so I love thee! (Dramatic irony: Mercutio doesn't know why!)"
       },
       {
-        "t": 243.39,
+        "t": 243.3,
         "who": "mercutio",
         "text": "Mercutio: Tybalt stabs me under Romeo's arm! Dying in prose, I still pun: 'Ask for me tomorrow, and you shall find me a grave man.'"
       },
       {
-        "t": 249.98,
+        "t": 249.9,
         "who": "mercutio",
         "text": "Mercutio: And because neither family is mine, I curse them both three times: 'A plague o' both your houses!'"
       },
       {
-        "t": 255.38,
+        "t": 255.29,
         "who": "romeo",
         "text": "Romeo: Grief-stricken, I kill Tybalt and cry: 'O, I am fortune's fool!' Prince Escalus banishes me to Mantua."
       },
       {
-        "t": 262.85,
+        "t": 262.76,
         "who": "mrh",
         "text": "Mr H: Right here the genre shifts: comedy and hope die with Mercutio. Every disaster after Act 3 Scene 1 flows from this street fight."
       }
@@ -2482,59 +2482,59 @@ export const SHORTS: ShortClip[] = [
     "totalInTopic": 8,
     "title": "Patriarchy, potion and a glooming peace",
     "summary": "Mr H: Act 3 Scene 5: patriarchy — a society where fathers rule daughters' lives. In Act 1, Lord Capulet said Juliet's consent mattered. Now she refuses Paris: Will: 'Hang thee, young baggage, disob...",
-    "startSec": 273.47,
-    "endSec": 368.03,
+    "startSec": 273.38,
+    "endSec": 367.94,
     "durationSec": 94.56,
     "embedHref": "/lessons/sitcom-romeo-and-juliet.html?embed=1#tomb",
     "chapterId": "tomb",
     "captions": [
       {
-        "t": 275.27,
+        "t": 275.18,
         "who": "mrh",
         "text": "Mr H: Act 3 Scene 5: patriarchy — a society where fathers rule daughters' lives. In Act 1, Lord Capulet said Juliet's consent mattered. Now she refuses Paris:"
       },
       {
-        "t": 288.44,
+        "t": 288.35,
         "who": "will",
         "text": "Will: 'Hang thee, young baggage, disobedient wretch! ... get thee to church o' Thursday, / Or never after look me in the face.'"
       },
       {
-        "t": 296.58,
+        "t": 296.5,
         "who": "juliet",
         "text": "Juliet: Violent imperatives and insults! My mother turns away, even the Nurse says marry Paris. Alone in Act 4 Scene 3, I face the 42-hour potion."
       },
       {
-        "t": 306.0,
+        "t": 305.91,
         "who": "juliet",
         "text": "Juliet: My soliloquy asks terrifying rhetorical questions — 'What if it be a poison?' — yet I drink: 'My dismal scene I needs must act alone.'"
       },
       {
-        "t": 314.62,
+        "t": 314.53,
         "who": "mei",
         "text": "Mei: And the Friar's letter explaining the plan? Blocked because Friar John gets quarantined for plague! Mercutio's curse came true!"
       },
       {
-        "t": 322.96,
+        "t": 322.87,
         "who": "mrh",
         "text": "Mr H: Fate versus free will: the stars and the plague look like fate, yet the feud, Romeo's rage, Capulet's rush and haste are human choices. Argue both."
       },
       {
-        "t": 334.48,
+        "t": 334.39,
         "who": "romeo",
         "text": "Romeo: Act 5 Scene 3, the tomb. Thinking Juliet dead, I drink poison: 'Thus with a kiss I die' — seconds before she wakes!"
       },
       {
-        "t": 342.33,
+        "t": 342.25,
         "who": "nib",
         "text": "Nib: Juliet takes Romeo's dagger. Only over their children's bodies do the fathers shake hands. Prince Escalus closes with a rhyming couplet:"
       },
       {
-        "t": 352.63,
+        "t": 352.55,
         "who": "will",
         "text": "Will: 'For never was a story of more woe / Than this of Juliet and her Romeo.' 'A glooming peace' — peace, at a terrible price."
       },
       {
-        "t": 361.06,
+        "t": 360.97,
         "who": "mei",
         "text": "Mei: Three stars! Devastating, brilliant... and Friar Laurence should lose his teaching licence."
       }
@@ -2552,49 +2552,49 @@ export const SHORTS: ShortClip[] = [
     "totalInTopic": 8,
     "title": "Eight Bs and the PEEL ladder",
     "summary": "Mei: Plot in eight Bs: Brawl, Ball, Balcony, Bride, Blood, Banished, Bottle, Burial! Boom! Mr H: Mug Eleven is ready. Question: How does Shakespeare present Romeo's feelings for Juliet in Act 2 Sce...",
-    "startSec": 368.03,
-    "endSec": 425.46,
-    "durationSec": 57.43,
+    "startSec": 367.94,
+    "endSec": 425.38,
+    "durationSec": 57.44,
     "embedHref": "/lessons/sitcom-romeo-and-juliet.html?embed=1#peel",
     "chapterId": "peel",
     "captions": [
       {
-        "t": 369.83,
+        "t": 369.74,
         "who": "mei",
         "text": "Mei: Plot in eight Bs: Brawl, Ball, Balcony, Bride, Blood, Banished, Bottle, Burial! Boom!"
       },
       {
-        "t": 376.44,
+        "t": 376.36,
         "who": "mrh",
         "text": "Mr H: Mug Eleven is ready. Question: How does Shakespeare present Romeo's feelings for Juliet in Act 2 Scene 2?"
       },
       {
-        "t": 384.69,
+        "t": 384.61,
         "who": "mei",
         "text": "Mei: Point: Shakespeare presents Romeo's love for Juliet as overwhelming and almost worshipful."
       },
       {
-        "t": 390.87,
+        "t": 390.78,
         "who": "mei",
         "text": "Mei: Evidence: seeing her at the window at night, he declares 'Juliet is the sun' and urges her to 'kill the envious moon'."
       },
       {
-        "t": 398.39,
+        "t": 398.31,
         "who": "mei",
         "text": "Mei: Explain: the metaphor makes her the centre of light and life in Verona's darkness, while personifying the pale moon rejects cold Rosaline."
       },
       {
-        "t": 407.89,
+        "t": 407.8,
         "who": "mei",
         "text": "Mei: Link: however, the violent verb 'kill' hints that even tender love here speaks the language of death, foreshadowing the tomb."
       },
       {
-        "t": 415.89,
+        "t": 415.8,
         "who": "kevin",
         "text": "Kevin: She said 'however', zoomed in on 'kill', AND put me right after 'however'! Best day of my life!"
       },
       {
-        "t": 421.52,
+        "t": 421.44,
         "who": "mrh",
         "text": "Mr H: *Sigh.* Top band. Don't let it go to your head."
       }
@@ -2612,59 +2612,59 @@ export const SHORTS: ShortClip[] = [
     "totalInTopic": 8,
     "title": "Save yourself some marks",
     "summary": "Narrator: Before Tybalt challenges the whiteboard to a duel, here are your memory hooks and six exam traps. Mei: Plot: 8 Bs. Sonnet: 4 + 4 + 4 + 2 = 14. Six deaths: My Teacher Paints Really Joyful ...",
-    "startSec": 425.46,
-    "endSec": 507.48,
-    "durationSec": 82.02,
+    "startSec": 425.38,
+    "endSec": 507.39,
+    "durationSec": 82.01,
     "embedHref": "/lessons/sitcom-romeo-and-juliet.html?embed=1#recap",
     "chapterId": "recap",
     "captions": [
       {
-        "t": 427.26,
+        "t": 427.18,
         "who": "narr",
         "text": "Narrator: Before Tybalt challenges the whiteboard to a duel, here are your memory hooks and six exam traps."
       },
       {
-        "t": 433.26,
+        "t": 433.17,
         "who": "mei",
         "text": "Mei: Plot: 8 Bs. Sonnet: 4 + 4 + 4 + 2 = 14. Six deaths: My Teacher Paints Really Joyful Landscapes — Mercutio, Tybalt, Paris, Romeo, Juliet, Lady Montague!"
       },
       {
-        "t": 447.51,
+        "t": 447.42,
         "who": "juliet",
         "text": "Juliet: One! 'Wherefore art thou Romeo?' means WHY are you a Montague — never 'where are you hiding'!"
       },
       {
-        "t": 452.85,
+        "t": 452.76,
         "who": "romeo",
         "text": "Romeo: Two! The whole play takes about four days, Sunday to Thursday — NOT months!"
       },
       {
-        "t": 457.56,
+        "t": 457.48,
         "who": "tybalt",
         "text": "Tybalt: Three! I am Juliet's cousin, NOT her brother! And Mercutio belongs to neither family — he's the Prince's kinsman!"
       },
       {
-        "t": 465.67,
+        "t": 465.59,
         "who": "mercutio",
         "text": "Mercutio: Four! Act 3 Scene 1 is the turning point! Don't confuse it with Act 5 Scene 3, which is the catastrophe."
       },
       {
-        "t": 471.86,
+        "t": 471.77,
         "who": "mrh",
         "text": "Mr H: Five! On fate versus free will, never pick only one. Show how human haste and hatred work with 'star-crossed' fate."
       },
       {
-        "t": 480.42,
+        "t": 480.33,
         "who": "nib",
         "text": "Nib: Six! Don't retell the plot, darling! Embed two-to-five-word quotes and zoom in on single words and effects."
       },
       {
-        "t": 488.42,
+        "t": 488.33,
         "who": "mei",
         "text": "Mei: Final Term 1 Shakespeare verdict for Romeo and Juliet: four stars. Gorgeous poetry, minus one star because a single delivered WhatsApp would've saved six lives."
       },
       {
-        "t": 499.74,
+        "t": 499.65,
         "who": "will",
         "text": "Will: In 1595 we had carrier friars, Mei! Four stars across Term 1 — I'll take it!"
       }
@@ -2682,79 +2682,79 @@ export const SHORTS: ShortClip[] = [
     "totalInTopic": 8,
     "title": "Romeo and Juliet — Quick-Fire Quiz",
     "summary": "Mr H: Quick-fire quiz! Say each answer out loud before it appears. Mr H: What poetic form is the Prologue, and how many lines does it have?",
-    "startSec": 507.48,
-    "endSec": 611.46,
-    "durationSec": 103.98,
+    "startSec": 507.39,
+    "endSec": 611.38,
+    "durationSec": 103.99,
     "embedHref": "/lessons/sitcom-romeo-and-juliet.html?embed=1#quiz",
     "chapterId": "quiz",
     "captions": [
       {
-        "t": 509.28,
+        "t": 509.19,
         "who": "mrh",
         "text": "Mr H: Quick-fire quiz! Say each answer out loud before it appears."
       },
       {
-        "t": 514.04,
+        "t": 513.95,
         "who": "mrh",
         "text": "Mr H: What poetic form is the Prologue, and how many lines does it have?"
       },
       {
-        "t": 522.62,
+        "t": 522.54,
         "who": "nib",
         "text": "Nib: A Shakespearean sonnet: 14 lines of iambic pentameter (4 + 4 + 4 + 2)."
       },
       {
-        "t": 529.98,
+        "t": 529.9,
         "who": "mrh",
         "text": "Mr H: How do Romeo's oxymorons about Rosaline contrast with his first lines to Juliet in Act 1 Scene 5?"
       },
       {
-        "t": 542.39,
+        "t": 542.3,
         "who": "juliet",
         "text": "Juliet: Rosaline gets one-sided Petrarchan clichés; Romeo and I share a mutual sonnet of sacred pilgrim imagery!"
       },
       {
-        "t": 549.58,
+        "t": 549.49,
         "who": "mrh",
         "text": "Mr H: Which scene is the turning point of the play, and who curses 'A plague o' both your houses!'?"
       },
       {
-        "t": 559.4,
+        "t": 559.32,
         "who": "mercutio",
         "text": "Mercutio: Act 3 Scene 1 — and I do, Mercutio, because neither feuding house is mine!"
       },
       {
-        "t": 563.69,
+        "t": 563.61,
         "who": "mrh",
         "text": "Mr H: Over roughly how many days does Shakespeare compress the entire story of Romeo and Juliet?"
       },
       {
-        "t": 574.28,
+        "t": 574.2,
         "who": "romeo",
         "text": "Romeo: About four days — from Sunday morning to Thursday before dawn!"
       },
       {
-        "t": 578.12,
+        "t": 578.04,
         "who": "mrh",
         "text": "Mr H: In Act 3 Scene 5, what does Lord Capulet's explosion ('disobedient wretch!') reveal about Verona's society?"
       },
       {
-        "t": 590.55,
+        "t": 590.46,
         "who": "mei",
         "text": "Mei: Patriarchy: fathers controlled daughters' marriages and expected total obedience."
       },
       {
-        "t": 596.01,
+        "t": 595.92,
         "who": "mrh",
         "text": "Mr H: Brilliant work. Now try the Romeo and Juliet quiz in your English Lab."
       },
       {
-        "t": 601.85,
+        "t": 601.76,
         "who": "tybalt",
         "text": "Tybalt: Who just removed me from the Year 8 WhatsApp group?!"
       },
       {
-        "t": 605.71,
+        "t": 605.63,
         "who": "mei",
         "text": "Mei: Group admin privileges, Tybalt. Wisely and slow."
       }
@@ -3013,8 +3013,8 @@ export const SHORTS: ShortClip[] = [
     "title": "Conflict, subtext & shaping pace",
     "summary": "Narrator: Break time. Mei has a curry puff and a scene where everyone agrees politely. Clapper: Boring! Conflict is the engine of drama: a want plus an obstacle, either external between characters ...",
     "startSec": 249.97,
-    "endSec": 331.4,
-    "durationSec": 81.43,
+    "endSec": 333.11,
+    "durationSec": 83.14,
     "embedHref": "/lessons/sitcom-script-writing.html?embed=1#subtext",
     "chapterId": "subtext",
     "captions": [
@@ -3044,32 +3044,32 @@ export const SHORTS: ShortClip[] = [
         "text": "Will: When the Nurse swears her advice to marry Paris comes from her heart and soul, 'else beshrew them both', Juliet answers one word: 'Amen!' Polite on top; a secret curse underneath!"
       },
       {
-        "t": 284.77,
+        "t": 286.48,
         "who": "nib",
         "text": "Nib: Add dramatic irony: when the audience knows about Juliet's sleeping potion, 'Your mother will weep' breaks our hearts."
       },
       {
-        "t": 293.27,
+        "t": 294.98,
         "who": "clapper",
         "text": "Clapper: Now shape the journey: arrive late, leave early! Start right near the conflict, and cut out before the tension drains."
       },
       {
-        "t": 299.61,
+        "t": 301.31,
         "who": "mrh",
         "text": "Mr H: Climb from set-up to complication, escalation, and a turning point where power shifts."
       },
       {
-        "t": 305.98,
+        "t": 307.69,
         "who": "will",
         "text": "Will: Then end on a cliffhanger, like Juliet's chilling final line in Act 3 Scene 5: 'If all else fail, myself have power to die.'"
       },
       {
-        "t": 314.98,
+        "t": 316.69,
         "who": "brack",
         "text": "Bracket: Control pace! Short lines and interruptions speed up; a (Pause.) or a tiny (Beat.) makes silence the loudest thing in the room!"
       },
       {
-        "t": 322.75,
+        "t": 324.46,
         "who": "nib",
         "text": "Nib: And use juxtaposition: placing light chatter right before tragedy makes the drop feel twice as steep."
       }
@@ -3087,69 +3087,69 @@ export const SHORTS: ShortClip[] = [
     "totalInTopic": 8,
     "title": "Stagecraft & adapting Shakespeare",
     "summary": "Narrator: Period 3. The school hall. Clapper has claimed the stage. Clapper: Stagecraft tells the story visually! Remember: Some People Can't Leave Sound Behind — Set, Props, Costume, Lighting, Sou...",
-    "startSec": 331.4,
-    "endSec": 417.17,
+    "startSec": 333.11,
+    "endSec": 418.88,
     "durationSec": 85.77,
     "embedHref": "/lessons/sitcom-script-writing.html?embed=1#stage",
     "chapterId": "stage",
     "captions": [
       {
-        "t": 333.2,
+        "t": 334.9,
         "who": "narr",
         "text": "Narrator: Period 3. The school hall. Clapper has claimed the stage."
       },
       {
-        "t": 337.03,
+        "t": 338.74,
         "who": "clapper",
         "text": "Clapper: Stagecraft tells the story visually! Remember: Some People Can't Leave Sound Behind — Set, Props, Costume, Lighting, Sound, Blocking!"
       },
       {
-        "t": 344.61,
+        "t": 346.31,
         "who": "nib",
         "text": "Nib: Plus two spatial tools: proxemics — distance between actors showing closeness or rejection — and levels, where height signals status."
       },
       {
-        "t": 354.81,
+        "t": 356.51,
         "who": "mei",
         "text": "Mei: So if Juliet steps left, I write 'stage left' for the left side I'm looking at?"
       },
       {
-        "t": 359.88,
+        "t": 361.58,
         "who": "brack",
         "text": "Bracket: Trap! Stage directions use the actor's view, facing the audience! Stage left is the audience's right."
       },
       {
-        "t": 366.73,
+        "t": 368.44,
         "who": "clapper",
         "text": "Clapper: Downstage is nearest the audience, upstage furthest away, and downstage centre is the power spot for a soliloquy under a spotlight!"
       },
       {
-        "t": 374.33,
+        "t": 376.03,
         "who": "mrh",
         "text": "Mr H: For your Shakespeare adaptation, pick one of three routes: modernise the setting, write an offstage missing scene, or flip the viewpoint."
       },
       {
-        "t": 383.71,
+        "t": 385.42,
         "who": "will",
         "text": "Will: Tell the island through Caliban's eyes, echoing 'This island's mine, by Sycorax my mother' — or show Ophelia alone with Hamlet's letters!"
       },
       {
-        "t": 392.98,
+        "t": 394.68,
         "who": "mrh",
         "text": "Mr H: Keep the dramatic core, echo a real quotation, and stay consistent with the play's facts: the Nurse never learns about the potion."
       },
       {
-        "t": 402.45,
+        "t": 404.16,
         "who": "will",
         "text": "Will: And give Caliban swagger. I invented 'swagger', you know."
       },
       {
-        "t": 406.99,
+        "t": 408.69,
         "who": "nib",
         "text": "Nib: Earliest recorded user, Will. Not the same thing."
       },
       {
-        "t": 411.3,
+        "t": 413.0,
         "who": "mei",
         "text": "Mei: Missing scene chosen, blackout ending locked. Up to three and a half stars!"
       }
@@ -3167,59 +3167,59 @@ export const SHORTS: ShortClip[] = [
     "totalInTopic": 8,
     "title": "Writing the reflective commentary",
     "summary": "Narrator: Period 4. Mei finishes her script and writes: 'In my scene, Juliet comes home and hides the potion.' Mr H: Mei. I have just read your script. Never retell your own plot. Tell me why.",
-    "startSec": 417.17,
-    "endSec": 495.97,
+    "startSec": 418.88,
+    "endSec": 497.68,
     "durationSec": 78.8,
     "embedHref": "/lessons/sitcom-script-writing.html?embed=1#commentary",
     "chapterId": "commentary",
     "captions": [
       {
-        "t": 418.97,
+        "t": 420.68,
         "who": "narr",
         "text": "Narrator: Period 4. Mei finishes her script and writes: 'In my scene, Juliet comes home and hides the potion.'"
       },
       {
-        "t": 425.35,
+        "t": 427.06,
         "who": "mrh",
         "text": "Mr H: Mei. I have just read your script. Never retell your own plot. Tell me why."
       },
       {
-        "t": 430.96,
+        "t": 432.67,
         "who": "nib",
         "text": "Nib: A commentary proves every choice was deliberate! Write in the first person: cover purpose, audience, intended effect, and links to Shakespeare."
       },
       {
-        "t": 441.48,
+        "t": 443.19,
         "who": "nib",
         "text": "Nib: Build each paragraph with CQTEL — 'Can Quiet Teens Explain Lines?': Choice, Quote your own script, Term, Effect, Link!"
       },
       {
-        "t": 451.49,
+        "t": 453.2,
         "who": "mei",
         "text": "Mei: Right! Point and Choice: I used dramatic irony to show the silent break in trust between Juliet and the Nurse."
       },
       {
-        "t": 459.01,
+        "t": 460.72,
         "who": "mei",
         "text": "Mei: Evidence — quoting myself! The Nurse says 'Your mother will weep', while Juliet stands 'very still beneath the veil'."
       },
       {
-        "t": 466.04,
+        "t": 467.74,
         "who": "mei",
         "text": "Mei: Explain: the audience knows the potion will fake Juliet's death, turning wedding joy into grief and the veil into a shroud."
       },
       {
-        "t": 474.21,
+        "t": 475.92,
         "who": "mei",
         "text": "Mei: Link: this foreshadows the family mourning Juliet in Act 4 Scene 5, echoing her secret 'Amen!' in Act 3 Scene 5."
       },
       {
-        "t": 483.13,
+        "t": 484.83,
         "who": "mrh",
         "text": "Mr H: Finish with one honest sentence of evaluation — what you'd sharpen in a redraft."
       },
       {
-        "t": 489.18,
+        "t": 490.89,
         "who": "mrh",
         "text": "Mr H: Self-quotation embedded. Terminology exact. That... will score very well."
       }
@@ -3237,64 +3237,64 @@ export const SHORTS: ShortClip[] = [
     "totalInTopic": 8,
     "title": "Save yourself some marks",
     "summary": "Narrator: Five minutes to Period 5. Six exam traps before you hand it in. Mei: Hooks first! SCRIPT for layout; See it? Hear it? Or cut it; Some People Can't Leave Sound Behind; and CQTEL for commen...",
-    "startSec": 495.97,
-    "endSec": 565.69,
-    "durationSec": 69.72,
+    "startSec": 497.68,
+    "endSec": 567.39,
+    "durationSec": 69.71,
     "embedHref": "/lessons/sitcom-script-writing.html?embed=1#recap",
     "chapterId": "recap",
     "captions": [
       {
-        "t": 497.77,
+        "t": 499.48,
         "who": "narr",
         "text": "Narrator: Five minutes to Period 5. Six exam traps before you hand it in."
       },
       {
-        "t": 502.63,
+        "t": 504.33,
         "who": "mei",
         "text": "Mei: Hooks first! SCRIPT for layout; See it? Hear it? Or cut it; Some People Can't Leave Sound Behind; and CQTEL for commentary!"
       },
       {
-        "t": 511.85,
+        "t": 513.55,
         "who": "brack",
         "text": "Bracket: One. Never write invisible thoughts like '(remembering last summer)'. If we can't see or hear it, cut it!"
       },
       {
-        "t": 518.31,
+        "t": 520.02,
         "who": "kevin",
         "text": "Kevin: Two. CAPITALS and a colon in the margin, no speech marks, and stage directions in the present tense!"
       },
       {
-        "t": 524.89,
+        "t": 526.59,
         "who": "nib",
         "text": "Nib: Three. Don't slap '(angrily)' on every line, and give each character a distinct idiolect."
       },
       {
-        "t": 531.69,
+        "t": 533.4,
         "who": "clapper",
         "text": "Clapper: Four. Stage left is the actor's left facing the crowd — downstage is closest to the audience!"
       },
       {
-        "t": 537.16,
+        "t": 538.87,
         "who": "will",
         "text": "Will: Five. In an adaptation, stay consistent with my play's events — don't tell the Nurse about the potion!"
       },
       {
-        "t": 544.37,
+        "t": 546.08,
         "who": "mrh",
         "text": "Mr H: Six. Never retell your plot in the commentary. Quote your own script, name the device, and explain the intended effect."
       },
       {
-        "t": 553.15,
+        "t": 554.86,
         "who": "narr",
         "text": "Narrator: Period 5. Mei hands it in."
       },
       {
-        "t": 555.62,
+        "t": 557.33,
         "who": "mei",
         "text": "Mei: Script writing: four stars. Deducting one because I had to analyse myself."
       },
       {
-        "t": 561.24,
+        "t": 562.94,
         "who": "brack",
         "text": "Bracket: Bracket, Exeunt, pursued by a school bell!"
       }
@@ -3312,79 +3312,79 @@ export const SHORTS: ShortClip[] = [
     "totalInTopic": 8,
     "title": "Script Writing & Commentary — Quick-Fire Quiz",
     "summary": "Mr H: Quick-fire quiz! Say each answer out loud before it appears. Mr H: Do dialogue lines in a playscript use speech marks?",
-    "startSec": 565.69,
-    "endSec": 653.0,
+    "startSec": 567.39,
+    "endSec": 654.7,
     "durationSec": 87.31,
     "embedHref": "/lessons/sitcom-script-writing.html?embed=1#quiz",
     "chapterId": "quiz",
     "captions": [
       {
-        "t": 567.49,
+        "t": 569.2,
         "who": "mrh",
         "text": "Mr H: Quick-fire quiz! Say each answer out loud before it appears."
       },
       {
-        "t": 572.25,
+        "t": 573.95,
         "who": "mrh",
         "text": "Mr H: Do dialogue lines in a playscript use speech marks?"
       },
       {
-        "t": 580.0,
+        "t": 581.71,
         "who": "brack",
         "text": "Bracket: No! Character name in CAPITALS with a colon, no speech marks, and stage directions in the present tense."
       },
       {
-        "t": 586.53,
+        "t": 588.24,
         "who": "mrh",
         "text": "Mr H: What do we call the hidden meaning beneath what a character says aloud?"
       },
       {
-        "t": 594.92,
+        "t": 596.63,
         "who": "mei",
         "text": "Mei: Subtext — the nine-tenths of the iceberg under the surface."
       },
       {
-        "t": 598.51,
+        "t": 600.22,
         "who": "mrh",
         "text": "Mr H: Rapid alternating one-line exchanges in an argument — what is the technical term?"
       },
       {
-        "t": 608.87,
+        "t": 610.57,
         "who": "nib",
         "text": "Nib: Stichomythia."
       },
       {
-        "t": 610.83,
+        "t": 612.53,
         "who": "mrh",
         "text": "Mr H: Where is downstage, and whose left is stage left?"
       },
       {
-        "t": 618.52,
+        "t": 620.23,
         "who": "clapper",
         "text": "Clapper: Downstage is nearest the audience, and stage left is the actor's left!"
       },
       {
-        "t": 622.57,
+        "t": 624.28,
         "who": "mrh",
         "text": "Mr H: In a reflective commentary, should you retell your plot or quote your own script to explain why?"
       },
       {
-        "t": 632.91,
+        "t": 634.62,
         "who": "mei",
         "text": "Mei: Quote your own script, name the technique, explain the intended effect, and link to Shakespeare!"
       },
       {
-        "t": 638.62,
+        "t": 640.33,
         "who": "mrh",
         "text": "Mr H: Brilliant work. Now try the Script Writing & Commentary quiz in your English Lab."
       },
       {
-        "t": 644.98,
+        "t": 646.68,
         "who": "will",
         "text": "Will: Wait — did nobody use my bear?"
       },
       {
-        "t": 648.38,
+        "t": 650.09,
         "who": "clapper",
         "text": "Clapper: Save the bear for the sequel, Will. Cut!"
       }
@@ -4743,8 +4743,8 @@ export const SHORTS: ShortClip[] = [
     "title": "Migration, place & two worlds",
     "summary": "Narrator: Thursday. The library. Suitcase is unpacking two worlds. Suitcase: Migration poems live between displacement — feeling uprooted and out of place — and belonging.",
     "startSec": 217.69,
-    "endSec": 293.4,
-    "durationSec": 75.71,
+    "endSec": 293.61,
+    "durationSec": 75.92,
     "embedHref": "/lessons/sitcom-identity-culture-poetry.html?embed=1#belonging",
     "chapterId": "belonging",
     "captions": [
@@ -4764,32 +4764,32 @@ export const SHORTS: ShortClip[] = [
         "text": "Suitcase: In Grace Nichols's *Island Man*, a Caribbean man in London wakes to 'the sound of blue surf' on his 'emerald island' before traffic drags him to 'Another London day'."
       },
       {
-        "t": 242.14,
+        "t": 242.35,
         "who": "nib",
         "text": "Nib: Warm blue-green nature clashes with 'grey metallic' city noise, and unpunctuated lines drift across the page like waves."
       },
       {
-        "t": 252.06,
+        "t": 252.28,
         "who": "lexi",
         "text": "Lexi: Yet in *Hurricane Hits England*, a storm from home teaches the speaker that 'the earth is the earth is the earth' — belonging in both places!"
       },
       {
-        "t": 261.92,
+        "t": 262.13,
         "who": "suitcase",
         "text": "Suitcase: Now flip to the welcoming shore! Emma Lazarus wrote *The New Colossus* in 1883 for the Statue of Liberty's pedestal:"
       },
       {
-        "t": 270.56,
+        "t": 270.77,
         "who": "lexi",
         "text": "Lexi: 'Mother of Exiles... Give me your tired, your poor, / Your huddled masses yearning to breathe free.'"
       },
       {
-        "t": 276.47,
+        "t": 276.69,
         "who": "mei",
         "text": "Mei: And what if you've moved countries three times, like half of Banyan Hill? A third culture kid!"
       },
       {
-        "t": 282.3,
+        "t": 282.51,
         "who": "mei",
         "text": "Mei: In *Where Are You From?*, the Singapore MRT says 'please mind the platform gap', and the speaker thinks: 'Maybe I am the gap' — where doors open both ways!"
       }
@@ -4807,59 +4807,59 @@ export const SHORTS: ShortClip[] = [
     "totalInTopic": 8,
     "title": "Masks, form & zooming in",
     "summary": "Narrator: School hall. How poets answer prejudice through form and single words. Mr H: Paul Laurence Dunbar, son of formerly enslaved parents, wrote *We Wear the Mask* in 1895: 'We wear the mask th...",
-    "startSec": 293.4,
-    "endSec": 403.47,
-    "durationSec": 110.07,
+    "startSec": 293.61,
+    "endSec": 405.24,
+    "durationSec": 111.63,
     "embedHref": "/lessons/sitcom-identity-culture-poetry.html?embed=1#masks",
     "chapterId": "masks",
     "captions": [
       {
-        "t": 295.2,
+        "t": 295.41,
         "who": "narr",
         "text": "Narrator: School hall. How poets answer prejudice through form and single words."
       },
       {
-        "t": 299.65,
+        "t": 299.86,
         "who": "mrh",
         "text": "Mr H: Paul Laurence Dunbar, son of formerly enslaved parents, wrote *We Wear the Mask* in 1895: 'We wear the mask that grins and lies' and 'With torn and bleeding hearts we smile.'"
       },
       {
-        "t": 312.73,
+        "t": 312.94,
         "who": "nib",
         "text": "Nib: Dunbar chooses a strict rondeau: only two rhyme sounds plus the returning refrain 'We wear the mask' — trapping the collective 'We' just like the mask itself!"
       },
       {
-        "t": 324.35,
+        "t": 324.57,
         "who": "lexi",
         "text": "Lexi: Whereas John Agard uses free verse! In *Half-Caste*, he mocks the label with Picasso and Tchaikovsky's black-and-white keys, telling the listener to return with 'de whole of yu eye'!"
       },
       {
-        "t": 336.92,
+        "t": 337.13,
         "who": "lexi",
         "text": "Lexi: And in *Checking Out Me History*, the refrain 'Dem tell me' exposes Eurocentric schooling before turning to pride: 'I carving out me identity'!"
       },
       {
-        "t": 347.37,
+        "t": 347.59,
         "who": "kevin",
         "text": "Kevin: And look at Emily Dickinson's dashes in 'I'm Nobody! Who are you? / Are you – Nobody – too?'! Every dash is a caesura — a conspiratorial whisper with me!"
       },
       {
-        "t": 357.78,
+        "t": 358.0,
         "who": "mrh",
         "text": "Mr H: In 1912, Rabindranath Tagore — first non-European winner of the Nobel Prize in Literature, in 1913 — built one prayer-sentence of anaphora, repeating 'Where...' seven times!"
       },
       {
-        "t": 370.29,
+        "t": 372.06,
         "who": "nib",
         "text": "Nib: To zoom in on one word, use D-C-E-L — 'Dogs Chase Every Lizard': Denotation, Connotations, Effect, Link!"
       },
       {
-        "t": 378.95,
+        "t": 380.72,
         "who": "suitcase",
         "text": "Suitcase: Compare Lazarus writing 'huddled masses' instead of 'crowded': *huddled* connotes cold, fear, and pressing together for warmth, building instant sympathy!"
       },
       {
-        "t": 390.21,
+        "t": 391.99,
         "who": "mei",
         "text": "Mei: In Tagore's 'narrow domestic walls', *walls* denotes barriers, but connotes petty prejudices splitting humanity into 'fragments' before 'let my country awake'! Four stars!"
       }
@@ -4877,49 +4877,49 @@ export const SHORTS: ShortClip[] = [
     "totalInTopic": 8,
     "title": "Comparing two poems & PEEL",
     "summary": "Mr H: Exam time: comparing two poems. Remember Many Musicians Compose — compare Message, Methods, and Context. Mr H: Never write all about Poem A and then all about Poem B. That's a block compariso...",
-    "startSec": 403.47,
-    "endSec": 483.43,
+    "startSec": 405.24,
+    "endSec": 485.2,
     "durationSec": 79.96,
     "embedHref": "/lessons/sitcom-identity-culture-poetry.html?embed=1#compare",
     "chapterId": "compare",
     "captions": [
       {
-        "t": 405.27,
+        "t": 407.04,
         "who": "mrh",
         "text": "Mr H: Exam time: comparing two poems. Remember Many Musicians Compose — compare Message, Methods, and Context."
       },
       {
-        "t": 413.93,
+        "t": 415.7,
         "who": "mrh",
         "text": "Mr H: Never write all about Poem A and then all about Poem B. That's a block comparison, and it drops marks."
       },
       {
-        "t": 421.57,
+        "t": 423.34,
         "who": "nib",
         "text": "Nib: Write an integrated comparison! Put both poems in every paragraph, joined by comparative connectives: *similarly, both, whereas, in contrast*."
       },
       {
-        "t": 434.33,
+        "t": 436.1,
         "who": "lexi",
         "text": "Lexi: Compare responses to prejudice: while Dunbar's speakers hide pain behind a collective 'we' in a strict rondeau, Agard's speaker confronts 'yu' directly in free verse!"
       },
       {
-        "t": 444.82,
+        "t": 446.6,
         "who": "mei",
         "text": "Mei: Now our PEEL ladder on Dunbar! Point: Dunbar shows prejudice forcing a whole community to hide suffering behind a false smile."
       },
       {
-        "t": 453.49,
+        "t": 455.26,
         "who": "mei",
         "text": "Mei: Evidence & Explain: the personified mask 'grins and lies' over 'torn and bleeding hearts'; 'grins' connotes a frozen, painful grimace rather than joy."
       },
       {
-        "t": 463.86,
+        "t": 465.63,
         "who": "mei",
         "text": "Mei: Link: speaking as 'we' in 1890s America, the inescapable refrain turns the smile into collective survival armour."
       },
       {
-        "t": 472.1,
+        "t": 473.87,
         "who": "mrh",
         "text": "Mr H: And when you write your own identity poem or spoken analysis: signpost clearly, avoid stereotypes, and pick one concrete family detail."
       }
@@ -4937,59 +4937,59 @@ export const SHORTS: ShortClip[] = [
     "totalInTopic": 8,
     "title": "Save yourself some marks",
     "summary": "Narrator: Back at the hawker table. Six identity-poetry exam traps. Mei: Hooks! PLACE for themes; D-C-E-L — Dogs Chase Every Lizard; Many Musicians Compose; and PEEL!",
-    "startSec": 483.43,
-    "endSec": 554.87,
+    "startSec": 485.2,
+    "endSec": 556.64,
     "durationSec": 71.44,
     "embedHref": "/lessons/sitcom-identity-culture-poetry.html?embed=1#recap",
     "chapterId": "recap",
     "captions": [
       {
-        "t": 485.23,
+        "t": 487.0,
         "who": "narr",
         "text": "Narrator: Back at the hawker table. Six identity-poetry exam traps."
       },
       {
-        "t": 489.6,
+        "t": 491.37,
         "who": "mei",
         "text": "Mei: Hooks! PLACE for themes; D-C-E-L — Dogs Chase Every Lizard; Many Musicians Compose; and PEEL!"
       },
       {
-        "t": 497.06,
+        "t": 498.84,
         "who": "lexi",
         "text": "Lexi: One. Never call dialect or Creole spelling 'bad grammar' — analyse why the poet chose that voice!"
       },
       {
-        "t": 503.38,
+        "t": 505.15,
         "who": "nib",
         "text": "Nib: Two. Don't bolt on biography! Use context only to explain a choice inside the poem."
       },
       {
-        "t": 510.47,
+        "t": 512.24,
         "who": "kevin",
         "text": "Kevin: Three. Say 'the speaker', not automatically 'the poet', and embed short quotations!"
       },
       {
-        "t": 515.42,
+        "t": 517.19,
         "who": "mrh",
         "text": "Mr H: Four. Never write a block comparison: integrate both poems in every paragraph with *whereas* and *similarly*."
       },
       {
-        "t": 526.24,
+        "t": 528.01,
         "who": "suitcase",
         "text": "Suitcase: Five. Watch the ending: some speakers claim pride, while others remain 'of no fixed nationality'."
       },
       {
-        "t": 533.07,
+        "t": 534.84,
         "who": "will",
         "text": "Will: Six. Avoid sweeping cultural stereotypes — discuss *this* speaker and *this* concrete symbol!"
       },
       {
-        "t": 542.16,
+        "t": 543.93,
         "who": "mei",
         "text": "Mei: Identity & Culture Poetry: four and a half stars. Though Ah Ma's kopi gets five, lah."
       },
       {
-        "t": 548.39,
+        "t": 550.17,
         "who": "will",
         "text": "Will: Tapster! Might a ghost humbly request... one kopi-O kosong?"
       }
@@ -5007,79 +5007,79 @@ export const SHORTS: ShortClip[] = [
     "totalInTopic": 8,
     "title": "Poems of Identity & Culture — Quick-Fire Quiz",
     "summary": "Mr H: Quick-fire quiz! Say each answer out loud before it appears. Mr H: What do we call moving between two languages or dialects depending on who we are talking to?",
-    "startSec": 554.87,
-    "endSec": 659.31,
+    "startSec": 556.64,
+    "endSec": 661.08,
     "durationSec": 104.44,
     "embedHref": "/lessons/sitcom-identity-culture-poetry.html?embed=1#quiz",
     "chapterId": "quiz",
     "captions": [
       {
-        "t": 556.67,
+        "t": 558.45,
         "who": "mrh",
         "text": "Mr H: Quick-fire quiz! Say each answer out loud before it appears."
       },
       {
-        "t": 561.43,
+        "t": 563.2,
         "who": "mrh",
         "text": "Mr H: What do we call moving between two languages or dialects depending on who we are talking to?"
       },
       {
-        "t": 571.07,
+        "t": 572.84,
         "who": "lexi",
         "text": "Lexi: Code-switching — a marker of fluency and belonging, not confusion!"
       },
       {
-        "t": 575.2,
+        "t": 576.97,
         "who": "mrh",
         "text": "Mr H: Why does Sujata Bhatt print Gujarati script in the middle of *Search For My Tongue*?"
       },
       {
-        "t": 586.01,
+        "t": 587.78,
         "who": "mei",
         "text": "Mei: To show her mother tongue alive on the page — and let an English-only reader feel like an outsider!"
       },
       {
-        "t": 591.83,
+        "t": 593.6,
         "who": "mrh",
         "text": "Mr H: In Paul Laurence Dunbar's *We Wear the Mask*, how does the rondeau form reinforce the meaning?"
       },
       {
-        "t": 602.42,
+        "t": 604.2,
         "who": "nib",
         "text": "Nib: Its tight two-rhyme pattern and returning refrain trap the speakers, mirroring the mask they cannot remove."
       },
       {
-        "t": 610.21,
+        "t": 611.98,
         "who": "mrh",
         "text": "Mr H: What do the four steps of D-C-E-L stand for when zooming in on one word?"
       },
       {
-        "t": 620.18,
+        "t": 621.96,
         "who": "kevin",
         "text": "Kevin: Denotation, Connotations, Effect, and Link! Dogs Chase Every Lizard!"
       },
       {
-        "t": 624.75,
+        "t": 626.52,
         "who": "mrh",
         "text": "Mr H: When comparing two poems, why does an integrated comparison beat a block comparison?"
       },
       {
-        "t": 634.7,
+        "t": 636.47,
         "who": "suitcase",
         "text": "Suitcase: Because every paragraph links both poems by Message and Method using connectives like *whereas* and *similarly*!"
       },
       {
-        "t": 644.62,
+        "t": 646.39,
         "who": "mrh",
         "text": "Mr H: Brilliant work. Now try the Poems of Identity & Culture quiz in your English Lab."
       },
       {
-        "t": 651.36,
+        "t": 653.13,
         "who": "will",
         "text": "Will: Uncle! He understood me! I belong!"
       },
       {
-        "t": 655.01,
+        "t": 656.78,
         "who": "mei",
         "text": "Mei: You still owe him a dollar forty, Will."
       }
@@ -5948,8 +5948,8 @@ export const SHORTS: ShortClip[] = [
     "title": "Titles, endings and the volta",
     "summary": "Narrator: Thursday. The library. Will is pointing dramatically at line nine of everything. Mr H: Almost every poem changes. Spot that shift and your talk has a spine: before, turn, after.",
     "startSec": 154.42,
-    "endSec": 243.71,
-    "durationSec": 89.29,
+    "endSec": 243.8,
+    "durationSec": 89.38,
     "embedHref": "/lessons/sitcom-spoken-poem-analysis.html?embed=1#volta",
     "chapterId": "volta",
     "captions": [
@@ -6027,69 +6027,69 @@ export const SHORTS: ShortClip[] = [
     "totalInTopic": 8,
     "title": "On the surface, but really",
     "summary": "Narrator: Lunchtime. Coach Timer is drilling Mei's ten-minute prep routine. Timer: Split your prep! Ten percent gist, forty percent annotate, thirty-five percent cue card, fifteen percent whispered...",
-    "startSec": 243.71,
-    "endSec": 324.39,
+    "startSec": 243.8,
+    "endSec": 324.48,
     "durationSec": 80.68,
     "embedHref": "/lessons/sitcom-spoken-poem-analysis.html?embed=1#thesis",
     "chapterId": "thesis",
     "captions": [
       {
-        "t": 245.51,
+        "t": 245.6,
         "who": "narr",
         "text": "Narrator: Lunchtime. Coach Timer is drilling Mei's ten-minute prep routine."
       },
       {
-        "t": 249.88,
+        "t": 249.97,
         "who": "timer",
         "text": "Timer: Split your prep! Ten percent gist, forty percent annotate, thirty-five percent cue card, fifteen percent whispered rehearsal!"
       },
       {
-        "t": 257.67,
+        "t": 257.75,
         "who": "mrh",
         "text": "Mr H: Your first thirty seconds need a thesis: an arguable big idea that every point proves."
       },
       {
-        "t": 264.55,
+        "t": 264.64,
         "who": "mei",
         "text": "Mei: Like: 'Paul Laurence Dunbar's Sympathy is about a bird in a cage that wants to get out'?"
       },
       {
-        "t": 270.12,
+        "t": 270.21,
         "who": "nib",
         "text": "Nib: That merely retells, darling! Use the formula: 'On the surface... but really...'"
       },
       {
-        "t": 276.21,
+        "t": 276.29,
         "who": "will",
         "text": "Will: Listen to Dunbar: 'It is not a carol of joy or glee, / But a prayer that he sends from his heart's deep core.'"
       },
       {
-        "t": 283.89,
+        "t": 283.97,
         "who": "mei",
         "text": "Mei: On the surface, Sympathy describes a trapped bird, but really its prayer-like song explores human suffering and the ache for freedom!"
       },
       {
-        "t": 292.21,
+        "t": 292.29,
         "who": "mrh",
         "text": "Mr H: Now structure your four-minute talk: Only Lazy Students Forget Proper Conclusions."
       },
       {
-        "t": 298.4,
+        "t": 298.48,
         "who": "timer",
         "text": "Timer: Overview thesis! Language point! Structure point! Form point! Personal response! Conclusion returning to your thesis!"
       },
       {
-        "t": 305.76,
+        "t": 305.84,
         "who": "mei",
         "text": "Mei: I'll write out all five hundred and fifty words and read them super fast!"
       },
       {
-        "t": 310.4,
+        "t": 310.49,
         "who": "mike",
         "text": "Mike: NO! Reading a full script makes you stare at your shoes in a flat robot voice! Use a cue card!"
       },
       {
-        "t": 315.97,
+        "t": 316.06,
         "who": "mrh",
         "text": "Mr H: Three columns on one small card: Point, short Quote, Effect word. Glance down, then talk to us."
       }
@@ -6107,69 +6107,69 @@ export const SHORTS: ShortClip[] = [
     "totalInTopic": 8,
     "title": "Sounding like a critic",
     "summary": "Narrator: Thursday afternoon. Mei steps back up to Mike on the hall stage. Mike: Remember PEEP up from your notes: Pace, Eye contact, Emphasis, and Pauses! Swap 'um' for a calm silent pause!",
-    "startSec": 324.39,
-    "endSec": 408.37,
-    "durationSec": 83.98,
+    "startSec": 324.48,
+    "endSec": 408.45,
+    "durationSec": 83.97,
     "embedHref": "/lessons/sitcom-spoken-poem-analysis.html?embed=1#oracy",
     "chapterId": "oracy",
     "captions": [
       {
-        "t": 326.19,
+        "t": 326.28,
         "who": "narr",
         "text": "Narrator: Thursday afternoon. Mei steps back up to Mike on the hall stage."
       },
       {
-        "t": 330.64,
+        "t": 330.73,
         "who": "mike",
         "text": "Mike: Remember PEEP up from your notes: Pace, Eye contact, Emphasis, and Pauses! Swap 'um' for a calm silent pause!"
       },
       {
-        "t": 337.77,
+        "t": 337.86,
         "who": "mrh",
         "text": "Mr H: Guide the listener with signposting: 'My first point focuses on...', 'Moving on to structure...', 'To conclude...'"
       },
       {
-        "t": 345.54,
+        "t": 345.62,
         "who": "nib",
         "text": "Nib: And use tentative phrasing: 'This could suggest', 'perhaps'. It shows poems hold multiple meanings."
       },
       {
-        "t": 352.84,
+        "t": 352.92,
         "who": "mei",
         "text": "Mei: So: 'It could maybe perhaps possibly suggest the bird might sort of be sad'?"
       },
       {
-        "t": 357.38,
+        "t": 357.47,
         "who": "mrh",
         "text": "Mr H: One hedge is thoughtful; five is soup. Be tentative about interpretation, confident with evidence."
       },
       {
-        "t": 365.09,
+        "t": 365.17,
         "who": "will",
         "text": "Will: Never say 'quote, unquote'! Slow down slightly and lift your voice so we hear the quotation marks!"
       },
       {
-        "t": 372.24,
+        "t": 372.32,
         "who": "mei",
         "text": "Mei: Watch me climb the ladder on Adlestrop! Point: Moving to structure, the final stanza shifts from silence to vast song."
       },
       {
-        "t": 380.64,
+        "t": 380.72,
         "who": "mei",
         "text": "Mei: Evidence: One blackbird sings, then 'Farther and farther, all the birds / Of Oxfordshire and Gloucestershire.'"
       },
       {
-        "t": 387.98,
+        "t": 388.06,
         "who": "mei",
         "text": "Mei: Explain: Repeating 'farther' and rolling out those long county names makes the birdsong ripple outwards."
       },
       {
-        "t": 394.72,
+        "t": 394.81,
         "who": "mei",
         "text": "Mei: Link: Evaluating this alongside 1914 context, perhaps that ordinary minute feels like a last glimpse of peaceful England."
       },
       {
-        "t": 403.75,
+        "t": 403.83,
         "who": "mike",
         "text": "Mike: Not one 'um'! Eye contact! Embedded quote! I didn't squeak once!"
       }
@@ -6187,64 +6187,64 @@ export const SHORTS: ShortClip[] = [
     "totalInTopic": 8,
     "title": "Follow-up questions without panic",
     "summary": "Timer: Four minutes on the dot! Now: teacher follow-up questions! Mr H: Mei. You argued Dunbar's Sympathy is about pain. Could someone argue the ending is actually hopeful?",
-    "startSec": 408.37,
-    "endSec": 479.71,
+    "startSec": 408.45,
+    "endSec": 479.79,
     "durationSec": 71.34,
     "embedHref": "/lessons/sitcom-spoken-poem-analysis.html?embed=1#questions",
     "chapterId": "questions",
     "captions": [
       {
-        "t": 410.17,
+        "t": 410.25,
         "who": "timer",
         "text": "Timer: Four minutes on the dot! Now: teacher follow-up questions!"
       },
       {
-        "t": 413.9,
+        "t": 413.99,
         "who": "mrh",
         "text": "Mr H: Mei. You argued Dunbar's Sympathy is about pain. Could someone argue the ending is actually hopeful?"
       },
       {
-        "t": 421.2,
+        "t": 421.29,
         "who": "kevin",
         "text": "Kevin: He challenged her! Abort! Breathe into the bag! Say 'I don't know' and run!"
       },
       {
-        "t": 425.43,
+        "t": 425.51,
         "who": "mrh",
         "text": "Mr H: A follow-up question isn't a trap — it's a chance to lift your mark by thinking on your feet."
       },
       {
-        "t": 432.19,
+        "t": 432.28,
         "who": "timer",
         "text": "Timer: Use PACE: Pause, Answer directly, Cite the poem, Extend or Evaluate!"
       },
       {
-        "t": 437.49,
+        "t": 437.57,
         "who": "mei",
         "text": "Mei: That's an interesting question — let me look at the last stanza again."
       },
       {
-        "t": 441.74,
+        "t": 441.83,
         "who": "mei",
         "text": "Mei: I can see a hopeful reading, because the bird flings a 'plea, that upward to Heaven' reaches — he hasn't given up."
       },
       {
-        "t": 448.97,
+        "t": 449.06,
         "who": "mei",
         "text": "Mei: However, his wing is still 'bruised' and the cage never opens, so I think the hope is real, yet painful and fragile."
       },
       {
-        "t": 456.63,
+        "t": 456.72,
         "who": "nib",
         "text": "Nib: Magnificent! Five mark-scheme pillars: Understanding, Analysis, Terminology, Personal response, and Delivery."
       },
       {
-        "t": 465.47,
+        "t": 465.55,
         "who": "will",
         "text": "Will: And for personal response, never just say 'I liked it'! Name a line that lingered — like Dickinson's 'It asked a crumb - of me.'"
       },
       {
-        "t": 473.64,
+        "t": 473.72,
         "who": "mrh",
         "text": "Mr H: You paused, went back to the text, and weighed two readings. Top marks."
       }
@@ -6262,69 +6262,69 @@ export const SHORTS: ShortClip[] = [
     "totalInTopic": 8,
     "title": "Save yourself some marks",
     "summary": "Narrator: Before the next speaker enters the hall, the cast would like to save you some marks. Mei: Memory hooks! TSST on Read One; Only Lazy Students Forget Proper Conclusions to structure your talk.",
-    "startSec": 479.71,
-    "endSec": 551.41,
+    "startSec": 479.79,
+    "endSec": 551.49,
     "durationSec": 71.7,
     "embedHref": "/lessons/sitcom-spoken-poem-analysis.html?embed=1#recap",
     "chapterId": "recap",
     "captions": [
       {
-        "t": 481.51,
+        "t": 481.59,
         "who": "narr",
         "text": "Narrator: Before the next speaker enters the hall, the cast would like to save you some marks."
       },
       {
-        "t": 486.16,
+        "t": 486.25,
         "who": "mei",
         "text": "Mei: Memory hooks! TSST on Read One; Only Lazy Students Forget Proper Conclusions to structure your talk."
       },
       {
-        "t": 493.82,
+        "t": 493.91,
         "who": "mike",
         "text": "Mike: PEEP up from your cue card for delivery, and PACE for follow-up questions!"
       },
       {
-        "t": 499.44,
+        "t": 499.52,
         "who": "mrh",
         "text": "Mr H: One. Don't retell the poem stanza by stanza. Open with an 'On the surface... but really...' thesis."
       },
       {
-        "t": 507.03,
+        "t": 507.12,
         "who": "nib",
         "text": "Nib: Two. Never feature-spot ten techniques. Explore three rich moments with connotations and effects."
       },
       {
-        "t": 514.46,
+        "t": 514.54,
         "who": "mike",
         "text": "Mike: Three. Don't read a full script to your shoes! Speak from keyword notes and swap 'um' for silence."
       },
       {
-        "t": 519.69,
+        "t": 519.77,
         "who": "will",
         "text": "Will: Four. Don't confuse the speaker with the poet, and never ignore the volta or the ending!"
       },
       {
-        "t": 525.79,
+        "t": 525.88,
         "who": "kevin",
         "text": "Kevin: Five. Keep quotations short and embedded — voice them by slowing down, never 'quote unquote'!"
       },
       {
-        "t": 531.79,
+        "t": 531.88,
         "who": "timer",
         "text": "Timer: Six. At a follow-up question, never say 'I don't know' and stop — pause and check the poem!"
       },
       {
-        "t": 537.32,
+        "t": 537.41,
         "who": "mei",
         "text": "Mei: Unseen spoken analysis: four and a half stars! Mike didn't faint, and I sounded like an actual critic."
       },
       {
-        "t": 544.66,
+        "t": 544.75,
         "who": "will",
         "text": "Will: Where is the other half-star?!"
       },
       {
-        "t": 547.51,
+        "t": 547.6,
         "who": "mei",
         "text": "Mei: Ten minutes prep is stressful, lah."
       }
@@ -6342,79 +6342,79 @@ export const SHORTS: ShortClip[] = [
     "totalInTopic": 8,
     "title": "Unseen Poems & Spoken Analysis — Quick-Fire Quiz",
     "summary": "Mr H: Quick-fire quiz! Say each answer out loud before it appears. Mr H: What does TSST stand for on your first read of an unseen poem?",
-    "startSec": 551.41,
-    "endSec": 639.97,
+    "startSec": 551.49,
+    "endSec": 640.05,
     "durationSec": 88.56,
     "embedHref": "/lessons/sitcom-spoken-poem-analysis.html?embed=1#quiz",
     "chapterId": "quiz",
     "captions": [
       {
-        "t": 553.21,
+        "t": 553.29,
         "who": "mrh",
         "text": "Mr H: Quick-fire quiz! Say each answer out loud before it appears."
       },
       {
-        "t": 557.97,
+        "t": 558.05,
         "who": "mrh",
         "text": "Mr H: What does TSST stand for on your first read of an unseen poem?"
       },
       {
-        "t": 567.38,
+        "t": 567.47,
         "who": "mei",
         "text": "Mei: Title, Speaker, Situation, and Tone."
       },
       {
-        "t": 570.28,
+        "t": 570.37,
         "who": "mrh",
         "text": "Mr H: What is the Italian term for the turning point or shift in a poem?"
       },
       {
-        "t": 579.04,
+        "t": 579.13,
         "who": "will",
         "text": "Will: The volta! Look for turn words like 'yet' or 'but'."
       },
       {
-        "t": 583.03,
+        "t": 583.12,
         "who": "mrh",
         "text": "Mr H: Complete the thesis formula: 'On the surface the poem describes..., but...'"
       },
       {
-        "t": 592.58,
+        "t": 592.66,
         "who": "nib",
         "text": "Nib: '...but really it explores...' — moving from literal gist to deeper meaning."
       },
       {
-        "t": 597.8,
+        "t": 597.89,
         "who": "mrh",
         "text": "Mr H: Should you bring a word-for-word script or a brief cue card to a spoken analysis?"
       },
       {
-        "t": 607.27,
+        "t": 607.35,
         "who": "mike",
         "text": "Mike: A brief cue card of keywords and short quotes — so you look up and talk!"
       },
       {
-        "t": 611.19,
+        "t": 611.28,
         "who": "mrh",
         "text": "Mr H: What four steps help you handle a follow-up question: PACE?"
       },
       {
-        "t": 619.71,
+        "t": 619.8,
         "who": "timer",
         "text": "Timer: Pause, Answer directly, Cite the poem, and Extend or Evaluate!"
       },
       {
-        "t": 624.0,
+        "t": 624.09,
         "who": "mrh",
         "text": "Mr H: Brilliant work. Now try the Unseen Poems & Spoken Analysis quiz in your English Lab."
       },
       {
-        "t": 631.36,
+        "t": 631.44,
         "who": "will",
         "text": "Will: Mike! Ready for my four-hour Hamlet soliloquy?!"
       },
       {
-        "t": 635.54,
+        "t": 635.63,
         "who": "mike",
         "text": "Mike: Unplugging myself now. Goodbye."
       }
@@ -8333,8 +8333,8 @@ export const SHORTS: ShortClip[] = [
     "title": "It Was a Dark and Stormy Period 3 — Story Hook",
     "summary": "Narrator: Four p.m. Room 8H. Outside, Singapore's daily monsoon has arrived right on schedule. Narrator: Mr Hargreaves has reached mug twenty-one. Mei has written one sentence.",
     "startSec": 0.0,
-    "endSec": 63.6,
-    "durationSec": 63.6,
+    "endSec": 63.3,
+    "durationSec": 63.3,
     "embedHref": "/lessons/sitcom-descriptive-writing.html?embed=1#cold",
     "chapterId": "cold",
     "captions": [
@@ -8374,17 +8374,17 @@ export const SHORTS: ShortClip[] = [
         "text": "Will: In 1611 I wrecked an entire ship on a bare wooden stage using nothing but words. Today Mei gives description one star."
       },
       {
-        "t": 47.31,
+        "t": 47.01,
         "who": "mei",
         "text": "Mei: Because nothing happens in a description! You just stare at a picture!"
       },
       {
-        "t": 51.39,
+        "t": 51.09,
         "who": "mrh",
         "text": "Mr H: Put the exclamation marks down, 8H. Let's step into the rain."
       },
       {
-        "t": 56.72,
+        "t": 56.42,
         "who": "narr",
         "text": "Narrator: All the School's a Stage. Episode fourteen: It Was a Dark and Stormy Period Three."
       }
@@ -8402,69 +8402,69 @@ export const SHORTS: ShortClip[] = [
     "totalInTopic": 8,
     "title": "Show, don't tell — and use all five senses",
     "summary": "Narrator: The hawker centre at dusk. Cam is framing the shot. Mr H: Telling names a quality or feeling directly: 'The hawker centre was busy. Mei was nervous.'",
-    "startSec": 63.6,
-    "endSec": 146.27,
+    "startSec": 63.3,
+    "endSec": 145.97,
     "durationSec": 82.67,
     "embedHref": "/lessons/sitcom-descriptive-writing.html?embed=1#show",
     "chapterId": "show",
     "captions": [
       {
-        "t": 65.4,
+        "t": 65.1,
         "who": "narr",
         "text": "Narrator: The hawker centre at dusk. Cam is framing the shot."
       },
       {
-        "t": 69.12,
+        "t": 68.82,
         "who": "mrh",
         "text": "Mr H: Telling names a quality or feeling directly: 'The hawker centre was busy. Mei was nervous.'"
       },
       {
-        "t": 75.95,
+        "t": 75.65,
         "who": "cam",
         "text": "Cam: Showing gives the camera and microphone evidence so the reader infers the feeling themselves!"
       },
       {
-        "t": 81.37,
+        "t": 81.07,
         "who": "mei",
         "text": "Mei: Like: 'Every plastic stool was taken, and the chicken-rice queue coiled past the drinks stall'?"
       },
       {
-        "t": 87.21,
+        "t": 86.91,
         "who": "mrh",
         "text": "Mr H: Spot on. Don't write 'the old man was poor'. Write: 'he counted his coins twice, then put the smallest one back.'"
       },
       {
-        "t": 95.13,
+        "t": 94.83,
         "who": "nib",
         "text": "Nib: Once you've shown the evidence, one short plain statement afterwards — 'It was the loudest place on earth' — lands hard."
       },
       {
-        "t": 103.62,
+        "t": 103.32,
         "who": "cam",
         "text": "Cam: Now switch on all five senses! Remember: Some Hungry Sharks Taste Toes — Sight, Hearing, Smell, Taste, Touch."
       },
       {
-        "t": 110.15,
+        "t": 109.85,
         "who": "mei",
         "text": "Mei: Got it! 'I could see smoke. I could hear a wok. I could smell garlic—'"
       },
       {
-        "t": 114.88,
+        "t": 114.58,
         "who": "nib",
         "text": "Nib: Stop! 'I could see, I could hear' turns your paragraph into a shopping list and shoves you in the way!"
       },
       {
-        "t": 121.83,
+        "t": 121.53,
         "who": "mrh",
         "text": "Mr H: Cut 'I could hear' and let onomatopoeia strike directly: the bright clang of the wok; bean sprouts hissing in hot oil."
       },
       {
-        "t": 130.84,
+        "t": 130.54,
         "who": "will",
         "text": "Will: Smell goes straight to memory: charcoal smoke, wet earth after rain, kaya toast at dawn."
       },
       {
-        "t": 137.39,
+        "t": 137.09,
         "who": "nib",
         "text": "Nib: And for top marks, try synaesthesia — blending two senses: jasmine so fragrant 'the air tastes sweet'."
       }
@@ -8482,64 +8482,64 @@ export const SHORTS: ShortClip[] = [
     "totalInTopic": 8,
     "title": "Fresh imagery and pathetic fallacy",
     "summary": "Addie: Ooh, metaphor time! 'The rain fell like cats and dogs, and the MRT was as cold as ice!' Nib: Clichés, darling! Dead comparisons examiners have read ten thousand times! Reject your first idea.",
-    "startSec": 146.27,
-    "endSec": 229.09,
+    "startSec": 145.97,
+    "endSec": 228.79,
     "durationSec": 82.82,
     "embedHref": "/lessons/sitcom-descriptive-writing.html?embed=1#imagery",
     "chapterId": "imagery",
     "captions": [
       {
-        "t": 148.07,
+        "t": 147.77,
         "who": "adj",
         "text": "Addie: Ooh, metaphor time! 'The rain fell like cats and dogs, and the MRT was as cold as ice!'"
       },
       {
-        "t": 154.13,
+        "t": 153.83,
         "who": "nib",
         "text": "Nib: Clichés, darling! Dead comparisons examiners have read ten thousand times! Reject your first idea."
       },
       {
-        "t": 162.64,
+        "t": 162.34,
         "who": "mrh",
         "text": "Mr H: Climb the cliché ladder using the world of your scene: not 'cold as ice', but 'cold as the MRT air-con at seven a.m.'"
       },
       {
-        "t": 171.9,
+        "t": 171.6,
         "who": "mei",
         "text": "Mei: And tropical rain isn't 'cats and dogs' — it falls in 'straight silver rods', or dusk turns the colour of teh tarik!"
       },
       {
-        "t": 179.84,
+        "t": 179.54,
         "who": "cam",
         "text": "Cam: Use personification: 'At Raffles Place the doors sighed open, and the carriage breathed out a crowd.'"
       },
       {
-        "t": 185.69,
+        "t": 185.39,
         "who": "nib",
         "text": "Nib: When weather or setting mirrors human emotion, call it pathetic fallacy — coined by John Ruskin in 1856."
       },
       {
-        "t": 194.67,
+        "t": 194.37,
         "who": "mei",
         "text": "Mei: Wait — doesn't 'pathetic' mean sad and useless?"
       },
       {
-        "t": 197.8,
+        "t": 197.5,
         "who": "nib",
         "text": "Nib: Greek pathos, meaning feeling! Sunshine at a joyful wedding is pathetic fallacy too, not only storms."
       },
       {
-        "t": 206.18,
+        "t": 205.88,
         "who": "will",
         "text": "Will: Hear Miranda's storm in The Tempest: 'the sea, mounting to th' welkin's cheek, / Dashes the fire out.'"
       },
       {
-        "t": 214.01,
+        "t": 213.71,
         "who": "mrh",
         "text": "Mr H: One warning: don't cram five similes into one sentence. Purple prose tangled in mixed metaphors blurs the picture."
       },
       {
-        "t": 222.82,
+        "t": 222.53,
         "who": "mei",
         "text": "Mei: Two stars. Mainly because 'the carriage breathed out a crowd' is painfully accurate."
       }
@@ -8557,64 +8557,64 @@ export const SHORTS: ShortClip[] = [
     "totalInTopic": 8,
     "title": "Sack the adjectives, hire a verb",
     "summary": "Addie: Look at my masterpiece! 'The very big, dark, old, scary, creepy shophouse!' Five adjectives! Beat that! Mr H: That's an adjective pile, Addie. Each vague adjective dilutes the last, and most...",
-    "startSec": 229.09,
-    "endSec": 304.25,
+    "startSec": 228.79,
+    "endSec": 303.95,
     "durationSec": 75.16,
     "embedHref": "/lessons/sitcom-descriptive-writing.html?embed=1#verbs",
     "chapterId": "verbs",
     "captions": [
       {
-        "t": 230.89,
+        "t": 230.59,
         "who": "adj",
         "text": "Addie: Look at my masterpiece! 'The very big, dark, old, scary, creepy shophouse!' Five adjectives! Beat that!"
       },
       {
-        "t": 237.46,
+        "t": 237.16,
         "who": "mrh",
         "text": "Mr H: That's an adjective pile, Addie. Each vague adjective dilutes the last, and most of them are tells."
       },
       {
-        "t": 244.59,
+        "t": 244.29,
         "who": "nib",
         "text": "Nib: In strong description, precise nouns and vivid verbs do the heavy lifting."
       },
       {
-        "t": 250.63,
+        "t": 250.33,
         "who": "mei",
         "text": "Mei: So not 'a bird in a tree eating food' — a mynah in a rain tree eyeing my char kway teow!"
       },
       {
-        "t": 256.64,
+        "t": 256.35,
         "who": "mrh",
         "text": "Mr H: And cut weak verb plus adverb. Don't write 'the jogger ran quickly'. Use one verb: 'sprinted' or 'pounded'."
       },
       {
-        "t": 264.69,
+        "t": 264.39,
         "who": "cam",
         "text": "Cam: Watch how one verb changes the whole character: he trudged, he stormed, he slunk down the road."
       },
       {
-        "t": 270.24,
+        "t": 269.94,
         "who": "will",
         "text": "Will: Lord Tennyson needed one verb for an ocean seen from a cliff: 'The wrinkled sea beneath him crawls.'"
       },
       {
-        "t": 277.04,
+        "t": 276.74,
         "who": "mei",
         "text": "Mei: 'Crawls'! That makes the giant sea look tiny, slow and insect-like from the eagle's height!"
       },
       {
-        "t": 282.95,
+        "t": 282.65,
         "who": "nib",
         "text": "Nib: Check connotations too: slim, skinny and scrawny all denote thin, yet move from admiring to frail."
       },
       {
-        "t": 291.0,
+        "t": 290.7,
         "who": "adj",
         "text": "Addie: Fine! I bought a thesaurus! 'The effulgent sun irradiated the crepuscular firmament!'"
       },
       {
-        "t": 296.46,
+        "t": 296.16,
         "who": "mrh",
         "text": "Mr H: The thesaurus trap. Never swallow a dictionary to sound clever; pick words the reader can picture."
       }
@@ -8632,59 +8632,59 @@ export const SHORTS: ShortClip[] = [
     "totalInTopic": 8,
     "title": "Move the camera — don't start a car chase",
     "summary": "Mei: Paragraph two! Suddenly ninjas rob the drink stall, Uncle Lim jumps a motorbike, and— Cam: FREEZE FRAME! That's a story, Mei! In a description, the place and atmosphere are the star!",
-    "startSec": 304.25,
-    "endSec": 375.25,
+    "startSec": 303.95,
+    "endSec": 374.95,
     "durationSec": 71.0,
     "embedHref": "/lessons/sitcom-descriptive-writing.html?embed=1#camera",
     "chapterId": "camera",
     "captions": [
       {
-        "t": 306.05,
+        "t": 305.75,
         "who": "mei",
         "text": "Mei: Paragraph two! Suddenly ninjas rob the drink stall, Uncle Lim jumps a motorbike, and—"
       },
       {
-        "t": 312.15,
+        "t": 311.86,
         "who": "cam",
         "text": "Cam: FREEZE FRAME! That's a story, Mei! In a description, the place and atmosphere are the star!"
       },
       {
-        "t": 317.25,
+        "t": 316.95,
         "who": "cam",
         "text": "Cam: Structure your piece by moving the camera: start with a wide drone shot, then zoom in step by step."
       },
       {
-        "t": 322.91,
+        "t": 322.61,
         "who": "mrh",
         "text": "Mr H: Paragraph one, background: from the bus, the hawker roof glows amber like a lantern among dark HDB blocks."
       },
       {
-        "t": 331.44,
+        "t": 331.14,
         "who": "cam",
         "text": "Cam: Paragraph two, midground: inside the heat, ceiling fans churning, the char kway teow uncle inside a cloud of smoke."
       },
       {
-        "t": 338.12,
+        "t": 337.82,
         "who": "cam",
         "text": "Cam: Paragraph three, close-up detail: table thirty-four — a grandmother's patient fingers peeling prawns beside a packet of tissues."
       },
       {
-        "t": 345.59,
+        "t": 345.29,
         "who": "mrh",
         "text": "Mr H: Paragraph four: a shift in mood or weather, signalled by a one-line paragraph: 'Then the sky split open.'"
       },
       {
-        "t": 353.76,
+        "t": 353.46,
         "who": "nib",
         "text": "Nib: End with a cyclical structure: return to the opening lantern roof from the bus stop — still glowing in the rain."
       },
       {
-        "t": 362.1,
+        "t": 361.8,
         "who": "kevin",
         "text": "Kevin: Start a new paragraph with TiPToP: change of Time, Place, Topic or Person!"
       },
       {
-        "t": 367.03,
+        "t": 366.73,
         "who": "mrh",
         "text": "Mr H: And pick one tense and one viewpoint. 'The rain hammers the roof; a cyclist skidded' breaks the spell."
       }
@@ -8702,64 +8702,64 @@ export const SHORTS: ShortClip[] = [
     "totalInTopic": 8,
     "title": "Sentence skylines, timing and ARMS",
     "summary": "Mr H: Listen to your rhythm. If every sentence is twelve words starting with 'The', your paragraph flatlines. Cam: Build a city skyline: long flowing sentences for panorama, then a sudden short sen...",
-    "startSec": 375.25,
-    "endSec": 463.16,
-    "durationSec": 87.91,
+    "startSec": 374.95,
+    "endSec": 464.08,
+    "durationSec": 89.13,
     "embedHref": "/lessons/sitcom-descriptive-writing.html?embed=1#rhythm",
     "chapterId": "rhythm",
     "captions": [
       {
-        "t": 377.05,
+        "t": 376.75,
         "who": "mrh",
         "text": "Mr H: Listen to your rhythm. If every sentence is twelve words starting with 'The', your paragraph flatlines."
       },
       {
-        "t": 384.39,
+        "t": 384.1,
         "who": "cam",
         "text": "Cam: Build a city skyline: long flowing sentences for panorama, then a sudden short sentence for impact!"
       },
       {
-        "t": 390.67,
+        "t": 390.37,
         "who": "nib",
         "text": "Nib: Five shapes — Some Lazy Cats Fear Mice: Short, List, Complex, Fronted adverbial, and Minor sentence."
       },
       {
-        "t": 398.75,
+        "t": 398.45,
         "who": "will",
         "text": "Will: Dickens begins the second paragraph of Bleak House with a two-word minor sentence: 'Fog everywhere.' No main verb — the fog simply sits there."
       },
       {
-        "t": 407.14,
+        "t": 408.05,
         "who": "nib",
         "text": "Nib: Punctuation controls timing. A colon holds your breath before a reveal: 'There was only one sound: the drip of the tap.'"
       },
       {
-        "t": 416.29,
+        "t": 417.21,
         "who": "mrh",
         "text": "Mr H: A semicolon balances two linked sentences; a dash jolts: 'The sea was calm — too calm.'"
       },
       {
-        "t": 423.23,
+        "t": 424.14,
         "who": "kevin",
         "text": "Kevin: Never stick me between two full sentences! 'The rain stopped, the steam rose' is a comma splice! Put me after a fronted adverbial: 'Beneath the awning, steam rose!'"
       },
       {
-        "t": 433.26,
+        "t": 434.18,
         "who": "mrh",
         "text": "Mr H: Finally, plan your picture in three layers — background, midground, foreground — and redraft with ARMS."
       },
       {
-        "t": 441.01,
+        "t": 441.93,
         "who": "mei",
         "text": "Mei: Remove & Substitute: cut 'very busy and nice'; swap 'ran quickly' for 'sprinted' and 'food' for 'char kway teow'."
       },
       {
-        "t": 448.86,
+        "t": 449.78,
         "who": "mei",
         "text": "Mei: Add & Move: add charcoal smoke and a short minor sentence — 'Nobody spoke.' — saving the strongest image for last!"
       },
       {
-        "t": 456.99,
+        "t": 457.91,
         "who": "adj",
         "text": "Addie: Okay... one single precise verb did look cooler than five 'verys'. Don't tell anyone."
       }
@@ -8777,64 +8777,64 @@ export const SHORTS: ShortClip[] = [
     "totalInTopic": 8,
     "title": "Save yourself some marks",
     "summary": "Narrator: The rain eases. Room 8H packs its descriptive toolkit. Mei: Memory hooks! Senses: Some Hungry Sharks Taste Toes. Sentences: Some Lazy Cats Fear Mice. Paragraphs: TiPToP. Redrafting: ARMS!",
-    "startSec": 463.16,
-    "endSec": 533.45,
+    "startSec": 464.08,
+    "endSec": 534.37,
     "durationSec": 70.29,
     "embedHref": "/lessons/sitcom-descriptive-writing.html?embed=1#recap",
     "chapterId": "recap",
     "captions": [
       {
-        "t": 464.96,
+        "t": 465.88,
         "who": "narr",
         "text": "Narrator: The rain eases. Room 8H packs its descriptive toolkit."
       },
       {
-        "t": 469.32,
+        "t": 470.23,
         "who": "mei",
         "text": "Mei: Memory hooks! Senses: Some Hungry Sharks Taste Toes. Sentences: Some Lazy Cats Fear Mice. Paragraphs: TiPToP. Redrafting: ARMS!"
       },
       {
-        "t": 479.48,
+        "t": 480.4,
         "who": "cam",
         "text": "Cam: One. Don't turn a description into an action story! Move the camera — wide shot to close-up to cyclical echo."
       },
       {
-        "t": 485.97,
+        "t": 486.88,
         "who": "adj",
         "text": "Addie: Two. Ditch adjective piles and 'very'. Let specific nouns and vivid verbs do the work."
       },
       {
-        "t": 491.56,
+        "t": 492.48,
         "who": "nib",
         "text": "Nib: Three. Ban the mechanical checklist 'I could see, I could hear', and swap dead clichés for fresh local images."
       },
       {
-        "t": 499.77,
+        "t": 500.69,
         "who": "mrh",
         "text": "Mr H: Four. Never drift between past and present tense without a deliberate reason."
       },
       {
-        "t": 505.41,
+        "t": 506.32,
         "who": "kevin",
         "text": "Kevin: Five. No comma splices and no triple exclamation marks! Use a colon, semicolon and dash deliberately."
       },
       {
-        "t": 512.77,
+        "t": 513.69,
         "who": "will",
         "text": "Will: Six. Avoid the thesaurus trap and five-simile purple prose. Control beats showing off."
       },
       {
-        "t": 519.57,
+        "t": 520.49,
         "who": "mei",
         "text": "Mei: Descriptive Writing: four stars. I can actually smell the char kway teow now."
       },
       {
-        "t": 525.18,
+        "t": 526.1,
         "who": "will",
         "text": "Will: Four stars?! After Miranda's tempest?!"
       },
       {
-        "t": 529.01,
+        "t": 529.92,
         "who": "mei",
         "text": "Mei: My shoes got soaked during location filming."
       }
@@ -8852,79 +8852,79 @@ export const SHORTS: ShortClip[] = [
     "totalInTopic": 8,
     "title": "Descriptive Writing — Quick-Fire Quiz",
     "summary": "Mr H: Quick-fire quiz! Say each answer out loud before it appears. Mr H: What is the difference between telling and showing?",
-    "startSec": 533.45,
-    "endSec": 618.1,
+    "startSec": 534.37,
+    "endSec": 619.02,
     "durationSec": 84.65,
     "embedHref": "/lessons/sitcom-descriptive-writing.html?embed=1#quiz",
     "chapterId": "quiz",
     "captions": [
       {
-        "t": 535.25,
+        "t": 536.17,
         "who": "mrh",
         "text": "Mr H: Quick-fire quiz! Say each answer out loud before it appears."
       },
       {
-        "t": 540.01,
+        "t": 540.93,
         "who": "mrh",
         "text": "Mr H: What is the difference between telling and showing?"
       },
       {
-        "t": 547.21,
+        "t": 548.13,
         "who": "mei",
         "text": "Mei: Telling names a feeling directly; showing gives sensory details and actions so the reader infers it."
       },
       {
-        "t": 553.52,
+        "t": 554.44,
         "who": "mrh",
         "text": "Mr H: When stormy weather mirrors a character's inner turmoil, what is that technique called?"
       },
       {
-        "t": 563.09,
+        "t": 564.01,
         "who": "nib",
         "text": "Nib: Pathetic fallacy — from the Greek pathos, meaning feeling."
       },
       {
-        "t": 567.53,
+        "t": 568.45,
         "who": "mrh",
         "text": "Mr H: Why is 'The eagle watched as the wrinkled sea crawls' better than piling up five adjectives?"
       },
       {
-        "t": 577.63,
+        "t": 578.55,
         "who": "will",
         "text": "Will: One precise verb carries movement, scale and mood without clutter."
       },
       {
-        "t": 582.77,
+        "t": 583.69,
         "who": "mrh",
         "text": "Mr H: What is a minor sentence, and why must you use it sparingly?"
       },
       {
-        "t": 590.8,
+        "t": 591.72,
         "who": "cam",
         "text": "Cam: A deliberate fragment with no main verb, like 'Fog everywhere.' Rare ones create impact; too many lose force."
       },
       {
-        "t": 596.8,
+        "t": 597.72,
         "who": "mrh",
         "text": "Mr H: What do the four letters of ARMS stand for when redrafting?"
       },
       {
-        "t": 604.77,
+        "t": 605.68,
         "who": "kevin",
         "text": "Kevin: Add, Remove, Move, Substitute!"
       },
       {
-        "t": 606.71,
+        "t": 607.63,
         "who": "mrh",
         "text": "Mr H: Brilliant work. Now try the Descriptive Writing quiz in your English Lab."
       },
       {
-        "t": 612.55,
+        "t": 613.47,
         "who": "adj",
         "text": "Addie: Can I keep just one tiny 'very'?"
       },
       {
-        "t": 614.87,
+        "t": 615.78,
         "who": "nib",
         "text": "Nib: No."
       }
@@ -8943,8 +8943,8 @@ export const SHORTS: ShortClip[] = [
     "title": "Climbing the PEEL Ladder — Story Hook",
     "summary": "Narrator: Tuesday. Room 8H. Mr Hargreaves has reached mug twenty-two. Essay drafts are due. Mei: 'Romeo climbs the wall. \"But, soft! what light through yonder window breaks? It is the east, and Jul...",
     "startSec": 0.0,
-    "endSec": 64.25,
-    "durationSec": 64.25,
+    "endSec": 64.37,
+    "durationSec": 64.37,
     "embedHref": "/lessons/sitcom-analytical-writing.html?embed=1#cold",
     "chapterId": "cold",
     "captions": [
@@ -8979,27 +8979,27 @@ export const SHORTS: ShortClip[] = [
         "text": "Zoom: Zoom. Jeweller's loupe. Worse: you copied seventeen words of Will's poetry and explained none of them."
       },
       {
-        "t": 39.38,
+        "t": 39.51,
         "who": "mrh",
         "text": "Mr H: Retelling the plot, a dropped quotation, and 'this shows'. Level one, Mei."
       },
       {
-        "t": 44.91,
+        "t": 45.03,
         "who": "will",
         "text": "Will: I wrote the greatest metaphor in Christendom, and she gave essay writing one star."
       },
       {
-        "t": 50.96,
+        "t": 51.09,
         "who": "mei",
         "text": "Mei: I proved he loved her! What else do they want from me?!"
       },
       {
-        "t": 54.27,
+        "t": 54.4,
         "who": "mrh",
         "text": "Mr H: Not what happens. How and why. Fetch the ladder."
       },
       {
-        "t": 58.26,
+        "t": 58.38,
         "who": "narr",
         "text": "Narrator: All the School's a Stage. Episode fifteen: Climbing the PEEL Ladder."
       }
@@ -9017,59 +9017,59 @@ export const SHORTS: ShortClip[] = [
     "totalInTopic": 8,
     "title": "Analysis, not retelling — and your thesis",
     "summary": "Nib: Analysis comes from Greek analusis — untying a knot — and essay from French essayer, meaning to try an argument. Mr H: A fan says 'we scored' — that's retelling. A pundit explains how the wing...",
-    "startSec": 64.25,
-    "endSec": 149.72,
-    "durationSec": 85.47,
+    "startSec": 64.37,
+    "endSec": 149.85,
+    "durationSec": 85.48,
     "embedHref": "/lessons/sitcom-analytical-writing.html?embed=1#levels",
     "chapterId": "levels",
     "captions": [
       {
-        "t": 66.05,
+        "t": 66.17,
         "who": "nib",
         "text": "Nib: Analysis comes from Greek analusis — untying a knot — and essay from French essayer, meaning to try an argument."
       },
       {
-        "t": 75.07,
+        "t": 75.2,
         "who": "mrh",
         "text": "Mr H: A fan says 'we scored' — that's retelling. A pundit explains how the winger dragged the defender wide — that's analysis."
       },
       {
-        "t": 83.73,
+        "t": 83.86,
         "who": "will",
         "text": "Will: Take three words from The Tempest, Act 1 Scene 2: Caliban cries, 'This island's mine'."
       },
       {
-        "t": 90.43,
+        "t": 90.56,
         "who": "mrh",
         "text": "Mr H: Level one retells: 'Caliban says it's his.' Level two explains meaning: 'He thinks Prospero stole it.' Still no methods."
       },
       {
-        "t": 99.59,
+        "t": 99.71,
         "who": "zoom",
         "text": "Zoom: Level three analyses method: the blunt possessive pronoun 'mine' sounds fierce and defiant, rejecting Prospero's rule."
       },
       {
-        "t": 108.61,
+        "t": 108.74,
         "who": "nib",
         "text": "Nib: Level four is perceptive: in 1611, as English ships claimed land in the Americas, 'mine' challenges whether newcomers own what they take."
       },
       {
-        "t": 119.93,
+        "t": 120.06,
         "who": "mei",
         "text": "Mei: Okay! So I start my essay: 'In this essay I am going to write about Caliban'?"
       },
       {
-        "t": 125.28,
+        "t": 125.41,
         "who": "nib",
         "text": "Nib: Never announce! Open with an arguable thesis — the one-sentence argument your whole essay proves."
       },
       {
-        "t": 132.97,
+        "t": 133.09,
         "who": "mrh",
         "text": "Mr H: Use the formula: Shakespeare presents Caliban as both monster and victim, in order to make the audience question power."
       },
       {
-        "t": 141.54,
+        "t": 141.67,
         "who": "mei",
         "text": "Mei: Or use although for nuance: 'Although Prospero seems wise, Shakespeare exposes his cruelty towards Caliban'!"
       }
@@ -9087,64 +9087,64 @@ export const SHORTS: ShortClip[] = [
     "totalInTopic": 8,
     "title": "PEEL, PETAL and embedding short quotes",
     "summary": "Mr H: Each body paragraph climbs PEEL: Point, Evidence, Explain, Link — or PETAL, splitting Technique and Analysis. Will: When Juliet cries 'My only love sprung from my only hate!', your Point clai...",
-    "startSec": 149.72,
-    "endSec": 235.73,
+    "startSec": 149.85,
+    "endSec": 235.86,
     "durationSec": 86.01,
     "embedHref": "/lessons/sitcom-analytical-writing.html?embed=1#embed",
     "chapterId": "embed",
     "captions": [
       {
-        "t": 151.52,
+        "t": 151.65,
         "who": "mrh",
         "text": "Mr H: Each body paragraph climbs PEEL: Point, Evidence, Explain, Link — or PETAL, splitting Technique and Analysis."
       },
       {
-        "t": 160.26,
+        "t": 160.39,
         "who": "will",
         "text": "Will: When Juliet cries 'My only love sprung from my only hate!', your Point claims love is dangerous, Evidence quotes it, Explain unpacks the antithesis, and Link steps back to fate!"
       },
       {
-        "t": 171.99,
+        "t": 172.11,
         "who": "zoom",
         "text": "Zoom: Golden rule: Explain is the longest part! Milk one tiny quote for three sentences of What, How, Why."
       },
       {
-        "t": 180.22,
+        "t": 180.35,
         "who": "quotey",
         "text": "Quotey: Which brings us to me! Remember my motto: Snip it, slip it, unzip it!"
       },
       {
-        "t": 184.77,
+        "t": 184.9,
         "who": "quotey",
         "text": "Quotey: Snip the quote down to one to eight words — only the words you will actually unzip!"
       },
       {
-        "t": 190.1,
+        "t": 190.23,
         "who": "mei",
         "text": "Mei: Then slip it into my own sentence: 'Romeo's metaphor of Juliet as \"the sun\" suggests his world revolves around her'!"
       },
       {
-        "t": 198.32,
+        "t": 198.44,
         "who": "quotey",
         "text": "Quotey: Ooh, feel that grammar! Read it aloud without my quote marks — it flows as one smooth English sentence!"
       },
       {
-        "t": 204.53,
+        "t": 204.65,
         "who": "kevin",
         "text": "Kevin: Two more ways! Put a colon after a full clause: 'Hamlet's disgust is clear: Denmark is \"an unweeded garden\".' Or use a comma after 'he cries,'!"
       },
       {
-        "t": 213.75,
+        "t": 213.88,
         "who": "nib",
         "text": "Nib: Keep quotations exact, like 'star-cross'd'. Use a slash for a verse line break, ellipsis for cuts, and square brackets to adjust grammar."
       },
       {
-        "t": 224.1,
+        "t": 224.22,
         "who": "quotey",
         "text": "Quotey: Like: Caliban says Prospero taught '[him] language'! Stylish, accurate, and zero bruised quotation marks!"
       },
       {
-        "t": 230.8,
+        "t": 230.93,
         "who": "mei",
         "text": "Mei: Two stars. Snip it, slip it, unzip it is weirdly catchy."
       }
@@ -9162,59 +9162,59 @@ export const SHORTS: ShortClip[] = [
     "totalInTopic": 8,
     "title": "Word-level zoom and analytical verbs",
     "summary": "Narrator: Thursday, the library. Zoom is inspecting Percy Bysshe Shelley's sonnet Ozymandias. Will: A shattered statue in the sand wears a 'sneer of cold command'. Good line. Wish I'd written it.",
-    "startSec": 235.73,
-    "endSec": 316.67,
+    "startSec": 235.86,
+    "endSec": 316.8,
     "durationSec": 80.94,
     "embedHref": "/lessons/sitcom-analytical-writing.html?embed=1#zoom",
     "chapterId": "zoom",
     "captions": [
       {
-        "t": 237.53,
+        "t": 237.66,
         "who": "narr",
         "text": "Narrator: Thursday, the library. Zoom is inspecting Percy Bysshe Shelley's sonnet Ozymandias."
       },
       {
-        "t": 243.21,
+        "t": 243.34,
         "who": "will",
         "text": "Will: A shattered statue in the sand wears a 'sneer of cold command'. Good line. Wish I'd written it."
       },
       {
-        "t": 249.93,
+        "t": 250.06,
         "who": "zoom",
         "text": "Zoom: Zoom in on one word! 'Sneer': its denotation is a curling lip. Swap it for 'smile' and the tyrant vanishes!"
       },
       {
-        "t": 258.63,
+        "t": 258.76,
         "who": "mei",
         "text": "Mei: Because 'sneer' connotes contempt, mockery and cruelty — and the hard 'c' alliteration in 'cold command' sounds barked!"
       },
       {
-        "t": 266.44,
+        "t": 266.57,
         "who": "nib",
         "text": "Nib: Name the word class and semantic field: Dickens's frost, rime and ice build a semantic field of cold, while the verb 'clutching' shows desperate greed."
       },
       {
-        "t": 277.88,
+        "t": 278.01,
         "who": "mei",
         "text": "Mei: So I write: 'This metaphor shows imagery and makes the reader want to read on'?"
       },
       {
-        "t": 282.9,
+        "t": 283.03,
         "who": "nib",
         "text": "Nib: Ink emergency! Ban 'makes the reader want to read on', 'creates imagery' and 'paints a picture in the reader's head'!"
       },
       {
-        "t": 291.03,
+        "t": 291.16,
         "who": "mrh",
         "text": "Mr H: And never feature-spot — 'there is alliteration here' with no effect earns almost nothing."
       },
       {
-        "t": 297.28,
+        "t": 297.41,
         "who": "zoom",
         "text": "Zoom: Retire 'shows' after one use! Upgrade to analytical verbs: suggests, implies, conveys, evokes, emphasises, exposes, challenges, foreshadows."
       },
       {
-        "t": 308.92,
+        "t": 309.05,
         "who": "mrh",
         "text": "Mr H: Notice we say 'suggests', rarely 'proves' — because great literature invites interpretation."
       }
@@ -9232,59 +9232,59 @@ export const SHORTS: ShortClip[] = [
     "totalInTopic": 8,
     "title": "Alternative readings and integrated context",
     "summary": "Will: My best lines mean two things at once. Hamlet calls the world 'an unweeded garden / That grows to seed'. Nib: Top-band essays explore alternative interpretations using tentative language: per...",
-    "startSec": 316.67,
-    "endSec": 397.88,
+    "startSec": 316.8,
+    "endSec": 398.01,
     "durationSec": 81.21,
     "embedHref": "/lessons/sitcom-analytical-writing.html?embed=1#alt",
     "chapterId": "alt",
     "captions": [
       {
-        "t": 318.47,
+        "t": 318.6,
         "who": "will",
         "text": "Will: My best lines mean two things at once. Hamlet calls the world 'an unweeded garden / That grows to seed'."
       },
       {
-        "t": 326.23,
+        "t": 326.36,
         "who": "nib",
         "text": "Nib: Top-band essays explore alternative interpretations using tentative language: perhaps, might, could, arguably."
       },
       {
-        "t": 335.64,
+        "t": 335.77,
         "who": "mei",
         "text": "Mei: 'The adjective \"unweeded\" perhaps blames Hamlet's mother for neglecting Denmark through her hasty marriage...'"
       },
       {
-        "t": 342.71,
+        "t": 342.83,
         "who": "zoom",
         "text": "Zoom: 'Alternatively, it may point to King Claudius, suggesting corruption is choking the whole state.' Then judge which reading is stronger!"
       },
       {
-        "t": 352.18,
+        "t": 352.31,
         "who": "will",
         "text": "Will: Or when Miranda cries 'O brave new world', she sounds hopeful — yet Prospero's dry reply, ''Tis new to thee', makes it ironic!"
       },
       {
-        "t": 360.88,
+        "t": 361.01,
         "who": "mrh",
         "text": "Mr H: Now the L in PEEL: link to the writer's purpose, audience and context."
       },
       {
-        "t": 366.47,
+        "t": 366.6,
         "who": "mei",
         "text": "Mei: Easy! 'William Shakespeare was born in 1564 in Stratford-upon-Avon and married Anne Hathaway.'"
       },
       {
-        "t": 373.67,
+        "t": 373.79,
         "who": "mrh",
         "text": "Mr H: Cross it out. That's bolted-on biography — you could paste it into any essay and it explains zero words."
       },
       {
-        "t": 381.71,
+        "t": 381.84,
         "who": "will",
         "text": "Will: Stratford is a very relevant market town!"
       },
       {
-        "t": 385.71,
+        "t": 385.84,
         "who": "nib",
         "text": "Nib: Integrate context into the word: for an Elizabethan audience who feared astrology, 'star-cross'd' marked the lovers as doomed by fate from line six."
       }
@@ -9302,59 +9302,59 @@ export const SHORTS: ShortClip[] = [
     "totalInTopic": 8,
     "title": "Comparing two texts and the PEEL showpiece",
     "summary": "Mr H: Whole-essay architecture: introduction with your thesis, logical body paragraphs, and a deeper conclusion with no new quotes. Nib: When comparing two texts, avoid writing all of Poem A then a...",
-    "startSec": 397.88,
-    "endSec": 479.48,
+    "startSec": 398.01,
+    "endSec": 479.61,
     "durationSec": 81.6,
     "embedHref": "/lessons/sitcom-analytical-writing.html?embed=1#compare",
     "chapterId": "compare",
     "captions": [
       {
-        "t": 399.68,
+        "t": 399.81,
         "who": "mrh",
         "text": "Mr H: Whole-essay architecture: introduction with your thesis, logical body paragraphs, and a deeper conclusion with no new quotes."
       },
       {
-        "t": 408.88,
+        "t": 409.0,
         "who": "nib",
         "text": "Nib: When comparing two texts, avoid writing all of Poem A then all of Poem B. Write integrated paragraphs comparing methods!"
       },
       {
-        "t": 418.84,
+        "t": 418.97,
         "who": "kevin",
         "text": "Kevin: Use comparative connectives! Similarity: similarly, likewise, both. Difference: whereas, in contrast, while!"
       },
       {
-        "t": 426.12,
+        "t": 426.24,
         "who": "zoom",
         "text": "Zoom: Both poets attack tyranny, whereas Shelley's 'sneer of cold command' mocks one broken statue, William Blake's 'mind-forg'd manacles' condemn mental chains across all London!"
       },
       {
-        "t": 438.75,
+        "t": 438.88,
         "who": "mrh",
         "text": "Mr H: Right, Mei. Final test: how does Shakespeare present Romeo's feelings in Act 2 Scene 2? Climb the ladder."
       },
       {
-        "t": 446.54,
+        "t": 446.67,
         "who": "mei",
         "text": "Mei: Point: Shakespeare presents Romeo's love as worshipful and dangerously all-consuming."
       },
       {
-        "t": 452.4,
+        "t": 452.53,
         "who": "mei",
         "text": "Mei: Evidence: seeing her at the window, Romeo declares that 'Juliet is the sun'."
       },
       {
-        "t": 457.52,
+        "t": 457.64,
         "who": "mei",
         "text": "Mei: Explain: the metaphor places her at the centre of his universe; 'sun' connotes light and life, yet perhaps hints at sudden obsession after Rosaline."
       },
       {
-        "t": 467.18,
+        "t": 467.31,
         "who": "mei",
         "text": "Mei: Link: because the sun also burns, the image subtly foreshadows a blazing passion that destroys them both."
       },
       {
-        "t": 474.39,
+        "t": 474.52,
         "who": "mrh",
         "text": "Mr H: Sigh... Level four, Mei. Quotey didn't even hit the floor."
       }
@@ -9372,64 +9372,64 @@ export const SHORTS: ShortClip[] = [
     "totalInTopic": 8,
     "title": "Save yourself some marks",
     "summary": "Narrator: Friday afternoon. Room 8H's analytical survival guide. Mei: Memory hooks! Paragraph shape: PEEL or PETAL. Explanation: What, How, Why. Quotes: Snip it, slip it, unzip it!",
-    "startSec": 479.48,
-    "endSec": 557.3,
-    "durationSec": 77.82,
+    "startSec": 479.61,
+    "endSec": 557.62,
+    "durationSec": 78.01,
     "embedHref": "/lessons/sitcom-analytical-writing.html?embed=1#recap",
     "chapterId": "recap",
     "captions": [
       {
-        "t": 481.28,
+        "t": 481.41,
         "who": "narr",
         "text": "Narrator: Friday afternoon. Room 8H's analytical survival guide."
       },
       {
-        "t": 486.13,
+        "t": 486.26,
         "who": "mei",
         "text": "Mei: Memory hooks! Paragraph shape: PEEL or PETAL. Explanation: What, How, Why. Quotes: Snip it, slip it, unzip it!"
       },
       {
-        "t": 494.44,
+        "t": 494.56,
         "who": "mrh",
         "text": "Mr H: One. Never retell the plot or open with 'In this essay I will...'. Answer straight away with an arguable thesis."
       },
       {
-        "t": 502.55,
+        "t": 502.67,
         "who": "quotey",
         "text": "Quotey: Two. Never leave dropped quotations or copy four-line chunks! Weave one to eight words smoothly into your sentence."
       },
       {
-        "t": 509.84,
+        "t": 509.97,
         "who": "nib",
         "text": "Nib: Three. Don't feature-spot or write 'makes the reader want to read on'. Name the method accurately and explain its specific effect."
       },
       {
-        "t": 519.02,
+        "t": 519.14,
         "who": "zoom",
         "text": "Zoom: Four. Swap tired 'shows' for precise analytical verbs — suggests, implies, conveys, exposes — and zoom in on connotations."
       },
       {
-        "t": 528.89,
+        "t": 529.02,
         "who": "will",
         "text": "Will: Five. Use 'perhaps' and 'alternatively' for second readings, and integrate context into the words — don't bolt on my birthday."
       },
       {
-        "t": 537.45,
+        "t": 537.58,
         "who": "kevin",
         "text": "Kevin: Six. Compare two texts together in each paragraph using whereas, in contrast and similarly!"
       },
       {
-        "t": 543.68,
+        "t": 543.81,
         "who": "mei",
         "text": "Mei: Analytical Writing: four stars. Unpacking one word is way faster than copying seventeen."
       },
       {
-        "t": 550.29,
+        "t": 550.61,
         "who": "quotey",
         "text": "Quotey: Four stars?! After I taught you square brackets?!"
       },
       {
-        "t": 553.37,
+        "t": 553.69,
         "who": "mei",
         "text": "Mei: My hand still hurts from PEEL rung three."
       }
@@ -9447,79 +9447,79 @@ export const SHORTS: ShortClip[] = [
     "totalInTopic": 8,
     "title": "Analytical Writing — Quick-Fire Quiz",
     "summary": "Mr H: Quick-fire quiz! Say each answer out loud before it appears. Mr H: Which part of a PEEL paragraph should always be the longest?",
-    "startSec": 557.3,
-    "endSec": 647.28,
+    "startSec": 557.62,
+    "endSec": 647.6,
     "durationSec": 89.98,
     "embedHref": "/lessons/sitcom-analytical-writing.html?embed=1#quiz",
     "chapterId": "quiz",
     "captions": [
       {
-        "t": 559.1,
+        "t": 559.42,
         "who": "mrh",
         "text": "Mr H: Quick-fire quiz! Say each answer out loud before it appears."
       },
       {
-        "t": 563.86,
+        "t": 564.18,
         "who": "mrh",
         "text": "Mr H: Which part of a PEEL paragraph should always be the longest?"
       },
       {
-        "t": 571.79,
+        "t": 572.11,
         "who": "zoom",
         "text": "Zoom: The Explain section — unpacking methods, connotations and effects."
       },
       {
-        "t": 576.39,
+        "t": 576.71,
         "who": "mrh",
         "text": "Mr H: What does it mean to embed a quotation?"
       },
       {
-        "t": 583.1,
+        "t": 583.42,
         "who": "quotey",
         "text": "Quotey: Weaving a short quotation smoothly inside your own grammatical sentence!"
       },
       {
-        "t": 587.43,
+        "t": 587.75,
         "who": "mrh",
         "text": "Mr H: What is the difference between a word's denotation and its connotations?"
       },
       {
-        "t": 596.11,
+        "t": 596.43,
         "who": "nib",
         "text": "Nib: Denotation is its dictionary meaning; connotations are the feelings and ideas it suggests."
       },
       {
-        "t": 603.23,
+        "t": 603.55,
         "who": "mrh",
         "text": "Mr H: Which words signal an alternative interpretation?"
       },
       {
-        "t": 611.13,
+        "t": 611.46,
         "who": "mei",
         "text": "Mei: Tentative words like perhaps, might or could, paired with alternatively or on the other hand."
       },
       {
-        "t": 616.81,
+        "t": 617.13,
         "who": "mrh",
         "text": "Mr H: Why does writing 'Shakespeare was born in 1564' earn no context marks on its own?"
       },
       {
-        "t": 627.59,
+        "t": 627.91,
         "who": "will",
         "text": "Will: Because context must be integrated to explain how the words work on the audience, not bolted on!"
       },
       {
-        "t": 634.06,
+        "t": 634.38,
         "who": "mrh",
         "text": "Mr H: Brilliant work. Now try the Analytical Writing quiz in your English Lab."
       },
       {
-        "t": 639.94,
+        "t": 640.26,
         "who": "quotey",
         "text": "Quotey: Promise you'll never drop me on the floor again?"
       },
       {
-        "t": 642.69,
+        "t": 643.01,
         "who": "mei",
         "text": "Mei: Snipped, slipped and unzipped. Promise."
       }
@@ -9608,8 +9608,8 @@ export const SHORTS: ShortClip[] = [
     "title": "Word classes, roots and RAVEN",
     "summary": "Mr H: Lewis Carroll wrote: ''Twas brillig, and the slithy toves did gyre and gimble in the wabe.' Nonsense words — yet you know their word classes. Mei: Because of their jobs! 'Toves' follows 'the', so it's a...",
     "startSec": 56.95,
-    "endSec": 138.3,
-    "durationSec": 81.35,
+    "endSec": 139.05,
+    "durationSec": 82.1,
     "embedHref": "/lessons/sitcom-spag.html?embed=1#words",
     "chapterId": "words",
     "captions": [
@@ -9619,42 +9619,42 @@ export const SHORTS: ShortClip[] = [
         "text": "Mr H: Lewis Carroll wrote: ''Twas brillig, and the slithy toves did gyre and gimble in the wabe.' Nonsense words — yet you know their word classes."
       },
       {
-        "t": 68.24,
+        "t": 68.99,
         "who": "mei",
         "text": "Mei: Because of their jobs! 'Toves' follows 'the', so it's a noun; 'slithy' describes it — adjective; 'gyre' follows 'did' — verb!"
       },
       {
-        "t": 76.16,
+        "t": 76.9,
         "who": "nib",
         "text": "Nib: Know all eight! Nouns include proper capitals like Singapore and abstract nouns for untouchable ideas like courage."
       },
       {
-        "t": 85.5,
+        "t": 86.25,
         "who": "mrh",
         "text": "Mr H: Verbs include modals of possibility and obligation: can, could, might, must, should."
       },
       {
-        "t": 92.07,
+        "t": 92.82,
         "who": "will",
         "text": "Will: Careful with '-ly': most are adverbs, like 'quickly', yet 'friendly', 'lovely' and my beloved 'lonely' are adjectives!"
       },
       {
-        "t": 99.78,
+        "t": 100.52,
         "who": "nib",
         "text": "Nib: Earliest recorded user of 'lonely', Will. Still not its inventor."
       },
       {
-        "t": 105.13,
+        "t": 105.88,
         "who": "nib",
         "text": "Nib: Spot the job: in 'my bag', 'my' is a determiner before a noun; in 'the bag is mine', 'mine' stands alone as a pronoun. Prepositions show position: under, through, beside."
       },
       {
-        "t": 117.94,
+        "t": 118.69,
         "who": "mrh",
         "text": "Mr H: Unlock unfamiliar vocabulary with roots: Greek chron means time, Latin bene means good and mal means bad — so malevolent means wishing harm."
       },
       {
-        "t": 129.01,
+        "t": 129.76,
         "who": "kevin",
         "text": "Kevin: And for affect versus effect, use RAVEN: Remember, Affect is a Verb, Effect is a Noun! Just like British practise with an 's' for the verb!"
       }
@@ -9672,54 +9672,54 @@ export const SHORTS: ShortClip[] = [
     "totalInTopic": 8,
     "title": "Phrases, clauses and four sentence types",
     "summary": "Mr H: A phrase has no subject doing a verb: 'under the old bridge'. A clause has a subject and a verb: 'the river froze'. Full Stop: 'The river froze.' Main clause. Stands alone. Sentence. Over.",
-    "startSec": 138.3,
-    "endSec": 214.41,
-    "durationSec": 76.11,
+    "startSec": 139.05,
+    "endSec": 215.15,
+    "durationSec": 76.1,
     "embedHref": "/lessons/sitcom-spag.html?embed=1#clauses",
     "chapterId": "clauses",
     "captions": [
       {
-        "t": 140.1,
+        "t": 140.85,
         "who": "mrh",
         "text": "Mr H: A phrase has no subject doing a verb: 'under the old bridge'. A clause has a subject and a verb: 'the river froze'."
       },
       {
-        "t": 149.02,
+        "t": 149.76,
         "who": "stop",
         "text": "Full Stop: 'The river froze.' Main clause. Stands alone. Sentence. Over."
       },
       {
-        "t": 153.91,
+        "t": 154.65,
         "who": "nib",
         "text": "Nib: Add a subordinating conjunction — AAAWWUBBIS: After, Although, As, When, While, Until, Before, Because, If, Since — and it becomes a subordinate clause that cannot stand alone."
       },
       {
-        "t": 165.9,
+        "t": 166.65,
         "who": "kevin",
         "text": "Kevin: And when that subordinate clause comes first — 'Although she was terrified, Lina stepped forward' — put me right after it!"
       },
       {
-        "t": 172.88,
+        "t": 173.63,
         "who": "nib",
         "text": "Nib: A relative clause starts with who, which, that or whose to describe a noun: 'the lift, which had been humming, stopped'."
       },
       {
-        "t": 181.14,
+        "t": 181.88,
         "who": "mrh",
         "text": "Mr H: Sentence types depend on clauses, not length! Twenty words with one main clause is still a simple sentence."
       },
       {
-        "t": 189.38,
+        "t": 190.12,
         "who": "semi",
         "text": "Semicolon: Join two equal main clauses with FANBOYS — For, And, Nor, But, Or, Yet, So — or with me, and you have a compound sentence."
       },
       {
-        "t": 196.84,
+        "t": 197.59,
         "who": "will",
         "text": "Will: George Orwell opens Nineteen Eighty-Four with a compound jolt: 'It was a bright cold day in April, and the clocks were striking thirteen.'"
       },
       {
-        "t": 205.99,
+        "t": 206.74,
         "who": "mei",
         "text": "Mei: Main plus subordinate is complex; and no main verb at all — like 'Darkness.' — is a minor sentence for impact!"
       }
@@ -9737,59 +9737,59 @@ export const SHORTS: ShortClip[] = [
     "totalInTopic": 8,
     "title": "Defeating the comma splice (enter Semicolon)",
     "summary": "Mei: Look at my sentence: 'The match was cancelled, it had rained all night.' I paused for breath, so I used Kevin! Kevin: PAPER BAG! PAPER BAG! Those are two main clauses! I'm a comma, not structu...",
-    "startSec": 214.41,
-    "endSec": 305.85,
-    "durationSec": 91.44,
+    "startSec": 215.15,
+    "endSec": 307.66,
+    "durationSec": 92.51,
     "embedHref": "/lessons/sitcom-spag.html?embed=1#splice",
     "chapterId": "splice",
     "captions": [
       {
-        "t": 216.21,
+        "t": 216.95,
         "who": "mei",
         "text": "Mei: Look at my sentence: 'The match was cancelled, it had rained all night.' I paused for breath, so I used Kevin!"
       },
       {
-        "t": 223.14,
+        "t": 223.89,
         "who": "kevin",
         "text": "Kevin: PAPER BAG! PAPER BAG! Those are two main clauses! I'm a comma, not structural concrete! That's a comma splice!"
       },
       {
-        "t": 230.04,
+        "t": 230.78,
         "who": "stop",
         "text": "Full Stop: Three legal fixes. Fix one: use me. 'The match was cancelled. It had rained all night.'"
       },
       {
-        "t": 236.36,
+        "t": 237.1,
         "who": "semi",
         "text": "Semicolon: Fix two: use a semicolon to balance two closely linked clauses: 'The match was cancelled; it had rained all night.' Venetian printer Aldus Manutius invented me in the 1490s."
       },
       {
-        "t": 247.8,
+        "t": 248.55,
         "who": "mrh",
         "text": "Mr H: Fix three: add a conjunction like 'because'. And watch the biggest exam trap: 'however' and 'therefore' are adverbs, NOT conjunctions!"
       },
       {
-        "t": 257.55,
+        "t": 258.3,
         "who": "semi",
         "text": "Semicolon: Never join two sentences with ', however,'. Put me or Full Stop in front: 'I was tired; however, I kept going.'"
       },
       {
-        "t": 263.05,
+        "t": 265.08,
         "who": "will",
         "text": "Will: Charles Dickens spliced on purpose in A Tale of Two Cities — 'It was the best of times, it was the worst of times' — for breathless antithesis. Do not try that in an essay."
       },
       {
-        "t": 273.96,
+        "t": 275.99,
         "who": "kevin",
         "text": "Kevin: Use me for lists — a missing Oxford comma cost a dairy company five million dollars in 2018! — and around removable non-defining clauses!"
       },
       {
-        "t": 284.03,
+        "t": 285.85,
         "who": "nib",
         "text": "Nib: A colon needs a complete main clause before it, then points like a drumroll to a list, explanation or reveal: 'The plan was simple: wait, slip past, and run.'"
       },
       {
-        "t": 296.48,
+        "t": 298.29,
         "who": "mrh",
         "text": "Mr H: Dashes add a dramatic twist; brackets whisper a quiet aside; and a shorter hyphen joins words like 'well-known'."
       }
@@ -9807,49 +9807,49 @@ export const SHORTS: ShortClip[] = [
     "totalInTopic": 8,
     "title": "Apostrophes, homophones and speech",
     "summary": "Apostrophe: Listen carefully, Year 8! I have only two jobs in the English language! Never use me to make a plural! Just write bananas and the 1990s! Apostrophe: Job one: omission — showing missing ...",
-    "startSec": 305.85,
-    "endSec": 368.38,
-    "durationSec": 62.53,
+    "startSec": 307.66,
+    "endSec": 370.2,
+    "durationSec": 62.54,
     "embedHref": "/lessons/sitcom-spag.html?embed=1#apostrophe",
     "chapterId": "apostrophe",
     "captions": [
       {
-        "t": 307.65,
+        "t": 309.46,
         "who": "apos",
         "text": "Apostrophe: Listen carefully, Year 8! I have only two jobs in the English language! Never use me to make a plural! Just write bananas and the 1990s!"
       },
       {
-        "t": 316.79,
+        "t": 318.6,
         "who": "apos",
         "text": "Apostrophe: Job one: omission — showing missing letters, like don't, they're, and it's meaning it is."
       },
       {
-        "t": 322.04,
+        "t": 323.85,
         "who": "mrh",
         "text": "Mr H: Job two: possession. Singular owner: the girl's bag. Plural already ending in 's': after the 's' — the girls' changing room."
       },
       {
-        "t": 331.36,
+        "t": 333.18,
         "who": "mei",
         "text": "Mei: What about 'children'? It's already plural without an 's' — so we add apostrophe 's': the children's toys!"
       },
       {
-        "t": 337.85,
+        "t": 339.66,
         "who": "apos",
         "text": "Apostrophe: And possessive pronouns never take an apostrophe: its, hers, yours, theirs, whose! The dog wagged its tail — no apostrophe!"
       },
       {
-        "t": 345.57,
+        "t": 347.39,
         "who": "nib",
         "text": "Nib: Test your homophones: they're means they are, their shows belonging, there is a place. Who's is who is; whose shows belonging."
       },
       {
-        "t": 354.25,
+        "t": 356.07,
         "who": "kevin",
         "text": "Kevin: In dialogue, put me inside the closing speech marks before a reporting clause: '\"I'm cold,\" she said.'"
       },
       {
-        "t": 360.91,
+        "t": 362.73,
         "who": "mrh",
         "text": "Mr H: And start a new line for every new speaker — part of TiPToP: Time, Place, Topic, Person."
       }
@@ -9867,59 +9867,59 @@ export const SHORTS: ShortClip[] = [
     "totalInTopic": 8,
     "title": "Standard English, register and Kevin's moment",
     "summary": "Mei: Quick proofread! 'Me and Arjun was late, we could of ran faster.' Mr H: Four fixes: subject 'Arjun and I', plural 'were', semicolon for the splice, and 'could have run' — never 'could of'!",
-    "startSec": 368.38,
-    "endSec": 445.62,
+    "startSec": 370.2,
+    "endSec": 447.44,
     "durationSec": 77.24,
     "embedHref": "/lessons/sitcom-spag.html?embed=1#finale",
     "chapterId": "finale",
     "captions": [
       {
-        "t": 370.19,
+        "t": 372.0,
         "who": "mei",
         "text": "Mei: Quick proofread! 'Me and Arjun was late, we could of ran faster.'"
       },
       {
-        "t": 374.58,
+        "t": 376.4,
         "who": "mrh",
         "text": "Mr H: Four fixes: subject 'Arjun and I', plural 'were', semicolon for the splice, and 'could have run' — never 'could of'!"
       },
       {
-        "t": 382.73,
+        "t": 384.55,
         "who": "nib",
         "text": "Nib: Match the true subject: 'The box of chocolates was full', and 'Each of the players receives a medal.'"
       },
       {
-        "t": 389.71,
+        "t": 391.52,
         "who": "mrh",
         "text": "Mr H: Active voice: 'The dog bit the postman.' Passive voice uses be plus past participle — 'Mistakes were made' — shifting focus or hiding the blame!"
       },
       {
-        "t": 400.23,
+        "t": 402.04,
         "who": "nib",
         "text": "Nib: Match register to audience. Singlish words like kiasu and shiok are in the Oxford English Dictionary — brilliant with friends, while code-switching to formal Standard English wins exam marks."
       },
       {
-        "t": 414.59,
+        "t": 416.41,
         "who": "mei",
         "text": "Mei: And in essays, we analyse grammar with PEEL: Dickens's parallel clauses in 'best of times, worst of times' create breathless antithesis, linking to a world torn by revolution!"
       },
       {
-        "t": 427.1,
+        "t": 428.92,
         "who": "narr",
         "text": "Narrator: Friday, seven p.m. Queenstown. Mei picks up her phone one more time."
       },
       {
-        "t": 431.95,
+        "t": 433.76,
         "who": "mei",
         "text": "Mei: Kevin — right here, after 'eat'. 'Let's eat, Grandma!'"
       },
       {
-        "t": 435.44,
+        "t": 437.26,
         "who": "kevin",
         "text": "Kevin: Direct address! Grammatically necessary! Nobody gets eaten! Best day of my life!"
       },
       {
-        "t": 440.89,
+        "t": 442.71,
         "who": "ahma",
         "text": "Ah Ma: Much better! Come and eat — I fried twenty-three curry puffs!"
       }
@@ -9937,69 +9937,69 @@ export const SHORTS: ShortClip[] = [
     "totalInTopic": 8,
     "title": "Save yourself some marks",
     "summary": "Narrator: End of the school year. One last round of mark-savers from Room 8H. Mei: Memory hooks! Compound clauses: FANBOYS. Subordinate clauses: AAAWWUBBIS. Paragraphs: TiPToP. Affect verb, effect ...",
-    "startSec": 445.62,
-    "endSec": 527.82,
-    "durationSec": 82.2,
+    "startSec": 447.44,
+    "endSec": 529.63,
+    "durationSec": 82.19,
     "embedHref": "/lessons/sitcom-spag.html?embed=1#recap",
     "chapterId": "recap",
     "captions": [
       {
-        "t": 447.42,
+        "t": 449.24,
         "who": "narr",
         "text": "Narrator: End of the school year. One last round of mark-savers from Room 8H."
       },
       {
-        "t": 452.23,
+        "t": 454.04,
         "who": "mei",
         "text": "Mei: Memory hooks! Compound clauses: FANBOYS. Subordinate clauses: AAAWWUBBIS. Paragraphs: TiPToP. Affect verb, effect noun: RAVEN!"
       },
       {
-        "t": 465.2,
+        "t": 467.02,
         "who": "kevin",
         "text": "Kevin: One. Never comma-splice two main clauses! Fix with a full stop, a semicolon or a conjunction."
       },
       {
-        "t": 471.69,
+        "t": 473.51,
         "who": "semi",
         "text": "Semicolon: Two. 'However' and 'therefore' are adverbs — put a semicolon or full stop before them, never just a comma."
       },
       {
-        "t": 478.12,
+        "t": 479.93,
         "who": "apos",
         "text": "Apostrophe: Three. Its without an apostrophe shows belonging; it's means it is. And never use an apostrophe for plurals!"
       },
       {
-        "t": 484.8,
+        "t": 486.61,
         "who": "mrh",
         "text": "Mr H: Four. Write could have, never 'could of', keep one tense, and match verbs to the true subject."
       },
       {
-        "t": 491.28,
+        "t": 493.1,
         "who": "nib",
         "text": "Nib: Five. Keep speech punctuation inside closing speech marks, start a new line per speaker, and use formal Standard English in exams."
       },
       {
-        "t": 501.67,
+        "t": 503.49,
         "who": "stop",
         "text": "Full Stop: Six. Simple sentences can be long; minor sentences have no main verb. Choose each for effect. Sentence. Over."
       },
       {
-        "t": 509.78,
+        "t": 511.59,
         "who": "mei",
         "text": "Mei: Final Year 8 reviews! Will: four and a half stars."
       },
       {
-        "t": 513.83,
+        "t": 515.65,
         "who": "will",
         "text": "Will: Four and a HALF?! Why not five?!"
       },
       {
-        "t": 517.21,
+        "t": 519.02,
         "who": "mei",
         "text": "Mei: Hamlet is still four hours long. Kevin the Comma: five stars. Saved my grandmother."
       },
       {
-        "t": 523.45,
+        "t": 525.26,
         "who": "kevin",
         "text": "Kevin: Five stars?! I don't even need my paper bag!"
       }
@@ -10017,79 +10017,79 @@ export const SHORTS: ShortClip[] = [
     "totalInTopic": 8,
     "title": "Grammar, Punctuation & Vocabulary — Quick-Fire Quiz",
     "summary": "Mr H: Final quick-fire quiz! Say each answer out loud before it appears. Mr H: Give three ways to fix the comma splice: 'The bell rang, everyone rushed out.'",
-    "startSec": 527.82,
-    "endSec": 616.48,
+    "startSec": 529.63,
+    "endSec": 618.29,
     "durationSec": 88.66,
     "embedHref": "/lessons/sitcom-spag.html?embed=1#quiz",
     "chapterId": "quiz",
     "captions": [
       {
-        "t": 529.62,
+        "t": 531.43,
         "who": "mrh",
         "text": "Mr H: Final quick-fire quiz! Say each answer out loud before it appears."
       },
       {
-        "t": 534.78,
+        "t": 536.6,
         "who": "mrh",
         "text": "Mr H: Give three ways to fix the comma splice: 'The bell rang, everyone rushed out.'"
       },
       {
-        "t": 544.25,
+        "t": 546.06,
         "who": "semi",
         "text": "Semicolon: Use a full stop, a semicolon, or a conjunction like 'and' or 'when'."
       },
       {
-        "t": 548.6,
+        "t": 550.41,
         "who": "mrh",
         "text": "Mr H: Should you write 'the childrens' coats' or 'the children's coats'?"
       },
       {
-        "t": 556.22,
+        "t": 558.04,
         "who": "apos",
         "text": "Apostrophe: The children's coats — 'children' is already plural without an 's', so add apostrophe 's'!"
       },
       {
-        "t": 561.39,
+        "t": 563.2,
         "who": "mrh",
         "text": "Mr H: What type of sentence is 'Although she was exhausted, Priya kept running'?"
       },
       {
-        "t": 570.25,
+        "t": 572.06,
         "who": "mei",
         "text": "Mei: A complex sentence: a subordinate clause plus a main clause."
       },
       {
-        "t": 574.26,
+        "t": 576.07,
         "who": "mrh",
         "text": "Mr H: What must always come before a colon?"
       },
       {
-        "t": 580.99,
+        "t": 582.8,
         "who": "nib",
         "text": "Nib: A complete main clause that could stand alone as a sentence."
       },
       {
-        "t": 585.64,
+        "t": 587.46,
         "who": "mrh",
         "text": "Mr H: In 'The dog wagged its tail', does its take an apostrophe?"
       },
       {
-        "t": 593.57,
+        "t": 595.38,
         "who": "kevin",
         "text": "Kevin: No! Possessive its never takes an apostrophe — it's only means 'it is' or 'it has'!"
       },
       {
-        "t": 598.5,
+        "t": 600.31,
         "who": "mrh",
         "text": "Mr H: Brilliant work all year, 8H. Now try the Grammar, Punctuation & Vocabulary quiz in your English Lab."
       },
       {
-        "t": 607.17,
+        "t": 608.99,
         "who": "will",
         "text": "Will: All the school's a stage... and honestly? Not a bad cast."
       },
       {
-        "t": 612.04,
+        "t": 613.85,
         "who": "mrh",
         "text": "Mr H: Kettle's on. Who wants tea?"
       }

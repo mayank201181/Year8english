@@ -17,7 +17,7 @@ scene('splice', S => {
 
   const cHow = engCard(d.fg, '**TRAP:** "however" & "therefore" are **adverbs**, NOT conjunctions!\n✗ "I was tired, however, I kept going."\n✓ "I was tired**; however,** I kept going."', { w: 800, size: 26, tab: 'HOWEVER TRAP', tabCol: '#C62828', stroke: ENG.gold });
   const qDick = engQuote(d.fg, { text: 'It was the best of times, it was the worst of times,', who: 'Opening Line', where: 'Dickens, A Tale of Two Cities (1859)', w: 740, size: 36, hl: ['best', 'worst'] });
-  const cOxf = pill('2017 Oxford comma lawsuit: $5 million! · Non-defining clauses take commas', { size: 25, stroke: ENG.sky });
+  const cOxf = pill('2018 Oxford comma settlement: $5 million! · Non-defining clauses take commas', { size: 25, stroke: ENG.sky });
   const cCol = engCard(d.fg,
     '**Colon ( : )** → complete main clause FIRST, then list / reason / reveal\n**Dashes ( — )** → dramatic jolt   |   **Brackets ( )** → quiet aside\n**Hyphen ( - )** → joins words ("well-known")',
     { w: 820, size: 26, stroke: '#B58CFF' });

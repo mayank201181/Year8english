@@ -15,7 +15,7 @@ scene('cold', S => {
     'Romeo climbs the wall. **"But, soft! what light through yonder window breaks? It is the east, and Juliet is the sun."** This shows he loves her.',
     { w: 780, size: 26, stroke: C.bad, icon: 'cross', tab: 'MEI\'S DRAFT' });
   const stDrop = engStamp(d.fg, 'DROPPED QUOTE!', '#D32F2F');
-  const cZero = pill('16 words quoted · 0 words unpacked · "this shows"', { size: 28, stroke: '#FFB547', color: '#FFE6A8' });
+  const cZero = pill('17 words quoted · 0 words unpacked · "this shows"', { size: 28, stroke: '#FFB547', color: '#FFE6A8' });
   const rev = engReview(d.fg, { stars: 1, text: 'Analytical Writing. Why can\'t quotes stand by themselves?!', by: 'Mei, 12', w: 500 });
 
   d.shot(0, { set: 'room', cam: [1, 1.05, 600, 360], cast: { mrh: { x: 200, y: 470, s: 1.05, mood: 'deadpan', mug: 1 }, mei: { x: 900, y: 500, s: 1.05, mood: 'happy' } } })

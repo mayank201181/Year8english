@@ -11,7 +11,7 @@ scene('rhythm', S => {
 
   const sky = dscSkyline(d.fg);
   const cCats = engCard(d.fg, '**S**ome **L**azy **C**ats **F**ear **M**ice\n**S**hort · **L**ist · **C**omplex · **F**ronted adverbial · **M**inor', { w: 760, size: 28, tab: '5 SENTENCE SHAPES', tabCol: '#1E6E9E', stroke: ENG.sky });
-  const qFog = engQuote(d.fg, { text: 'Fog everywhere. Fog up the river, where it flows among green aits and meadows;', who: 'Opening Paragraph', where: 'Dickens, Bleak House (1853)', w: 760, size: 35, hl: ['fog', 'everywhere'] });
+  const qFog = engQuote(d.fg, { text: 'Fog everywhere. Fog up the river, where it flows among green aits and meadows;', who: 'Paragraph 2', where: 'Dickens, Bleak House (1853)', w: 760, size: 35, hl: ['fog', 'everywhere'] });
 
   const cPunct = engCard(d.fg,
     '**Colon ( : )** → held breath + reveal ("one sound**:** the drip")\n**Semicolon ( ; )** → balances two linked sentences\n**Dash ( — )** → sudden jolt ("calm **—** too calm")',

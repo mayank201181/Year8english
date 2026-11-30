@@ -290,7 +290,7 @@
    "short": "Subtext & pace",
    "card": true,
    "start": 249.969,
-   "end": 331.398,
+   "end": 333.105,
    "lines": [
     {
      "id": "snack",
@@ -323,49 +323,49 @@
     {
      "id": "amen",
      "start": 275.217,
-     "end": 284.155,
-     "cap": "**Will:** When the Nurse tells Juliet to marry Paris or 'beshrew' her soul, Juliet answers one word: '**Amen!**' Polite on top; a secret curse underneath!",
+     "end": 285.862,
+     "cap": "**Will:** When the Nurse swears her advice to marry Paris comes from her heart and soul, 'else beshrew them both', Juliet answers one word: '**Amen!**' Polite on top; a secret curse underneath!",
      "who": "will"
     },
     {
      "id": "irony",
-     "start": 284.775,
-     "end": 292.669,
+     "start": 286.482,
+     "end": 294.375,
      "cap": "**Nib:** Add **dramatic irony**: when the **audience knows** about Juliet's sleeping potion, 'Your mother will weep' breaks our hearts.",
      "who": "nib"
     },
     {
      "id": "late",
-     "start": 293.269,
-     "end": 299.007,
+     "start": 294.975,
+     "end": 300.714,
      "cap": "**Clapper:** Now shape the journey: **arrive late, leave early**! Start right near the conflict, and cut out before the tension drains.",
      "who": "clapper"
     },
     {
      "id": "arc",
-     "start": 299.607,
-     "end": 305.41,
+     "start": 301.314,
+     "end": 307.117,
      "cap": "**Mr H:** Climb from **set-up** to **complication**, **escalation**, and a **turning point** where power shifts.",
      "who": "mrh"
     },
     {
      "id": "cliff",
-     "start": 305.98,
-     "end": 314.364,
+     "start": 307.687,
+     "end": 316.071,
      "cap": "**Will:** Then end on a **cliffhanger**, like Juliet's chilling final line in Act 3 Scene 5: 'If all else fail, myself have power to die.'",
      "who": "will"
     },
     {
      "id": "pace",
-     "start": 314.984,
-     "end": 322.152,
+     "start": 316.691,
+     "end": 323.859,
      "cap": "**Bracket:** Control **pace**! Short lines and interruptions speed up; a **(Pause.)** or a tiny **(Beat.)** makes silence the loudest thing in the room!",
      "who": "brack"
     },
     {
      "id": "jux",
-     "start": 322.752,
-     "end": 330.048,
+     "start": 324.459,
+     "end": 331.755,
      "cap": "**Nib:** And use **juxtaposition**: placing light chatter right before tragedy makes the drop feel twice as steep.",
      "who": "nib"
     }
@@ -376,90 +376,90 @@
    "title": "Stagecraft & adapting Shakespeare",
    "short": "Stagecraft & adapt",
    "card": true,
-   "start": 331.398,
-   "end": 417.171,
+   "start": 333.105,
+   "end": 418.878,
    "lines": [
     {
      "id": "hall",
-     "start": 333.198,
-     "end": 336.462,
+     "start": 334.905,
+     "end": 338.169,
      "cap": "**Narrator:** Period 3. The school hall. Clapper has claimed the stage.",
      "who": "narr"
     },
     {
      "id": "spclsb",
-     "start": 337.032,
-     "end": 343.987,
+     "start": 338.739,
+     "end": 345.693,
      "cap": "**Clapper:** **Stagecraft** tells the story visually! Remember: **S**ome **P**eople **C**an't **L**eave **S**ound **B**ehind — **Set, Props, Costume, Lighting, Sound, Blocking**!",
      "who": "clapper"
     },
     {
      "id": "space",
-     "start": 344.607,
-     "end": 354.207,
+     "start": 346.313,
+     "end": 355.913,
      "cap": "**Nib:** Plus two spatial tools: **proxemics** — distance between actors showing closeness or rejection — and **levels**, where height signals **status**.",
      "who": "nib"
     },
     {
      "id": "left",
-     "start": 354.807,
-     "end": 359.308,
+     "start": 356.513,
+     "end": 361.015,
      "cap": "**Mei:** So if Juliet steps left, I write 'stage left' for the left side I'm looking at?",
      "who": "mei"
     },
     {
      "id": "actor",
-     "start": 359.878,
-     "end": 366.129,
+     "start": 361.585,
+     "end": 367.835,
      "cap": "**Bracket:** Trap! Stage directions use the **actor's view**, facing the audience! **Stage left** is the audience's right.",
      "who": "brack"
     },
     {
      "id": "dsc",
-     "start": 366.729,
-     "end": 373.726,
+     "start": 368.435,
+     "end": 375.433,
      "cap": "**Clapper:** **Downstage** is nearest the audience, **upstage** furthest away, and **downstage centre** is the power spot for a soliloquy under a spotlight!",
      "who": "clapper"
     },
     {
      "id": "adapt",
-     "start": 374.326,
-     "end": 383.115,
+     "start": 376.033,
+     "end": 384.822,
      "cap": "**Mr H:** For your **Shakespeare adaptation**, pick one of three routes: **modernise** the setting, write an offstage **missing scene**, or **flip the viewpoint**.",
      "who": "mrh"
     },
     {
      "id": "caliban",
-     "start": 383.715,
-     "end": 392.355,
+     "start": 385.422,
+     "end": 394.062,
      "cap": "**Will:** Tell the island through **Caliban's** eyes, echoing 'This island's mine, by Sycorax my mother' — or show **Ophelia** alone with Hamlet's letters!",
      "who": "will"
     },
     {
      "id": "rules",
-     "start": 392.975,
-     "end": 401.85,
+     "start": 394.682,
+     "end": 403.557,
      "cap": "**Mr H:** Keep the **dramatic core**, echo a real quotation, and stay **consistent** with the play's facts: the Nurse never learns about the potion.",
      "who": "mrh"
     },
     {
      "id": "swag",
-     "start": 402.45,
-     "end": 406.418,
+     "start": 404.157,
+     "end": 408.125,
      "cap": "**Will:** And give Caliban swagger. I invented 'swagger', you know.",
      "who": "will"
     },
     {
      "id": "stamp",
-     "start": 406.988,
-     "end": 410.679,
+     "start": 408.695,
+     "end": 412.385,
      "cap": "**Nib:** **Earliest recorded user**, Will. Not the same thing.",
      "who": "nib"
     },
     {
      "id": "three",
-     "start": 411.299,
-     "end": 415.821,
+     "start": 413.005,
+     "end": 417.528,
      "cap": "**Mei:** Missing scene chosen, blackout ending locked. Up to **three and a half stars**!",
      "who": "mei"
     }
@@ -470,76 +470,76 @@
    "title": "Writing the reflective commentary",
    "short": "The commentary",
    "card": true,
-   "start": 417.171,
-   "end": 495.971,
+   "start": 418.878,
+   "end": 497.677,
    "lines": [
     {
      "id": "p4",
-     "start": 418.971,
-     "end": 424.753,
+     "start": 420.678,
+     "end": 426.459,
      "cap": "**Narrator:** Period 4. Mei finishes her script and writes: 'In my scene, Juliet comes home and hides the potion.'",
      "who": "narr"
     },
     {
      "id": "sigh",
-     "start": 425.353,
-     "end": 430.345,
+     "start": 427.059,
+     "end": 432.051,
      "cap": "**Mr H:** Mei. I have just read your script. Never retell your own plot. Tell me **why**.",
      "who": "mrh"
     },
     {
      "id": "what",
-     "start": 430.965,
-     "end": 440.863,
+     "start": 432.671,
+     "end": 442.57,
      "cap": "**Nib:** A **commentary** proves every choice was deliberate! Write in the **first person**: cover **purpose**, **audience**, **intended effect**, and **links to Shakespeare**.",
      "who": "nib"
     },
     {
      "id": "cqtel",
-     "start": 441.483,
-     "end": 450.87,
+     "start": 443.19,
+     "end": 452.577,
      "cap": "**Nib:** Build each paragraph with **CQTEL** — 'Can Quiet Teens Explain Lines?': **Choice, Quote your own script, Term, Effect, Link**!",
      "who": "nib"
     },
     {
      "id": "p_rung",
-     "start": 451.49,
-     "end": 458.445,
+     "start": 453.197,
+     "end": 460.151,
      "cap": "**Mei:** Right! **Point** and **Choice**: I used **dramatic irony** to show the silent break in trust between Juliet and the Nurse.",
      "who": "mei"
     },
     {
      "id": "e_rung",
-     "start": 459.015,
-     "end": 465.436,
+     "start": 460.721,
+     "end": 467.143,
      "cap": "**Mei:** **Evidence** — quoting myself! The Nurse says 'Your mother will weep', while Juliet stands 'very still beneath the veil'.",
      "who": "mei"
     },
     {
      "id": "ex_rung",
-     "start": 466.036,
-     "end": 473.609,
+     "start": 467.743,
+     "end": 475.316,
      "cap": "**Mei:** **Explain**: the audience knows the potion will fake Juliet's death, turning wedding joy into grief and the veil into a shroud.",
      "who": "mei"
     },
     {
      "id": "l_rung",
-     "start": 474.209,
-     "end": 482.508,
+     "start": 475.916,
+     "end": 484.215,
      "cap": "**Mei:** **Link**: this foreshadows the family mourning Juliet in Act 4 Scene 5, echoing her secret 'Amen!' in Act 3 Scene 5.",
      "who": "mei"
     },
     {
      "id": "eval",
-     "start": 483.128,
-     "end": 488.611,
+     "start": 484.835,
+     "end": 490.317,
      "cap": "**Mr H:** Finish with one honest sentence of **evaluation** — what you'd sharpen in a redraft.",
      "who": "mrh"
     },
     {
      "id": "good",
-     "start": 489.181,
-     "end": 494.621,
+     "start": 490.887,
+     "end": 496.327,
      "cap": "**Mr H:** Self-quotation embedded. Terminology exact. That... will score very well.",
      "who": "mrh"
     }
@@ -550,83 +550,83 @@
    "title": "Save yourself some marks",
    "short": "Exam traps",
    "card": true,
-   "start": 495.971,
-   "end": 565.688,
+   "start": 497.677,
+   "end": 567.395,
    "lines": [
     {
      "id": "intro",
-     "start": 497.771,
-     "end": 502.059,
+     "start": 499.477,
+     "end": 503.765,
      "cap": "**Narrator:** Five minutes to Period 5. Six exam traps before you hand it in.",
      "who": "narr"
     },
     {
      "id": "mnem",
-     "start": 502.629,
-     "end": 511.226,
+     "start": 504.335,
+     "end": 512.933,
      "cap": "**Mei:** Hooks first! **SCRIPT** for layout; **See it? Hear it? Or cut it**; **Some People Can't Leave Sound Behind**; and **CQTEL** for commentary!",
      "who": "mei"
     },
     {
      "id": "t1",
-     "start": 511.846,
-     "end": 517.713,
+     "start": 513.553,
+     "end": 519.419,
      "cap": "**Bracket:** One. Never write invisible thoughts like '(remembering last summer)'. If we can't see or hear it, cut it!",
      "who": "brack"
     },
     {
      "id": "t2",
-     "start": 518.313,
-     "end": 524.286,
+     "start": 520.019,
+     "end": 525.993,
      "cap": "**Kevin:** Two. **CAPITALS** and a colon in the margin, **no speech marks**, and stage directions in the **present tense**!",
      "who": "kevin"
     },
     {
      "id": "t3",
-     "start": 524.886,
-     "end": 531.094,
+     "start": 526.593,
+     "end": 532.801,
      "cap": "**Nib:** Three. Don't slap '(angrily)' on every line, and give each character a distinct **idiolect**.",
      "who": "nib"
     },
     {
      "id": "t4",
-     "start": 531.694,
-     "end": 536.558,
+     "start": 533.401,
+     "end": 538.265,
      "cap": "**Clapper:** Four. **Stage left** is the **actor's left** facing the crowd — **downstage** is closest to the audience!",
      "who": "clapper"
     },
     {
      "id": "t5",
-     "start": 537.158,
-     "end": 543.771,
+     "start": 538.865,
+     "end": 545.478,
      "cap": "**Will:** Five. In an adaptation, stay **consistent** with my play's events — don't tell the Nurse about the potion!",
      "who": "will"
     },
     {
      "id": "t6",
-     "start": 544.371,
-     "end": 552.478,
+     "start": 546.078,
+     "end": 554.185,
      "cap": "**Mr H:** Six. Never retell your plot in the **commentary**. Quote your own script, name the device, and explain the **intended effect**.",
      "who": "mrh"
     },
     {
      "id": "bell",
-     "start": 553.148,
-     "end": 555.004,
+     "start": 554.855,
+     "end": 556.711,
      "cap": "**Narrator:** Period 5. Mei hands it in.",
      "who": "narr"
     },
     {
      "id": "four",
-     "start": 555.624,
-     "end": 560.616,
+     "start": 557.331,
+     "end": 562.323,
      "cap": "**Mei:** Script writing: **four stars**. Deducting one because I had to analyse myself.",
      "who": "mei"
     },
     {
      "id": "exit",
-     "start": 561.236,
-     "end": 563.988,
+     "start": 562.943,
+     "end": 565.695,
      "cap": "**Bracket:** Bracket, **Exeunt**, pursued by a school bell!",
      "who": "brack"
     }
@@ -637,109 +637,109 @@
    "title": "Quick-fire quiz",
    "short": "Quiz",
    "card": true,
-   "start": 565.688,
-   "end": 652.997,
+   "start": 567.395,
+   "end": 654.703,
    "lines": [
     {
      "id": "intro",
-     "start": 567.488,
-     "end": 571.627,
+     "start": 569.195,
+     "end": 573.333,
      "cap": "**Mr H:** Quick-fire quiz! Say each answer out loud before it appears.",
      "who": "mrh"
     },
     {
      "id": "q1",
-     "start": 572.247,
-     "end": 575.681,
+     "start": 573.953,
+     "end": 577.388,
      "cap": "**Mr H:** Do dialogue lines in a playscript use **speech marks**?",
      "who": "mrh"
     },
     {
      "id": "a1",
-     "start": 580.001,
-     "end": 586.209,
+     "start": 581.708,
+     "end": 587.916,
      "cap": "**Bracket:** **No**! Character name in **CAPITALS** with a colon, no speech marks, and stage directions in the **present tense**.",
      "who": "brack"
     },
     {
      "id": "q2",
-     "start": 586.529,
-     "end": 590.604,
+     "start": 588.236,
+     "end": 592.311,
      "cap": "**Mr H:** What do we call the hidden meaning **beneath** what a character says aloud?",
      "who": "mrh"
     },
     {
      "id": "a2",
-     "start": 594.924,
-     "end": 598.188,
+     "start": 596.631,
+     "end": 599.895,
      "cap": "**Mei:** **Subtext** — the nine-tenths of the iceberg under the surface.",
      "who": "mei"
     },
     {
      "id": "q3",
-     "start": 598.508,
-     "end": 604.545,
+     "start": 600.215,
+     "end": 606.252,
      "cap": "**Mr H:** Rapid alternating **one-line exchanges** in an argument — what is the technical term?",
      "who": "mrh"
     },
     {
      "id": "a3",
-     "start": 608.865,
-     "end": 610.508,
+     "start": 610.572,
+     "end": 612.215,
      "cap": "**Nib:** **Stichomythia**.",
      "who": "nib"
     },
     {
      "id": "q4",
-     "start": 610.828,
-     "end": 614.199,
+     "start": 612.535,
+     "end": 615.905,
      "cap": "**Mr H:** Where is **downstage**, and whose left is **stage left**?",
      "who": "mrh"
     },
     {
      "id": "a4",
-     "start": 618.519,
-     "end": 622.252,
+     "start": 620.225,
+     "end": 623.959,
      "cap": "**Clapper:** **Downstage** is nearest the audience, and **stage left** is the **actor's left**!",
      "who": "clapper"
     },
     {
      "id": "q5",
-     "start": 622.572,
-     "end": 628.588,
+     "start": 624.279,
+     "end": 630.295,
      "cap": "**Mr H:** In a **reflective commentary**, should you retell your plot or **quote your own script** to explain why?",
      "who": "mrh"
     },
     {
      "id": "a5",
-     "start": 632.908,
-     "end": 638.305,
+     "start": 634.615,
+     "end": 640.012,
      "cap": "**Mei:** **Quote your own script**, name the technique, explain the **intended effect**, and link to Shakespeare!",
      "who": "mei"
     },
     {
      "id": "outro",
-     "start": 638.625,
-     "end": 644.257,
+     "start": 640.332,
+     "end": 645.964,
      "cap": "**Mr H:** Brilliant work. Now try the **Script Writing & Commentary** quiz in your English Lab.",
      "who": "mrh"
     },
     {
      "id": "bearq",
-     "start": 644.977,
-     "end": 647.708,
+     "start": 646.684,
+     "end": 649.415,
      "cap": "**Will:** Wait — did nobody use my bear?",
      "who": "will"
     },
     {
      "id": "roar",
-     "start": 648.378,
-     "end": 650.597,
+     "start": 650.085,
+     "end": 652.303,
      "cap": "**Clapper:** Save the bear for the sequel, Will. Cut!",
      "who": "clapper"
     }
    ]
   }
  ],
- "total": 652.997
+ "total": 654.703
 }

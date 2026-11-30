@@ -8,7 +8,7 @@
    "short": "Cold open",
    "card": false,
    "start": 0.0,
-   "end": 63.602,
+   "end": 63.303,
    "lines": [
     {
      "id": "fourpm",
@@ -55,28 +55,28 @@
     {
      "id": "will",
      "start": 38.023,
-     "end": 46.641,
-     "cap": "**Will:** In **1599** I wrecked an entire ship on a bare wooden stage using nothing but **words**. Today Mei gives description **one star**.",
+     "end": 46.343,
+     "cap": "**Will:** In **1611** I wrecked an entire ship on a bare wooden stage using nothing but **words**. Today Mei gives description **one star**.",
      "who": "will"
     },
     {
      "id": "hard",
-     "start": 47.311,
-     "end": 50.789,
+     "start": 47.013,
+     "end": 50.49,
      "cap": "**Mei:** Because nothing **happens** in a description! You just stare at a picture!",
      "who": "mei"
     },
     {
      "id": "mrh",
-     "start": 51.389,
-     "end": 55.997,
+     "start": 51.09,
+     "end": 55.698,
      "cap": "**Mr H:** Put the exclamation marks down, 8H. Let's step into the rain.",
      "who": "mrh"
     },
     {
      "id": "title",
-     "start": 56.717,
-     "end": 61.602,
+     "start": 56.418,
+     "end": 61.303,
      "cap": "**Narrator:** All the School's a Stage. Episode fourteen: It Was a Dark and Stormy Period Three.",
      "who": "narr"
     }
@@ -87,90 +87,90 @@
    "title": "Show, don't tell — and use all five senses",
    "short": "Show & senses",
    "card": true,
-   "start": 63.602,
-   "end": 146.269,
+   "start": 63.303,
+   "end": 145.97,
    "lines": [
     {
      "id": "street",
-     "start": 65.402,
-     "end": 68.517,
+     "start": 65.103,
+     "end": 68.218,
      "cap": "**Narrator:** The hawker centre at dusk. Cam is framing the shot.",
      "who": "narr"
     },
     {
      "id": "tell",
-     "start": 69.117,
-     "end": 75.346,
+     "start": 68.818,
+     "end": 75.047,
      "cap": "**Mr H:** **Telling** names a quality or feeling directly: 'The hawker centre was busy. Mei was nervous.'",
      "who": "mrh"
     },
     {
      "id": "show",
-     "start": 75.946,
-     "end": 80.746,
+     "start": 75.647,
+     "end": 80.447,
      "cap": "**Cam:** **Showing** gives the camera and microphone **evidence** so the reader infers the feeling themselves!",
      "who": "cam"
     },
     {
      "id": "stools",
-     "start": 81.366,
-     "end": 86.593,
+     "start": 81.067,
+     "end": 86.294,
      "cap": "**Mei:** Like: 'Every plastic stool was taken, and the chicken-rice queue coiled past the drinks stall'?",
      "who": "mei"
     },
     {
      "id": "coins",
-     "start": 87.213,
-     "end": 94.487,
+     "start": 86.914,
+     "end": 94.189,
      "cap": "**Mr H:** Spot on. Don't write 'the old man was poor'. Write: 'he counted his coins twice, then put the smallest one back.'",
      "who": "mrh"
     },
     {
      "id": "plain",
-     "start": 95.127,
-     "end": 102.999,
+     "start": 94.829,
+     "end": 102.701,
      "cap": "**Nib:** Once you've **shown** the evidence, one short plain statement afterwards — 'It was the loudest place on earth' — lands hard.",
      "who": "nib"
     },
     {
      "id": "senses",
-     "start": 103.619,
-     "end": 109.507,
+     "start": 103.321,
+     "end": 109.209,
      "cap": "**Cam:** Now switch on **all five senses**! Remember: **S**ome **H**ungry **S**harks **T**aste **T**oes — Sight, Hearing, Smell, Taste, Touch.",
      "who": "cam"
     },
     {
      "id": "check",
-     "start": 110.147,
-     "end": 114.307,
+     "start": 109.849,
+     "end": 114.009,
      "cap": "**Mei:** Got it! 'I could see smoke. I could hear a wok. I could smell garlic—'",
      "who": "mei"
     },
     {
      "id": "cut",
-     "start": 114.877,
-     "end": 121.192,
+     "start": 114.579,
+     "end": 120.893,
      "cap": "**Nib:** Stop! '**I could see, I could hear**' turns your paragraph into a shopping list and shoves **you** in the way!",
      "who": "nib"
     },
     {
      "id": "onom",
-     "start": 121.832,
-     "end": 130.216,
+     "start": 121.533,
+     "end": 129.917,
      "cap": "**Mr H:** Cut 'I could hear' and let **onomatopoeia** strike directly: the bright **clang** of the wok; bean sprouts **hissing** in hot oil.",
      "who": "mrh"
     },
     {
      "id": "smell",
-     "start": 130.836,
-     "end": 136.788,
+     "start": 130.537,
+     "end": 136.489,
      "cap": "**Will:** **Smell** goes straight to memory: charcoal smoke, wet earth after rain, kaya toast at dawn.",
      "who": "will"
     },
     {
      "id": "syn",
-     "start": 137.388,
-     "end": 144.919,
+     "start": 137.089,
+     "end": 144.62,
      "cap": "**Nib:** And for top marks, try **synaesthesia** — blending two senses: jasmine so fragrant '**the air tastes sweet**'.",
      "who": "nib"
     }
@@ -181,83 +181,83 @@
    "title": "Fresh imagery and pathetic fallacy",
    "short": "Fresh imagery",
    "card": true,
-   "start": 146.269,
-   "end": 229.089,
+   "start": 145.97,
+   "end": 228.791,
    "lines": [
     {
      "id": "ice",
-     "start": 148.069,
-     "end": 153.509,
+     "start": 147.77,
+     "end": 153.21,
      "cap": "**Addie:** Ooh, metaphor time! 'The rain fell like cats and dogs, and the MRT was as **cold as ice**!'",
      "who": "adj"
     },
     {
      "id": "cliche",
-     "start": 154.129,
-     "end": 162.022,
+     "start": 153.83,
+     "end": 161.723,
      "cap": "**Nib:** **Clichés**, darling! Dead comparisons examiners have read ten thousand times! Reject your first idea.",
      "who": "nib"
     },
     {
      "id": "ladder",
-     "start": 162.642,
-     "end": 171.261,
+     "start": 162.343,
+     "end": 170.962,
      "cap": "**Mr H:** Climb the **cliché ladder** using the world of your scene: not 'cold as ice', but '**cold as the MRT air-con at seven a.m.**'",
      "who": "mrh"
     },
     {
      "id": "rods",
-     "start": 171.901,
-     "end": 179.218,
+     "start": 171.602,
+     "end": 178.919,
      "cap": "**Mei:** And tropical rain isn't 'cats and dogs' — it falls in '**straight silver rods**', or dusk turns the colour of **teh tarik**!",
      "who": "mei"
     },
     {
      "id": "pers",
-     "start": 179.838,
-     "end": 185.065,
+     "start": 179.539,
+     "end": 184.766,
      "cap": "**Cam:** Use **personification**: 'At Raffles Place the doors **sighed** open, and the carriage **breathed out** a crowd.'",
      "who": "cam"
     },
     {
      "id": "pf",
-     "start": 185.685,
-     "end": 194.047,
+     "start": 185.386,
+     "end": 193.749,
      "cap": "**Nib:** When weather or setting mirrors human emotion, call it **pathetic fallacy** — coined by **John Ruskin** in **1856**.",
      "who": "nib"
     },
     {
      "id": "pathos",
-     "start": 194.667,
-     "end": 197.227,
+     "start": 194.369,
+     "end": 196.929,
      "cap": "**Mei:** Wait — doesn't 'pathetic' mean sad and useless?",
      "who": "mei"
     },
     {
      "id": "greek",
-     "start": 197.797,
-     "end": 205.563,
+     "start": 197.499,
+     "end": 205.264,
      "cap": "**Nib:** Greek **pathos**, meaning **feeling**! Sunshine at a joyful wedding is pathetic fallacy too, not only storms.",
      "who": "nib"
     },
     {
      "id": "miranda",
-     "start": 206.183,
-     "end": 213.372,
+     "start": 205.884,
+     "end": 213.073,
      "cap": "**Will:** Hear Miranda's storm in **The Tempest**: 'the sea, mounting to th' welkin's cheek, / Dashes the fire out.'",
      "who": "will"
     },
     {
      "id": "purple",
-     "start": 214.012,
-     "end": 222.204,
+     "start": 213.713,
+     "end": 221.905,
      "cap": "**Mr H:** One warning: don't cram five similes into one sentence. **Purple prose** Tangled in mixed metaphors blurs the picture.",
      "who": "mrh"
     },
     {
      "id": "two",
-     "start": 222.824,
-     "end": 227.709,
+     "start": 222.525,
+     "end": 227.411,
      "cap": "**Mei:** Two stars. Mainly because 'the carriage breathed out a crowd' is painfully accurate.",
      "who": "mei"
     }
@@ -268,83 +268,83 @@
    "title": "Sack the adjectives, hire a verb",
    "short": "Precise verbs",
    "card": true,
-   "start": 229.089,
-   "end": 304.25,
+   "start": 228.791,
+   "end": 303.951,
    "lines": [
     {
      "id": "pile",
-     "start": 230.889,
-     "end": 236.82,
+     "start": 230.591,
+     "end": 236.521,
      "cap": "**Addie:** Look at my masterpiece! 'The **very big, dark, old, scary, creepy** shophouse!' Five adjectives! Beat that!",
      "who": "adj"
     },
     {
      "id": "dilute",
-     "start": 237.46,
-     "end": 243.967,
+     "start": 237.161,
+     "end": 243.668,
      "cap": "**Mr H:** That's an **adjective pile**, Addie. Each vague adjective dilutes the last, and most of them are tells.",
      "who": "mrh"
     },
     {
      "id": "work",
-     "start": 244.587,
-     "end": 250.027,
+     "start": 244.288,
+     "end": 249.728,
      "cap": "**Nib:** In strong description, **precise nouns** and **vivid verbs** do the heavy lifting.",
      "who": "nib"
     },
     {
      "id": "nouns",
-     "start": 250.627,
-     "end": 256.024,
+     "start": 250.328,
+     "end": 255.725,
      "cap": "**Mei:** So not 'a bird in a tree eating food' — a **mynah** in a **rain tree** eyeing my **char kway teow**!",
      "who": "mei"
     },
     {
      "id": "adverb",
-     "start": 256.644,
-     "end": 264.068,
+     "start": 256.345,
+     "end": 263.769,
      "cap": "**Mr H:** And cut weak **verb plus adverb**. Don't write 'the jogger **ran quickly**'. Use one verb: '**sprinted**' or '**pounded**'.",
      "who": "mrh"
     },
     {
      "id": "walk",
-     "start": 264.688,
-     "end": 269.616,
+     "start": 264.389,
+     "end": 269.317,
      "cap": "**Cam:** Watch how one verb changes the whole character: he **trudged**, he **stormed**, he **slunk** down the road.",
      "who": "cam"
     },
     {
      "id": "eagle",
-     "start": 270.236,
-     "end": 276.401,
+     "start": 269.937,
+     "end": 276.103,
      "cap": "**Will:** Lord Tennyson needed one verb for an ocean seen from a cliff: '**The wrinkled sea beneath him crawls.**'",
      "who": "will"
     },
     {
      "id": "crawls",
-     "start": 277.041,
-     "end": 282.332,
+     "start": 276.743,
+     "end": 282.033,
      "cap": "**Mei:** '**Crawls**'! That makes the giant sea look tiny, slow and insect-like from the eagle's height!",
      "who": "mei"
     },
     {
      "id": "conn",
-     "start": 282.952,
-     "end": 290.376,
+     "start": 282.653,
+     "end": 290.077,
      "cap": "**Nib:** Check **connotations** too: **slim**, **skinny** and **scrawny** all denote thin, yet move from admiring to frail.",
      "who": "nib"
     },
     {
      "id": "thes",
-     "start": 290.996,
-     "end": 295.817,
+     "start": 290.697,
+     "end": 295.519,
      "cap": "**Addie:** Fine! I bought a thesaurus! 'The **effulgent** sun irradiated the **crepuscular** firmament!'",
      "who": "adj"
     },
     {
      "id": "trap",
-     "start": 296.457,
-     "end": 302.9,
+     "start": 296.159,
+     "end": 302.601,
      "cap": "**Mr H:** The **thesaurus trap**. Never swallow a dictionary to sound clever; pick words the reader can **picture**.",
      "who": "mrh"
     }
@@ -355,76 +355,76 @@
    "title": "Move the camera — don't start a car chase",
    "short": "Camera & tense",
    "card": true,
-   "start": 304.25,
-   "end": 375.252,
+   "start": 303.951,
+   "end": 374.953,
    "lines": [
     {
      "id": "chase",
-     "start": 306.05,
-     "end": 311.554,
+     "start": 305.751,
+     "end": 311.255,
      "cap": "**Mei:** Paragraph two! Suddenly ninjas rob the drink stall, Uncle Lim jumps a motorbike, and—",
      "who": "mei"
     },
     {
      "id": "freeze",
-     "start": 312.154,
-     "end": 316.613,
+     "start": 311.855,
+     "end": 316.314,
      "cap": "**Cam:** FREEZE FRAME! That's a **story**, Mei! In a description, the **place and atmosphere** are the star!",
      "who": "cam"
     },
     {
      "id": "zoom",
-     "start": 317.253,
-     "end": 322.287,
+     "start": 316.954,
+     "end": 321.989,
      "cap": "**Cam:** Structure your piece by **moving the camera**: start with a wide **drone shot**, then zoom in step by step.",
      "who": "cam"
     },
     {
      "id": "p1",
-     "start": 322.907,
-     "end": 330.822,
+     "start": 322.609,
+     "end": 330.523,
      "cap": "**Mr H:** Paragraph one, **background**: from the bus, the hawker roof glows amber like a **lantern** among dark HDB blocks.",
      "who": "mrh"
     },
     {
      "id": "p2",
-     "start": 331.442,
-     "end": 337.501,
+     "start": 331.143,
+     "end": 337.202,
      "cap": "**Cam:** Paragraph two, **midground**: inside the heat, ceiling fans churning, the char kway teow uncle inside a cloud of smoke.",
      "who": "cam"
     },
     {
      "id": "p3",
-     "start": 338.121,
-     "end": 344.947,
+     "start": 337.822,
+     "end": 344.649,
      "cap": "**Cam:** Paragraph three, **close-up detail**: table thirty-four — a grandmother's patient fingers peeling prawns beside a **packet of tissues**.",
      "who": "cam"
     },
     {
      "id": "shift",
-     "start": 345.587,
-     "end": 353.139,
+     "start": 345.289,
+     "end": 352.841,
      "cap": "**Mr H:** Paragraph four: a **shift in mood or weather**, signalled by a **one-line paragraph**: '**Then the sky split open.**'",
      "who": "mrh"
     },
     {
      "id": "cyc",
-     "start": 353.759,
-     "end": 361.482,
+     "start": 353.461,
+     "end": 361.183,
      "cap": "**Nib:** End with a **cyclical structure**: return to the opening **lantern** roof from the bus stop — still glowing in the rain.",
      "who": "nib"
     },
     {
      "id": "tiptop",
-     "start": 362.102,
-     "end": 366.433,
+     "start": 361.803,
+     "end": 366.134,
      "cap": "**Kevin:** Start a new paragraph with **TiPToP**: change of **Time, Place, Topic or Person**!",
      "who": "kevin"
     },
     {
      "id": "tense",
-     "start": 367.033,
-     "end": 373.902,
+     "start": 366.734,
+     "end": 373.603,
      "cap": "**Mr H:** And pick **one tense** and **one viewpoint**. 'The rain **hammers** the roof; a cyclist **skidded**' breaks the spell.",
      "who": "mrh"
     }
@@ -435,83 +435,83 @@
    "title": "Sentence skylines, timing and ARMS",
    "short": "Rhythm & ARMS",
    "card": true,
-   "start": 375.252,
-   "end": 463.161,
+   "start": 374.953,
+   "end": 464.079,
    "lines": [
     {
      "id": "flat",
-     "start": 377.052,
-     "end": 383.793,
+     "start": 376.753,
+     "end": 383.495,
      "cap": "**Mr H:** Listen to your rhythm. If every sentence is twelve words starting with 'The', your paragraph flatlines.",
      "who": "mrh"
     },
     {
      "id": "sky",
-     "start": 384.393,
-     "end": 390.047,
+     "start": 384.095,
+     "end": 389.748,
      "cap": "**Cam:** Build a **city skyline**: long flowing sentences for panorama, then a sudden **short sentence** for impact!",
      "who": "cam"
     },
     {
      "id": "cats",
-     "start": 390.667,
-     "end": 398.112,
+     "start": 390.368,
+     "end": 397.813,
      "cap": "**Nib:** Five shapes — **S**ome **L**azy **C**ats **F**ear **M**ice: **Short**, **List**, **Complex**, **Fronted adverbial**, and **Minor sentence**.",
      "who": "nib"
     },
     {
      "id": "fog",
-     "start": 398.752,
-     "end": 406.496,
-     "cap": "**Will:** Dickens opens **Bleak House** with a two-word minor sentence: '**Fog everywhere.**' No main verb — the fog simply sits there.",
+     "start": 398.453,
+     "end": 407.413,
+     "cap": "**Will:** Dickens begins the second paragraph of **Bleak House** with a two-word minor sentence: '**Fog everywhere.**' No main verb — the fog simply sits there.",
      "who": "will"
     },
     {
      "id": "punct",
-     "start": 407.136,
-     "end": 415.669,
+     "start": 408.053,
+     "end": 416.587,
      "cap": "**Nib:** Punctuation controls **timing**. A **colon** holds your breath before a reveal: 'There was only one sound**:** the drip of the tap.'",
      "who": "nib"
     },
     {
      "id": "semi",
-     "start": 416.289,
-     "end": 422.625,
+     "start": 417.207,
+     "end": 423.543,
      "cap": "**Mr H:** A **semicolon** balances two linked sentences; a **dash** jolts: 'The sea was calm **—** too calm.'",
      "who": "mrh"
     },
     {
      "id": "splice",
-     "start": 423.225,
-     "end": 432.591,
+     "start": 424.143,
+     "end": 433.508,
      "cap": "**Kevin:** Never stick me between two full sentences! 'The rain stopped, the steam rose' is a **comma splice**! Put me after a **fronted adverbial**: 'Beneath the awning, steam rose!'",
      "who": "kevin"
     },
     {
      "id": "arms",
-     "start": 433.261,
-     "end": 440.407,
+     "start": 434.178,
+     "end": 441.325,
      "cap": "**Mr H:** Finally, plan your picture in **three layers** — background, midground, foreground — and redraft with **ARMS**.",
      "who": "mrh"
     },
     {
      "id": "r1",
-     "start": 441.007,
-     "end": 448.261,
+     "start": 441.925,
+     "end": 449.178,
      "cap": "**Mei:** **Remove** & **Substitute**: cut 'very busy and nice'; swap 'ran quickly' for 'sprinted' and 'food' for 'char kway teow'.",
      "who": "mei"
     },
     {
      "id": "r2",
-     "start": 448.861,
-     "end": 456.37,
+     "start": 449.778,
+     "end": 457.287,
      "cap": "**Mei:** **Add** & **Move**: add charcoal smoke and a short minor sentence — 'Nobody spoke.' — saving the strongest image for last!",
      "who": "mei"
     },
     {
      "id": "addie2",
-     "start": 456.99,
-     "end": 461.811,
+     "start": 457.907,
+     "end": 462.729,
      "cap": "**Addie:** Okay... one single precise verb **did** look cooler than five 'verys'. Don't tell anyone.",
      "who": "adj"
     }
@@ -522,83 +522,83 @@
    "title": "Save yourself some marks",
    "short": "Exam traps",
    "card": true,
-   "start": 463.161,
-   "end": 533.451,
+   "start": 464.079,
+   "end": 534.369,
    "lines": [
     {
      "id": "bell",
-     "start": 464.961,
-     "end": 468.716,
+     "start": 465.879,
+     "end": 469.633,
      "cap": "**Narrator:** The rain eases. Room 8H packs its descriptive toolkit.",
      "who": "narr"
     },
     {
      "id": "hooks",
-     "start": 469.316,
-     "end": 478.809,
+     "start": 470.233,
+     "end": 479.727,
      "cap": "**Mei:** Memory hooks! Senses: **Some Hungry Sharks Taste Toes**. Sentences: **Some Lazy Cats Fear Mice**. Paragraphs: **TiPToP**. Redrafting: **ARMS**!",
      "who": "mei"
     },
     {
      "id": "t1",
-     "start": 479.479,
-     "end": 485.346,
+     "start": 480.397,
+     "end": 486.263,
      "cap": "**Cam:** One. Don't turn a description into an action **story**! Move the camera — wide shot to close-up to cyclical echo.",
      "who": "cam"
     },
     {
      "id": "t2",
-     "start": 485.966,
-     "end": 490.958,
+     "start": 486.883,
+     "end": 491.875,
      "cap": "**Addie:** Two. Ditch **adjective piles** and 'very'. Let **specific nouns** and **vivid verbs** do the work.",
      "who": "adj"
     },
     {
      "id": "t3",
-     "start": 491.558,
-     "end": 499.153,
+     "start": 492.475,
+     "end": 500.07,
      "cap": "**Nib:** Three. Ban the mechanical checklist '**I could see, I could hear**', and swap dead **clichés** for fresh local images.",
      "who": "nib"
     },
     {
      "id": "t4",
-     "start": 499.773,
-     "end": 504.807,
+     "start": 500.69,
+     "end": 505.725,
      "cap": "**Mr H:** Four. Never drift between **past and present tense** without a deliberate reason.",
      "who": "mrh"
     },
     {
      "id": "t5",
-     "start": 505.407,
-     "end": 512.149,
+     "start": 506.325,
+     "end": 513.066,
      "cap": "**Kevin:** Five. No **comma splices** and no triple exclamation marks! Use a colon, semicolon and dash deliberately.",
      "who": "kevin"
     },
     {
      "id": "t6",
-     "start": 512.769,
-     "end": 518.934,
+     "start": 513.686,
+     "end": 519.851,
      "cap": "**Will:** Six. Avoid the **thesaurus trap** and five-simile purple prose. Control beats showing off.",
      "who": "will"
     },
     {
      "id": "rev",
-     "start": 519.574,
-     "end": 524.545,
+     "start": 520.491,
+     "end": 525.462,
      "cap": "**Mei:** Descriptive Writing: **four stars**. I can actually smell the char kway teow now.",
      "who": "mei"
     },
     {
      "id": "four",
-     "start": 525.185,
-     "end": 528.406,
+     "start": 526.102,
+     "end": 529.323,
      "cap": "**Will:** Four stars?! After Miranda's tempest?!",
      "who": "will"
     },
     {
      "id": "wet",
-     "start": 529.006,
-     "end": 531.651,
+     "start": 529.923,
+     "end": 532.569,
      "cap": "**Mei:** My shoes got soaked during location filming.",
      "who": "mei"
     }
@@ -609,109 +609,109 @@
    "title": "Quick-fire quiz",
    "short": "Quiz",
    "card": true,
-   "start": 533.451,
-   "end": 618.1,
+   "start": 534.369,
+   "end": 619.017,
    "lines": [
     {
      "id": "intro",
-     "start": 535.251,
-     "end": 539.39,
+     "start": 536.169,
+     "end": 540.307,
      "cap": "**Mr H:** Quick-fire quiz! Say each answer out loud before it appears.",
      "who": "mrh"
     },
     {
      "id": "q1",
-     "start": 540.01,
-     "end": 542.89,
+     "start": 540.927,
+     "end": 543.807,
      "cap": "**Mr H:** What is the difference between **telling** and **showing**?",
      "who": "mrh"
     },
     {
      "id": "a1",
-     "start": 547.21,
-     "end": 553.205,
+     "start": 548.127,
+     "end": 554.122,
      "cap": "**Mei:** **Telling** names a feeling directly; **showing** gives sensory details and actions so the reader infers it.",
      "who": "mei"
     },
     {
      "id": "q2",
-     "start": 553.525,
-     "end": 558.773,
+     "start": 554.442,
+     "end": 559.69,
      "cap": "**Mr H:** When stormy weather mirrors a character's inner turmoil, what is that technique called?",
      "who": "mrh"
     },
     {
      "id": "a2",
-     "start": 563.093,
-     "end": 567.21,
+     "start": 564.01,
+     "end": 568.127,
      "cap": "**Nib:** **Pathetic fallacy** — from the Greek **pathos**, meaning feeling.",
      "who": "nib"
     },
     {
      "id": "q3",
-     "start": 567.53,
-     "end": 573.311,
+     "start": 568.447,
+     "end": 574.229,
      "cap": "**Mr H:** Why is 'The eagle watched as the wrinkled sea **crawls**' better than piling up five adjectives?",
      "who": "mrh"
     },
     {
      "id": "a3",
-     "start": 577.631,
-     "end": 582.453,
+     "start": 578.549,
+     "end": 583.37,
      "cap": "**Will:** One **precise verb** carries movement, scale and mood without clutter.",
      "who": "will"
     },
     {
      "id": "q4",
-     "start": 582.773,
-     "end": 586.485,
+     "start": 583.69,
+     "end": 587.402,
      "cap": "**Mr H:** What is a **minor sentence**, and why must you use it sparingly?",
      "who": "mrh"
     },
     {
      "id": "a4",
-     "start": 590.805,
-     "end": 596.479,
+     "start": 591.722,
+     "end": 597.397,
      "cap": "**Cam:** A deliberate fragment with **no main verb**, like '**Fog everywhere.**' Rare ones create impact; too many lose force.",
      "who": "cam"
     },
     {
      "id": "q5",
-     "start": 596.799,
-     "end": 600.447,
+     "start": 597.717,
+     "end": 601.365,
      "cap": "**Mr H:** What do the four letters of **ARMS** stand for when redrafting?",
      "who": "mrh"
     },
     {
      "id": "a5",
-     "start": 604.767,
-     "end": 606.389,
+     "start": 605.685,
+     "end": 607.306,
      "cap": "**Kevin:** **Add**, **Remove**, **Move**, **Substitute**!",
      "who": "kevin"
     },
     {
      "id": "outro",
-     "start": 606.709,
-     "end": 611.829,
+     "start": 607.626,
+     "end": 612.746,
      "cap": "**Mr H:** Brilliant work. Now try the **Descriptive Writing** quiz in your English Lab.",
      "who": "mrh"
     },
     {
      "id": "st1",
-     "start": 612.549,
-     "end": 614.298,
+     "start": 613.466,
+     "end": 615.215,
      "cap": "**Addie:** Can I keep just **one** tiny 'very'?",
      "who": "adj"
     },
     {
      "id": "st2",
-     "start": 614.868,
-     "end": 615.7,
+     "start": 615.785,
+     "end": 616.617,
      "cap": "**Nib:** No.",
      "who": "nib"
     }
    ]
   }
  ],
- "total": 618.1
+ "total": 619.017
 }

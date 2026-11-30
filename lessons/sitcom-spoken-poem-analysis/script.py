@@ -96,7 +96,7 @@ CHAPTERS = [
               say="Always check the title, opening and ending. Addlestrop opens Yes, like answering a friend mid-conversation."),
             L("caesura", "kevin", "And in 'The steam hissed. Someone cleared his throat.' — full-stop **caesura**! Two tiny sounds in huge silence! That's me!", 0.3,
               say="And in The steam hissed. Someone cleared his throat — full-stop si zyoor uh! Two tiny sounds in huge silence! That's me!"),
-            L("enjamb", "mei", "Then 'only the name' **enjambs** across the stanza break into wild flowers and birds! Two stars — no, three!", 0.5),
+            L("enjamb", "mei", "Then 'only the name' **enjambs** across the stanza break into willows, willow-herb and grass! Two stars — no, three!", 0.5),
         ],
     },
     {

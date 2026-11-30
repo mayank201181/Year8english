@@ -88,68 +88,68 @@
    "short": "Words & roots",
    "card": true,
    "start": 56.947,
-   "end": 138.299,
+   "end": 139.046,
    "lines": [
     {
      "id": "jab",
      "start": 58.747,
-     "end": 67.601,
-     "cap": "**Mr H:** Lewis Carroll wrote: ''Twas brillig, and the **slithy toves** did **gyre** in the wabe.' Nonsense words — yet you know their **word classes**.",
+     "end": 68.347,
+     "cap": "**Mr H:** Lewis Carroll wrote: ''Twas brillig, and the **slithy toves** did **gyre** and gimble in the wabe.' Nonsense words — yet you know their **word classes**.",
      "who": "mrh"
     },
     {
      "id": "pos",
-     "start": 68.241,
-     "end": 75.515,
+     "start": 68.987,
+     "end": 76.262,
      "cap": "**Mei:** Because of their **jobs**! '**Toves**' follows 'the', so it's a **noun**; '**slithy**' describes it — **adjective**; '**gyre**' follows 'did' — **verb**!",
      "who": "mei"
     },
     {
      "id": "nouns",
-     "start": 76.155,
-     "end": 84.881,
+     "start": 76.902,
+     "end": 85.627,
      "cap": "**Nib:** Know all eight! **Nouns** include **proper** capitals like Singapore and **abstract nouns** for untouchable ideas like courage.",
      "who": "nib"
     },
     {
      "id": "verbs",
-     "start": 85.501,
-     "end": 91.474,
+     "start": 86.247,
+     "end": 92.221,
      "cap": "**Mr H:** **Verbs** include **modals** of possibility and obligation: **can, could, might, must, should**.",
      "who": "mrh"
     },
     {
      "id": "ly",
-     "start": 92.074,
-     "end": 99.135,
+     "start": 92.821,
+     "end": 99.882,
      "cap": "**Will:** Careful with '-ly': most are **adverbs**, like 'quickly', yet '**friendly**', '**lovely**' and my beloved '**lonely**' are **adjectives**!",
      "who": "will"
     },
     {
      "id": "stamp",
-     "start": 99.775,
-     "end": 104.533,
+     "start": 100.522,
+     "end": 105.279,
      "cap": "**Nib:** **Earliest recorded user** of 'lonely', Will. Still not its inventor.",
      "who": "nib"
     },
     {
      "id": "det",
-     "start": 105.133,
-     "end": 117.271,
+     "start": 105.879,
+     "end": 118.018,
      "cap": "**Nib:** Spot the job: in '**my** bag', 'my' is a **determiner** before a noun; in 'the bag is **mine**', 'mine' stands alone as a **pronoun**. **Prepositions** show position: **under, through, beside**.",
      "who": "nib"
     },
     {
      "id": "roots",
-     "start": 117.941,
-     "end": 128.373,
+     "start": 118.688,
+     "end": 129.12,
      "cap": "**Mr H:** Unlock unfamiliar vocabulary with **roots**: Greek **chron** means time, Latin **bene** means good and **mal** means bad — so **malevolent** means wishing harm.",
      "who": "mrh"
     },
     {
      "id": "raven",
-     "start": 129.013,
-     "end": 136.949,
+     "start": 129.76,
+     "end": 137.696,
      "cap": "**Kevin:** And for **affect** versus **effect**, use **RAVEN**: **R**emember, **A**ffect is a **V**erb, **E**ffect is a **N**oun! Just like British **practise** with an 's' for the verb!",
      "who": "kevin"
     }
@@ -160,69 +160,69 @@
    "title": "Phrases, clauses and four sentence types",
    "short": "Clauses & types",
    "card": true,
-   "start": 138.299,
-   "end": 214.405,
+   "start": 139.046,
+   "end": 215.151,
    "lines": [
     {
      "id": "phr",
-     "start": 140.099,
-     "end": 148.398,
+     "start": 140.846,
+     "end": 149.145,
      "cap": "**Mr H:** A **phrase** has no subject doing a verb: 'under the old bridge'. A **clause** has a **subject** and a **verb**: 'the river froze'.",
      "who": "mrh"
     },
     {
      "id": "main",
-     "start": 149.018,
-     "end": 153.306,
+     "start": 149.765,
+     "end": 154.053,
      "cap": "**Full Stop:** 'The river froze.' **Main clause**. Stands alone. Sentence. Over.",
      "who": "stop"
     },
     {
      "id": "sub",
-     "start": 153.906,
-     "end": 165.234,
+     "start": 154.653,
+     "end": 165.981,
      "cap": "**Nib:** Add a **subordinating conjunction** — **AAAWWUBBIS**: **After, Although, As, When, While, Until, Before, Because, If, Since** — and it becomes a **subordinate clause** that cannot stand alone.",
      "who": "nib"
     },
     {
      "id": "front",
-     "start": 165.904,
-     "end": 172.261,
+     "start": 166.651,
+     "end": 173.008,
      "cap": "**Kevin:** And when that subordinate clause comes **first** — '**Although** she was terrified**,** Lina stepped forward' — put me right after it!",
      "who": "kevin"
     },
     {
      "id": "rel",
-     "start": 172.881,
-     "end": 180.519,
+     "start": 173.628,
+     "end": 181.265,
      "cap": "**Nib:** A **relative clause** starts with **who, which, that** or **whose** to describe a noun: 'the lift, **which had been humming**, stopped'.",
      "who": "nib"
     },
     {
      "id": "simple",
-     "start": 181.139,
-     "end": 188.755,
+     "start": 181.885,
+     "end": 189.501,
      "cap": "**Mr H:** Sentence types depend on **clauses**, not length! Twenty words with **one** main clause is still a **simple sentence**.",
      "who": "mrh"
     },
     {
      "id": "comp",
-     "start": 189.375,
-     "end": 196.201,
+     "start": 190.121,
+     "end": 196.948,
      "cap": "**Semicolon:** Join two equal main clauses with **FANBOYS** — **For, And, Nor, But, Or, Yet, So** — or with me, and you have a **compound sentence**.",
      "who": "semi"
     },
     {
      "id": "orwell",
-     "start": 196.841,
-     "end": 205.353,
+     "start": 197.588,
+     "end": 206.1,
      "cap": "**Will:** George Orwell opens **Nineteen Eighty-Four** with a compound jolt: 'It was a bright cold day in April, **and** the clocks were striking **thirteen**.'",
      "who": "will"
     },
     {
      "id": "cmplx",
-     "start": 205.993,
-     "end": 213.055,
+     "start": 206.74,
+     "end": 213.801,
      "cap": "**Mei:** Main plus subordinate is **complex**; and no main verb at all — like '**Darkness.**' — is a **minor sentence** for impact!",
      "who": "mei"
     }
@@ -233,76 +233,76 @@
    "title": "Defeating the comma splice (enter Semicolon)",
    "short": "Splices & colons",
    "card": true,
-   "start": 214.405,
-   "end": 305.851,
+   "start": 215.151,
+   "end": 307.664,
    "lines": [
     {
      "id": "crime",
-     "start": 216.205,
-     "end": 222.519,
+     "start": 216.951,
+     "end": 223.266,
      "cap": "**Mei:** Look at my sentence: 'The match was cancelled, it had rained all night.' I paused for breath, so I used Kevin!",
      "who": "mei"
     },
     {
      "id": "panic",
-     "start": 223.139,
-     "end": 229.369,
+     "start": 223.886,
+     "end": 230.115,
      "cap": "**Kevin:** PAPER BAG! PAPER BAG! Those are **two main clauses**! I'm a comma, not structural concrete! That's a **comma splice**!",
      "who": "kevin"
     },
     {
      "id": "fix3",
-     "start": 230.039,
-     "end": 235.756,
+     "start": 230.785,
+     "end": 236.503,
      "cap": "**Full Stop:** Three legal fixes. Fix one: use me. 'The match was cancelled**.** It had rained all night.'",
      "who": "stop"
     },
     {
      "id": "fixsemi",
-     "start": 236.356,
-     "end": 247.129,
+     "start": 237.103,
+     "end": 247.876,
      "cap": "**Semicolon:** Fix two: use a **semicolon** to balance two closely linked clauses: 'The match was cancelled**;** it had rained all night.' Venetian printer Aldus Manutius invented me in the **1490s**.",
      "who": "semi"
     },
     {
      "id": "fixconj",
-     "start": 247.799,
-     "end": 256.909,
+     "start": 248.546,
+     "end": 257.655,
      "cap": "**Mr H:** Fix three: add a conjunction like '**because**'. And watch the biggest exam trap: '**however**' and '**therefore**' are **adverbs**, NOT conjunctions!",
      "who": "mrh"
     },
     {
      "id": "how",
-     "start": 257.549,
-     "end": 262.434,
-     "cap": "**Semicolon:** Never write ', however,'. Put **me** or Full Stop in front: 'I was tired**; however,** I kept going.'",
+     "start": 258.295,
+     "end": 264.461,
+     "cap": "**Semicolon:** Never join two sentences with ', however,'. Put **me** or Full Stop in front: 'I was tired**; however,** I kept going.'",
      "who": "semi"
     },
     {
      "id": "dickens",
-     "start": 263.054,
-     "end": 273.294,
+     "start": 265.081,
+     "end": 275.321,
      "cap": "**Will:** Charles Dickens spliced on purpose in **A Tale of Two Cities** — 'It was the best of times, it was the worst of times' — for breathless antithesis. Do **not** try that in an essay.",
      "who": "will"
     },
     {
      "id": "oxford",
-     "start": 273.964,
-     "end": 283.393,
-     "cap": "**Kevin:** Use me for **lists** — a missing Oxford comma cost a dairy company **five million dollars** in **2017**! — and around removable **non-defining** clauses!",
+     "start": 275.991,
+     "end": 285.207,
+     "cap": "**Kevin:** Use me for **lists** — a missing Oxford comma cost a dairy company **five million dollars** in **2018**! — and around removable **non-defining** clauses!",
      "who": "kevin"
     },
     {
      "id": "colon",
-     "start": 284.033,
-     "end": 295.809,
+     "start": 285.847,
+     "end": 297.623,
      "cap": "**Nib:** A **colon** needs a **complete main clause** before it, then points like a drumroll to a list, explanation or reveal: 'The plan was simple**:** wait, slip past, and run.'",
      "who": "nib"
     },
     {
      "id": "dash",
-     "start": 296.479,
-     "end": 304.501,
+     "start": 298.293,
+     "end": 306.314,
      "cap": "**Mr H:** **Dashes** add a dramatic twist; **brackets** whisper a quiet aside; and a shorter **hyphen** joins words like '**well-known**'.",
      "who": "mrh"
     }
@@ -313,62 +313,62 @@
    "title": "Apostrophes, homophones and speech",
    "short": "Apostrophes",
    "card": true,
-   "start": 305.851,
-   "end": 368.385,
+   "start": 307.664,
+   "end": 370.199,
    "lines": [
     {
      "id": "sob",
-     "start": 307.651,
-     "end": 316.12,
+     "start": 309.464,
+     "end": 317.933,
      "cap": "**Apostrophe:** Listen carefully, Year 8! I have **only two jobs** in the English language! **Never** use me to make a plural! Just write **bananas** and **the 1990s**!",
      "who": "apos"
     },
     {
      "id": "job1",
-     "start": 316.79,
-     "end": 321.441,
+     "start": 318.603,
+     "end": 323.254,
      "cap": "**Apostrophe:** Job one: **omission** — showing missing letters, like **don't**, **they're**, and **it's** meaning **it is**.",
      "who": "apos"
     },
     {
      "id": "job2",
-     "start": 322.041,
-     "end": 330.723,
+     "start": 323.854,
+     "end": 332.537,
      "cap": "**Mr H:** Job two: **possession**. Singular owner: **the girl's bag**. Plural already ending in 's': after the 's' — **the girls' changing room**.",
      "who": "mrh"
     },
     {
      "id": "child",
-     "start": 331.363,
-     "end": 337.23,
+     "start": 333.177,
+     "end": 339.043,
      "cap": "**Mei:** What about '**children**'? It's already plural without an 's' — so we add apostrophe 's': **the children's toys**!",
      "who": "mei"
     },
     {
      "id": "its",
-     "start": 337.85,
-     "end": 344.933,
+     "start": 339.663,
+     "end": 346.746,
      "cap": "**Apostrophe:** And **possessive pronouns never take an apostrophe**: **its, hers, yours, theirs, whose**! The dog wagged **its** tail — no apostrophe!",
      "who": "apos"
     },
     {
      "id": "homo",
-     "start": 345.573,
-     "end": 353.615,
+     "start": 347.386,
+     "end": 355.429,
      "cap": "**Nib:** Test your **homophones**: **they're** means they are, **their** shows belonging, **there** is a place. **Who's** is who is; **whose** shows belonging.",
      "who": "nib"
     },
     {
      "id": "speech",
-     "start": 354.255,
-     "end": 360.293,
+     "start": 356.069,
+     "end": 362.106,
      "cap": "**Kevin:** In **dialogue**, put me **inside** the closing speech marks before a reporting clause: '\"I'm cold**,**\" she said.'",
      "who": "kevin"
     },
     {
      "id": "tiptop",
-     "start": 360.913,
-     "end": 367.035,
+     "start": 362.726,
+     "end": 368.849,
      "cap": "**Mr H:** And start a **new line for every new speaker** — part of **TiPToP**: **Time, Place, Topic, Person**.",
      "who": "mrh"
     }
@@ -379,76 +379,76 @@
    "title": "Standard English, register and Kevin's moment",
    "short": "Kevin's moment",
    "card": true,
-   "start": 368.385,
-   "end": 445.623,
+   "start": 370.199,
+   "end": 447.437,
    "lines": [
     {
      "id": "err",
-     "start": 370.185,
-     "end": 373.983,
+     "start": 371.999,
+     "end": 375.796,
      "cap": "**Mei:** Quick proofread! 'Me and Arjun was late, we could of ran faster.'",
      "who": "mei"
     },
     {
      "id": "std",
-     "start": 374.583,
-     "end": 382.092,
+     "start": 376.396,
+     "end": 383.905,
      "cap": "**Mr H:** Four fixes: subject '**Arjun and I**', plural '**were**', semicolon for the splice, and '**could have** run' — never 'could of'!",
      "who": "mrh"
     },
     {
      "id": "agree",
-     "start": 382.732,
-     "end": 389.089,
+     "start": 384.545,
+     "end": 390.903,
      "cap": "**Nib:** Match the **true subject**: 'The **box** of chocolates **was** full', and '**Each** of the players **receives** a medal.'",
      "who": "nib"
     },
     {
      "id": "pass",
-     "start": 389.709,
-     "end": 399.587,
+     "start": 391.523,
+     "end": 401.4,
      "cap": "**Mr H:** **Active voice**: 'The dog bit the postman.' **Passive voice** uses **be** plus past participle — 'Mistakes **were made**' — shifting focus or hiding the blame!",
      "who": "mrh"
     },
     {
      "id": "reg",
-     "start": 400.227,
-     "end": 413.923,
+     "start": 402.04,
+     "end": 415.736,
      "cap": "**Nib:** Match **register** to audience. **Singlish** words like **kiasu** and **shiok** are in the Oxford English Dictionary — brilliant with friends, while **code-switching** to formal **Standard English** wins exam marks.",
      "who": "nib"
     },
     {
      "id": "peel",
-     "start": 414.593,
-     "end": 426.433,
+     "start": 416.406,
+     "end": 428.246,
      "cap": "**Mei:** And in essays, we analyse grammar with **PEEL**: Dickens's parallel clauses in '**best of times, worst of times**' create breathless **antithesis**, linking to a world torn by revolution!",
      "who": "mei"
     },
     {
      "id": "home",
-     "start": 427.103,
-     "end": 431.327,
+     "start": 428.916,
+     "end": 433.14,
      "cap": "**Narrator:** Friday, seven p.m. Queenstown. Mei picks up her phone one more time.",
      "who": "narr"
     },
     {
      "id": "hero",
-     "start": 431.947,
-     "end": 434.805,
+     "start": 433.76,
+     "end": 436.619,
      "cap": "**Mei:** Kevin — right here, after 'eat'. '**Let's eat, Grandma!**'",
      "who": "mei"
     },
     {
      "id": "glow",
-     "start": 435.445,
-     "end": 440.224,
+     "start": 437.259,
+     "end": 442.037,
      "cap": "**Kevin:** Direct address! Grammatically necessary! Nobody gets eaten! Best day of my life!",
      "who": "kevin"
     },
     {
      "id": "puffs",
-     "start": 440.894,
-     "end": 444.243,
+     "start": 442.707,
+     "end": 446.057,
      "cap": "**Ah Ma:** Much better! Come and eat — I fried twenty-three curry puffs!",
      "who": "ahma"
     }
@@ -459,90 +459,90 @@
    "title": "Save yourself some marks",
    "short": "Exam traps",
    "card": true,
-   "start": 445.623,
-   "end": 527.819,
+   "start": 447.437,
+   "end": 529.633,
    "lines": [
     {
      "id": "bell",
-     "start": 447.423,
-     "end": 451.626,
+     "start": 449.237,
+     "end": 453.439,
      "cap": "**Narrator:** End of the school year. One last round of mark-savers from Room 8H.",
      "who": "narr"
     },
     {
      "id": "hooks",
-     "start": 452.226,
-     "end": 464.535,
+     "start": 454.039,
+     "end": 466.349,
      "cap": "**Mei:** Memory hooks! Compound clauses: **FANBOYS**. Subordinate clauses: **AAAWWUBBIS**. Paragraphs: **TiPToP**. Affect verb, effect noun: **RAVEN**!",
      "who": "mei"
     },
     {
      "id": "t1",
-     "start": 465.205,
-     "end": 471.093,
+     "start": 467.019,
+     "end": 472.907,
      "cap": "**Kevin:** One. Never **comma-splice** two main clauses! Fix with a full stop, a semicolon or a conjunction.",
      "who": "kevin"
     },
     {
      "id": "t2",
-     "start": 471.693,
-     "end": 477.496,
+     "start": 473.507,
+     "end": 479.309,
      "cap": "**Semicolon:** Two. '**However**' and '**therefore**' are adverbs — put a **semicolon** or **full stop** before them, never just a comma.",
      "who": "semi"
     },
     {
      "id": "t3",
-     "start": 478.116,
-     "end": 484.175,
+     "start": 479.929,
+     "end": 485.988,
      "cap": "**Apostrophe:** Three. **Its** without an apostrophe shows belonging; **it's** means it is. And **never** use an apostrophe for plurals!",
      "who": "apos"
     },
     {
      "id": "t4",
-     "start": 484.795,
-     "end": 490.683,
+     "start": 486.608,
+     "end": 492.496,
      "cap": "**Mr H:** Four. Write **could have**, never 'could of', keep **one tense**, and match verbs to the **true subject**.",
      "who": "mrh"
     },
     {
      "id": "t5",
-     "start": 491.283,
-     "end": 501.032,
+     "start": 493.096,
+     "end": 502.845,
      "cap": "**Nib:** Five. Keep speech punctuation **inside** closing speech marks, start a **new line per speaker**, and use formal **Standard English** in exams.",
      "who": "nib"
     },
     {
      "id": "t6",
-     "start": 501.672,
-     "end": 509.139,
+     "start": 503.485,
+     "end": 510.952,
      "cap": "**Full Stop:** Six. Simple sentences can be long; minor sentences have no main verb. Choose each for **effect**. Sentence. Over.",
      "who": "stop"
     },
     {
      "id": "rev",
-     "start": 509.779,
-     "end": 513.213,
+     "start": 511.592,
+     "end": 515.027,
      "cap": "**Mei:** Final Year 8 reviews! Will: **four and a half stars**.",
      "who": "mei"
     },
     {
      "id": "will",
-     "start": 513.833,
-     "end": 516.607,
+     "start": 515.647,
+     "end": 518.42,
      "cap": "**Will:** Four and a HALF?! Why not five?!",
      "who": "will"
     },
     {
      "id": "kfive",
-     "start": 517.207,
-     "end": 522.775,
+     "start": 519.02,
+     "end": 524.588,
      "cap": "**Mei:** Hamlet is still four hours long. **Kevin the Comma**: **five stars**. Saved my grandmother.",
      "who": "mei"
     },
     {
      "id": "kjoy",
-     "start": 523.445,
-     "end": 525.919,
+     "start": 525.258,
+     "end": 527.733,
      "cap": "**Kevin:** Five stars?! I don't even need my paper bag!",
      "who": "kevin"
     }
@@ -553,109 +553,109 @@
    "title": "Quick-fire quiz",
    "short": "Quiz",
    "card": true,
-   "start": 527.819,
-   "end": 616.478,
+   "start": 529.633,
+   "end": 618.291,
    "lines": [
     {
      "id": "intro",
-     "start": 529.619,
-     "end": 534.163,
+     "start": 531.433,
+     "end": 535.977,
      "cap": "**Mr H:** Final quick-fire quiz! Say each answer out loud before it appears.",
      "who": "mrh"
     },
     {
      "id": "q1",
-     "start": 534.783,
-     "end": 539.925,
+     "start": 536.597,
+     "end": 541.738,
      "cap": "**Mr H:** Give **three ways** to fix the comma splice: 'The bell rang, everyone rushed out.'",
      "who": "mrh"
     },
     {
      "id": "a1",
-     "start": 544.245,
-     "end": 548.277,
+     "start": 546.058,
+     "end": 550.09,
      "cap": "**Semicolon:** Use a **full stop**, a **semicolon**, or a **conjunction** like 'and' or 'when'.",
      "who": "semi"
     },
     {
      "id": "q2",
-     "start": 548.597,
-     "end": 551.903,
+     "start": 550.41,
+     "end": 553.717,
      "cap": "**Mr H:** Should you write 'the **childrens'** coats' or 'the **children's** coats'?",
      "who": "mrh"
     },
     {
      "id": "a2",
-     "start": 556.223,
-     "end": 561.066,
+     "start": 558.037,
+     "end": 562.879,
      "cap": "**Apostrophe:** **The children's coats** — 'children' is already plural without an 's', so add apostrophe 's'!",
      "who": "apos"
     },
     {
      "id": "q3",
-     "start": 561.386,
-     "end": 565.93,
+     "start": 563.199,
+     "end": 567.743,
      "cap": "**Mr H:** What type of sentence is 'Although she was exhausted, Priya kept running'?",
      "who": "mrh"
     },
     {
      "id": "a3",
-     "start": 570.25,
-     "end": 573.941,
+     "start": 572.063,
+     "end": 575.754,
      "cap": "**Mei:** A **complex sentence**: a subordinate clause plus a main clause.",
      "who": "mei"
     },
     {
      "id": "q4",
-     "start": 574.261,
-     "end": 576.671,
+     "start": 576.074,
+     "end": 578.485,
      "cap": "**Mr H:** What must always come **before** a **colon**?",
      "who": "mrh"
     },
     {
      "id": "a4",
-     "start": 580.991,
-     "end": 585.322,
+     "start": 582.805,
+     "end": 587.135,
      "cap": "**Nib:** A **complete main clause** that could stand alone as a sentence.",
      "who": "nib"
     },
     {
      "id": "q5",
-     "start": 585.642,
-     "end": 589.247,
+     "start": 587.455,
+     "end": 591.061,
      "cap": "**Mr H:** In 'The dog wagged **its** tail', does **its** take an apostrophe?",
      "who": "mrh"
     },
     {
      "id": "a5",
-     "start": 593.567,
-     "end": 598.175,
+     "start": 595.381,
+     "end": 599.989,
      "cap": "**Kevin:** **No!** Possessive **its** never takes an apostrophe — **it's** only means 'it is' or 'it has'!",
      "who": "kevin"
     },
     {
      "id": "outro",
-     "start": 598.495,
-     "end": 606.431,
+     "start": 600.309,
+     "end": 608.245,
      "cap": "**Mr H:** Brilliant work all year, 8H. Now try the **Grammar, Punctuation & Vocabulary** quiz in your English Lab.",
      "who": "mrh"
     },
     {
      "id": "st1",
-     "start": 607.171,
-     "end": 611.417,
+     "start": 608.985,
+     "end": 613.23,
      "cap": "**Will:** All the school's a stage... and honestly? Not a bad cast.",
      "who": "will"
     },
     {
      "id": "st2",
-     "start": 612.037,
-     "end": 613.978,
+     "start": 613.85,
+     "end": 615.791,
      "cap": "**Mr H:** Kettle's on. Who wants tea?",
      "who": "mrh"
     }
    ]
   }
  ],
- "total": 616.478
+ "total": 618.291
 }

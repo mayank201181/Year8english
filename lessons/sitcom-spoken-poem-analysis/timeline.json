@@ -196,7 +196,7 @@
    "short": "Volta & shifts",
    "card": true,
    "start": 154.419,
-   "end": 243.713,
+   "end": 243.798,
    "lines": [
     {
      "id": "lib",
@@ -278,8 +278,8 @@
     {
      "id": "enjamb",
      "start": 235.529,
-     "end": 242.313,
-     "cap": "**Mei:** Then 'only the name' **enjambs** across the stanza break into wild flowers and birds! Two stars — no, three!",
+     "end": 242.398,
+     "cap": "**Mei:** Then 'only the name' **enjambs** across the stanza break into willows, willow-herb and grass! Two stars — no, three!",
      "who": "mei"
     }
    ]
@@ -289,90 +289,90 @@
    "title": "On the surface, but really",
    "short": "Thesis & cue card",
    "card": true,
-   "start": 243.713,
-   "end": 324.392,
+   "start": 243.798,
+   "end": 324.477,
    "lines": [
     {
      "id": "prep",
-     "start": 245.513,
-     "end": 249.31,
+     "start": 245.598,
+     "end": 249.395,
      "cap": "**Narrator:** Lunchtime. Coach Timer is drilling Mei's ten-minute prep routine.",
      "who": "narr"
     },
     {
      "id": "split",
-     "start": 249.88,
-     "end": 257.048,
+     "start": 249.965,
+     "end": 257.133,
      "cap": "**Timer:** Split your prep! Ten percent **gist**, forty percent **annotate**, thirty-five percent **cue card**, fifteen percent **whispered rehearsal**!",
      "who": "timer"
     },
     {
      "id": "whatth",
-     "start": 257.668,
-     "end": 263.983,
+     "start": 257.753,
+     "end": 264.068,
      "cap": "**Mr H:** Your first thirty seconds need a **thesis**: an arguable big idea that every point proves.",
      "who": "mrh"
     },
     {
      "id": "badth",
-     "start": 264.553,
-     "end": 269.523,
+     "start": 264.638,
+     "end": 269.609,
      "cap": "**Mei:** Like: 'Paul Laurence Dunbar's **Sympathy** is about a bird in a cage that wants to get out'?",
      "who": "mei"
     },
     {
      "id": "retell",
-     "start": 270.123,
-     "end": 275.606,
+     "start": 270.209,
+     "end": 275.691,
      "cap": "**Nib:** That merely **retells**, darling! Use the formula: '**On the surface... but really...**'",
      "who": "nib"
     },
     {
      "id": "dunbar",
-     "start": 276.206,
-     "end": 283.267,
+     "start": 276.291,
+     "end": 283.353,
      "cap": "**Will:** Listen to Dunbar: 'It is not a carol of joy or glee, / But a **prayer** that he sends from his heart's deep core.'",
      "who": "will"
     },
     {
      "id": "goodth",
-     "start": 283.887,
-     "end": 291.567,
+     "start": 283.973,
+     "end": 291.653,
      "cap": "**Mei:** **On the surface**, Sympathy describes a trapped bird, **but really** its prayer-like song explores human suffering and the ache for freedom!",
      "who": "mei"
     },
     {
      "id": "mnem",
-     "start": 292.207,
-     "end": 297.797,
+     "start": 292.293,
+     "end": 297.882,
      "cap": "**Mr H:** Now structure your four-minute talk: **Only Lazy Students Forget Proper Conclusions**.",
      "who": "mrh"
     },
     {
      "id": "olsfpc",
-     "start": 298.397,
-     "end": 305.138,
+     "start": 298.482,
+     "end": 305.223,
      "cap": "**Timer:** **Overview** thesis! **Language** point! **Structure** point! **Form** point! **Personal response**! **Conclusion** returning to your thesis!",
      "who": "timer"
     },
     {
      "id": "script",
-     "start": 305.758,
-     "end": 309.833,
+     "start": 305.843,
+     "end": 309.918,
      "cap": "**Mei:** I'll write out all five hundred and fifty words and read them super fast!",
      "who": "mei"
     },
     {
      "id": "no",
-     "start": 310.403,
-     "end": 315.352,
+     "start": 310.488,
+     "end": 315.437,
      "cap": "**Mike:** NO! Reading a full script makes you stare at your shoes in a flat robot voice! Use a **cue card**!",
      "who": "mike"
     },
     {
      "id": "card",
-     "start": 315.972,
-     "end": 323.012,
+     "start": 316.057,
+     "end": 323.097,
      "cap": "**Mr H:** Three columns on one small card: **Point**, **short Quote**, **Effect word**. Glance down, then talk to us.",
      "who": "mrh"
     }
@@ -383,90 +383,90 @@
    "title": "Sounding like a critic",
    "short": "Delivery & PEEL",
    "card": true,
-   "start": 324.392,
-   "end": 408.369,
+   "start": 324.477,
+   "end": 408.455,
    "lines": [
     {
      "id": "stage",
-     "start": 326.192,
-     "end": 330.075,
+     "start": 326.277,
+     "end": 330.16,
      "cap": "**Narrator:** Thursday afternoon. Mei steps back up to Mike on the hall stage.",
      "who": "narr"
     },
     {
      "id": "peep",
-     "start": 330.645,
-     "end": 337.151,
+     "start": 330.73,
+     "end": 337.237,
      "cap": "**Mike:** Remember **PEEP** up from your notes: **Pace, Eye contact, Emphasis, and Pauses**! Swap 'um' for a calm silent pause!",
      "who": "mike"
     },
     {
      "id": "sign",
-     "start": 337.771,
-     "end": 344.939,
+     "start": 337.857,
+     "end": 345.025,
      "cap": "**Mr H:** Guide the listener with **signposting**: 'My first point focuses on...', 'Moving on to structure...', 'To conclude...'",
      "who": "mrh"
     },
     {
      "id": "tent",
-     "start": 345.539,
-     "end": 352.238,
+     "start": 345.625,
+     "end": 352.323,
      "cap": "**Nib:** And use **tentative phrasing**: 'This **could suggest**', '**perhaps**'. It shows poems hold multiple meanings.",
      "who": "nib"
     },
     {
      "id": "over",
-     "start": 352.838,
-     "end": 356.785,
+     "start": 352.923,
+     "end": 356.87,
      "cap": "**Mei:** So: 'It could maybe perhaps possibly suggest the bird might sort of be sad'?",
      "who": "mei"
     },
     {
      "id": "hedge",
-     "start": 357.385,
-     "end": 364.489,
+     "start": 357.47,
+     "end": 364.574,
      "cap": "**Mr H:** One hedge is thoughtful; five is soup. Be tentative about interpretation, **confident** with evidence.",
      "who": "mrh"
     },
     {
      "id": "quote",
-     "start": 365.089,
-     "end": 371.638,
+     "start": 365.174,
+     "end": 371.723,
      "cap": "**Will:** Never say 'quote, unquote'! Slow down slightly and lift your voice so we **hear** the quotation marks!",
      "who": "will"
     },
     {
      "id": "p",
-     "start": 372.238,
-     "end": 380.067,
+     "start": 372.323,
+     "end": 380.153,
      "cap": "**Mei:** Watch me climb the ladder on Adlestrop! **Point**: Moving to structure, the final stanza shifts from silence to vast song.",
      "who": "mei"
     },
     {
      "id": "e",
-     "start": 380.637,
-     "end": 387.379,
+     "start": 380.723,
+     "end": 387.464,
      "cap": "**Mei:** **Evidence**: One blackbird sings, then '**Farther and farther**, all the birds / Of Oxfordshire and Gloucestershire.'",
      "who": "mei"
     },
     {
      "id": "ex",
-     "start": 387.979,
-     "end": 394.123,
+     "start": 388.064,
+     "end": 394.208,
      "cap": "**Mei:** **Explain**: Repeating 'farther' and rolling out those long county names makes the birdsong **ripple outwards**.",
      "who": "mei"
     },
     {
      "id": "l",
-     "start": 394.723,
-     "end": 403.128,
+     "start": 394.808,
+     "end": 403.213,
      "cap": "**Mei:** **Link**: **Evaluating** this alongside 1914 context, perhaps that ordinary minute feels like a last glimpse of peaceful England.",
      "who": "mei"
     },
     {
      "id": "happy",
-     "start": 403.748,
-     "end": 406.969,
+     "start": 403.833,
+     "end": 407.055,
      "cap": "**Mike:** Not one 'um'! Eye contact! Embedded quote! I didn't squeak once!",
      "who": "mike"
     }
@@ -477,83 +477,83 @@
    "title": "Follow-up questions without panic",
    "short": "Q&A & criteria",
    "card": true,
-   "start": 408.369,
-   "end": 479.709,
+   "start": 408.455,
+   "end": 479.794,
    "lines": [
     {
      "id": "clock",
-     "start": 410.169,
-     "end": 413.305,
+     "start": 410.255,
+     "end": 413.391,
      "cap": "**Timer:** Four minutes on the dot! Now: **teacher follow-up questions**!",
      "who": "timer"
     },
     {
      "id": "ask",
-     "start": 413.905,
-     "end": 420.561,
+     "start": 413.991,
+     "end": 420.647,
      "cap": "**Mr H:** Mei. You argued Dunbar's Sympathy is about pain. Could someone argue the ending is actually **hopeful**?",
      "who": "mrh"
     },
     {
      "id": "uhoh",
-     "start": 421.201,
-     "end": 424.828,
+     "start": 421.287,
+     "end": 424.913,
      "cap": "**Kevin:** He challenged her! Abort! Breathe into the bag! Say 'I don't know' and run!",
      "who": "kevin"
     },
     {
      "id": "notrap",
-     "start": 425.428,
-     "end": 431.593,
+     "start": 425.513,
+     "end": 431.679,
      "cap": "**Mr H:** A follow-up question isn't a trap — it's a chance to lift your mark by **thinking on your feet**.",
      "who": "mrh"
     },
     {
      "id": "pace",
-     "start": 432.193,
-     "end": 436.887,
+     "start": 432.279,
+     "end": 436.972,
      "cap": "**Timer:** Use **PACE**: **Pause**, **Answer directly**, **Cite the poem**, **Extend or Evaluate**!",
      "who": "timer"
     },
     {
      "id": "pause",
-     "start": 437.487,
-     "end": 441.071,
+     "start": 437.572,
+     "end": 441.156,
      "cap": "**Mei:** That's an interesting question — let me look at the last stanza again.",
      "who": "mei"
     },
     {
      "id": "ans",
-     "start": 441.741,
-     "end": 448.354,
+     "start": 441.826,
+     "end": 448.439,
      "cap": "**Mei:** I can see a hopeful reading, because the bird flings a '**plea, that upward to Heaven**' reaches — he hasn't given up.",
      "who": "mei"
     },
     {
      "id": "weigh",
-     "start": 448.974,
-     "end": 455.993,
+     "start": 449.059,
+     "end": 456.078,
      "cap": "**Mei:** **However**, his wing is still '**bruised**' and the cage never opens, so I think the hope is real, yet painful and fragile.",
      "who": "mei"
     },
     {
      "id": "crit",
-     "start": 456.633,
-     "end": 464.846,
+     "start": 456.718,
+     "end": 464.931,
      "cap": "**Nib:** Magnificent! Five mark-scheme pillars: **Understanding, Analysis, Terminology, Personal response, and Delivery**.",
      "who": "nib"
     },
     {
      "id": "pers",
-     "start": 465.466,
-     "end": 472.997,
+     "start": 465.551,
+     "end": 473.082,
      "cap": "**Will:** And for **personal response**, never just say 'I liked it'! Name a line that lingered — like Dickinson's '**It asked a crumb - of me.**'",
      "who": "will"
     },
     {
      "id": "sigh",
-     "start": 473.637,
-     "end": 478.309,
+     "start": 473.722,
+     "end": 478.394,
      "cap": "**Mr H:** You paused, went back to the text, and weighed two readings. Top marks.",
      "who": "mrh"
     }
@@ -564,90 +564,90 @@
    "title": "Save yourself some marks",
    "short": "Exam traps",
    "card": true,
-   "start": 479.709,
-   "end": 551.406,
+   "start": 479.794,
+   "end": 551.491,
    "lines": [
     {
      "id": "intro",
-     "start": 481.509,
-     "end": 485.562,
+     "start": 481.594,
+     "end": 485.647,
      "cap": "**Narrator:** Before the next speaker enters the hall, the cast would like to save you some marks.",
      "who": "narr"
     },
     {
      "id": "h1",
-     "start": 486.162,
-     "end": 493.202,
+     "start": 486.247,
+     "end": 493.287,
      "cap": "**Mei:** Memory hooks! **TSST** on Read One; **Only Lazy Students Forget Proper Conclusions** to structure your talk.",
      "who": "mei"
     },
     {
      "id": "h2",
-     "start": 493.822,
-     "end": 498.835,
+     "start": 493.907,
+     "end": 498.921,
      "cap": "**Mike:** **PEEP** up from your cue card for delivery, and **PACE** for follow-up questions!",
      "who": "mike"
     },
     {
      "id": "t1",
-     "start": 499.435,
-     "end": 506.433,
+     "start": 499.521,
+     "end": 506.518,
      "cap": "**Mr H:** One. Don't **retell** the poem stanza by stanza. Open with an '**On the surface... but really...**' thesis.",
      "who": "mrh"
     },
     {
      "id": "t2",
-     "start": 507.033,
-     "end": 513.859,
+     "start": 507.118,
+     "end": 513.945,
      "cap": "**Nib:** Two. Never **feature-spot** ten techniques. Explore **three rich moments** with connotations and effects.",
      "who": "nib"
     },
     {
      "id": "t3",
-     "start": 514.459,
-     "end": 519.089,
+     "start": 514.545,
+     "end": 519.174,
      "cap": "**Mike:** Three. Don't read a **full script** to your shoes! Speak from keyword notes and swap 'um' for silence.",
      "who": "mike"
     },
     {
      "id": "t4",
-     "start": 519.689,
-     "end": 525.193,
+     "start": 519.774,
+     "end": 525.278,
      "cap": "**Will:** Four. Don't confuse the **speaker** with the **poet**, and never ignore the **volta** or the ending!",
      "who": "will"
     },
     {
      "id": "t5",
-     "start": 525.793,
-     "end": 531.19,
+     "start": 525.878,
+     "end": 531.275,
      "cap": "**Kevin:** Five. Keep quotations **short and embedded** — voice them by slowing down, never 'quote unquote'!",
      "who": "kevin"
     },
     {
      "id": "t6",
-     "start": 531.79,
-     "end": 536.654,
+     "start": 531.875,
+     "end": 536.739,
      "cap": "**Timer:** Six. At a follow-up question, never say 'I don't know' and stop — **pause** and check the poem!",
      "who": "timer"
     },
     {
      "id": "rev",
-     "start": 537.324,
-     "end": 544.023,
+     "start": 537.409,
+     "end": 544.108,
      "cap": "**Mei:** Unseen spoken analysis: **four and a half stars**! Mike didn't faint, and I sounded like an actual critic.",
      "who": "mei"
     },
     {
      "id": "half",
-     "start": 544.663,
-     "end": 546.945,
+     "start": 544.748,
+     "end": 547.031,
      "cap": "**Will:** Where is the other half-star?!",
      "who": "will"
     },
     {
      "id": "ten",
-     "start": 547.515,
-     "end": 549.606,
+     "start": 547.601,
+     "end": 549.691,
      "cap": "**Mei:** Ten minutes prep is stressful, lah.",
      "who": "mei"
     }
@@ -658,109 +658,109 @@
    "title": "Quick-fire quiz",
    "short": "Quiz",
    "card": true,
-   "start": 551.406,
-   "end": 639.967,
+   "start": 551.491,
+   "end": 640.053,
    "lines": [
     {
      "id": "intro",
-     "start": 553.206,
-     "end": 557.345,
+     "start": 553.291,
+     "end": 557.43,
      "cap": "**Mr H:** Quick-fire quiz! Say each answer out loud before it appears.",
      "who": "mrh"
     },
     {
      "id": "q1",
-     "start": 557.965,
-     "end": 563.063,
+     "start": 558.05,
+     "end": 563.149,
      "cap": "**Mr H:** What does **TSST** stand for on your first read of an unseen poem?",
      "who": "mrh"
     },
     {
      "id": "a1",
-     "start": 567.383,
-     "end": 569.965,
+     "start": 567.469,
+     "end": 570.05,
      "cap": "**Mei:** **Title, Speaker, Situation, and Tone**.",
      "who": "mei"
     },
     {
      "id": "q2",
-     "start": 570.285,
-     "end": 574.722,
+     "start": 570.37,
+     "end": 574.807,
      "cap": "**Mr H:** What is the Italian term for the **turning point** or shift in a poem?",
      "who": "mrh"
     },
     {
      "id": "a2",
-     "start": 579.042,
-     "end": 582.711,
+     "start": 579.127,
+     "end": 582.797,
      "cap": "**Will:** The **volta**! Look for turn words like 'yet' or 'but'.",
      "who": "will"
     },
     {
      "id": "q3",
-     "start": 583.031,
-     "end": 588.258,
+     "start": 583.117,
+     "end": 588.343,
      "cap": "**Mr H:** Complete the thesis formula: '**On the surface** the poem describes..., **but**...'",
      "who": "mrh"
     },
     {
      "id": "a3",
-     "start": 592.578,
-     "end": 597.485,
+     "start": 592.663,
+     "end": 597.57,
      "cap": "**Nib:** '...**but really** it explores...' — moving from literal gist to deeper meaning.",
      "who": "nib"
     },
     {
      "id": "q4",
-     "start": 597.805,
-     "end": 602.946,
+     "start": 597.89,
+     "end": 603.031,
      "cap": "**Mr H:** Should you bring a **word-for-word script** or a **brief cue card** to a spoken analysis?",
      "who": "mrh"
     },
     {
      "id": "a4",
-     "start": 607.266,
-     "end": 610.871,
+     "start": 607.351,
+     "end": 610.957,
      "cap": "**Mike:** A **brief cue card** of keywords and short quotes — so you look up and talk!",
      "who": "mike"
     },
     {
      "id": "q5",
-     "start": 611.191,
-     "end": 615.394,
+     "start": 611.277,
+     "end": 615.479,
      "cap": "**Mr H:** What four steps help you handle a follow-up question: **PACE**?",
      "who": "mrh"
     },
     {
      "id": "a5",
-     "start": 619.714,
-     "end": 623.682,
+     "start": 619.799,
+     "end": 623.767,
      "cap": "**Timer:** **Pause, Answer directly, Cite the poem, and Extend or Evaluate**!",
      "who": "timer"
     },
     {
      "id": "outro",
-     "start": 624.002,
-     "end": 630.637,
+     "start": 624.087,
+     "end": 630.722,
      "cap": "**Mr H:** Brilliant work. Now try the **Unseen Poems & Spoken Analysis** quiz in your English Lab.",
      "who": "mrh"
     },
     {
      "id": "st1",
-     "start": 631.357,
-     "end": 634.941,
+     "start": 631.442,
+     "end": 635.026,
      "cap": "**Will:** Mike! Ready for my four-hour Hamlet soliloquy?!",
      "who": "will"
     },
     {
      "id": "st2",
-     "start": 635.541,
-     "end": 637.567,
+     "start": 635.626,
+     "end": 637.653,
      "cap": "**Mike:** Unplugging myself now. Goodbye.",
      "who": "mike"
     }
    ]
   }
  ],
- "total": 639.967
+ "total": 640.053
 }

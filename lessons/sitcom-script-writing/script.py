@@ -107,7 +107,7 @@ CHAPTERS = [
             L("want", "clapper", "Boring! **Conflict** is the engine of drama: a **want** plus an **obstacle**, either **external** between characters or **internal** inside one mind!", 0.28),
             L("fine", "mei", "So if a character is hurt, she says, 'I am deeply hurt by your betrayal'?", 0.28),
             L("ice", "brack", "Never! Real people say 'Fine.' What lies underneath is **subtext** — the hidden nine-tenths of the iceberg!", 0.28),
-            L("amen", "will", "When the Nurse tells Juliet to marry Paris or 'beshrew' her soul, Juliet answers one word: '**Amen!**' Polite on top; a secret curse underneath!", 0.3),
+            L("amen", "will", "When the Nurse swears her advice to marry Paris comes from her heart and soul, 'else beshrew them both', Juliet answers one word: '**Amen!**' Polite on top; a secret curse underneath!", 0.3),
             L("irony", "nib", "Add **dramatic irony**: when the **audience knows** about Juliet's sleeping potion, 'Your mother will weep' breaks our hearts.", 0.28),
             L("late", "clapper", "Now shape the journey: **arrive late, leave early**! Start right near the conflict, and cut out before the tension drains.", 0.28),
             L("arc", "mrh", "Climb from **set-up** to **complication**, **escalation**, and a **turning point** where power shifts.", 0.25),

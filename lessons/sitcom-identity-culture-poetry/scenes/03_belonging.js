@@ -11,7 +11,7 @@ scene('belonging', S => {
   const mei = d.who('mei'), nib = d.who('nib'), lexi = d.who('lexi'), suit = d.who('suitcase');
 
   const cDisp = engCard(d.fg, '• **Displacement** = feeling uprooted & out of place\n• **Belonging** = feeling accepted & at home', { w: 660, size: 30, stroke: ENG.violet, boldFill: '#FFE45C' });
-  const cIsl = engCard(d.fg, 'Grace Nichols (*Island Man*):\n• Dream: **"the sound of the sea"** · **"emerald island"**\n• Waking: **"grey metallic"** traffic · **"Another London day"**\n• Unpunctuated drifting lines mirror waves & half-waking', { w: 710, size: 26, stroke: '#56D69B', boldFill: '#FFE45C' });
+  const cIsl = engCard(d.fg, 'Grace Nichols (*Island Man*):\n• Dream: **"the sound of blue surf"** · **"emerald island"**\n• Waking: **"grey metallic"** traffic · **"Another London day"**\n• Unpunctuated drifting lines mirror waves & half-waking', { w: 710, size: 26, stroke: '#56D69B', boldFill: '#FFE45C' });
   const cHurr = pill('Hurricane Hits England: "the earth is the earth is the earth"', { size: 27, stroke: '#5AB4E0', color: '#BDE7FF' });
   const qLaz = engQuote(d.fg, { text: 'Give me your tired, your poor, / Your huddled masses yearning to breathe free,', who: 'Emma Lazarus', where: 'The New Colossus (1883, Statue of Liberty)', w: 720, size: 36, hl: ['huddled', 'free'] });
   const tTck = engTech(d.fg, 'THIRD CULTURE KID', { kind: 'context', def: "growing up outside your parents' home culture" });

@@ -65,7 +65,7 @@ CHAPTERS = [
     {
         "id": "words", "title": "Word classes, roots and RAVEN", "short": "Words & roots",
         "lines": [
-            L("jab", "mrh", "Lewis Carroll wrote: ''Twas brillig, and the **slithy toves** did **gyre** in the wabe.' Nonsense words — yet you know their **word classes**.", 0.32),
+            L("jab", "mrh", "Lewis Carroll wrote: ''Twas brillig, and the **slithy toves** did **gyre** and gimble in the wabe.' Nonsense words — yet you know their **word classes**.", 0.32),
             L("pos", "mei", "Because of their **jobs**! '**Toves**' follows 'the', so it's a **noun**; '**slithy**' describes it — **adjective**; '**gyre**' follows 'did' — **verb**!", 0.32),
             L("nouns", "nib", "Know all eight! **Nouns** include **proper** capitals like Singapore and **abstract nouns** for untouchable ideas like courage.", 0.3),
             L("verbs", "mrh", "**Verbs** include **modals** of possibility and obligation: **can, could, might, must, should**.", 0.28),
@@ -100,10 +100,10 @@ CHAPTERS = [
             L("fixsemi", "semi", "Fix two: use a **semicolon** to balance two closely linked clauses: 'The match was cancelled**;** it had rained all night.' Venetian printer Aldus Manutius invented me in the **1490s**.", 0.35,
               say="Fix two: use a semicolon to balance two closely linked clauses: The match was cancelled; it had rained all night. Venetian printer Aldus Manutius invented me in the fourteen nineties."),
             L("fixconj", "mrh", "Fix three: add a conjunction like '**because**'. And watch the biggest exam trap: '**however**' and '**therefore**' are **adverbs**, NOT conjunctions!", 0.32),
-            L("how", "semi", "Never write ', however,'. Put **me** or Full Stop in front: 'I was tired**; however,** I kept going.'", 0.3),
+            L("how", "semi", "Never join two sentences with ', however,'. Put **me** or Full Stop in front: 'I was tired**; however,** I kept going.'", 0.3),
             L("dickens", "will", "Charles Dickens spliced on purpose in **A Tale of Two Cities** — 'It was the best of times, it was the worst of times' — for breathless antithesis. Do **not** try that in an essay.", 0.35),
-            L("oxford", "kevin", "Use me for **lists** — a missing Oxford comma cost a dairy company **five million dollars** in **2017**! — and around removable **non-defining** clauses!", 0.32,
-              say="Use me for lists — a missing Oxford comma cost a dairy company five million dollars in twenty seventeen! — and around removable non-defining clauses!"),
+            L("oxford", "kevin", "Use me for **lists** — a missing Oxford comma cost a dairy company **five million dollars** in **2018**! — and around removable **non-defining** clauses!", 0.32,
+              say="Use me for lists — a missing Oxford comma cost a dairy company five million dollars in twenty eighteen! — and around removable non-defining clauses!"),
             L("colon", "nib", "A **colon** needs a **complete main clause** before it, then points like a drumroll to a list, explanation or reveal: 'The plan was simple**:** wait, slip past, and run.'", 0.35),
             L("dash", "mrh", "**Dashes** add a dramatic twist; **brackets** whisper a quiet aside; and a shorter **hyphen** joins words like '**well-known**'.", 0.45),
         ],

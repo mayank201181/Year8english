@@ -1,7 +1,7 @@
 """ALL THE SCHOOL'S A STAGE, episode 15 ("Climbing the PEEL Ladder"):
 Teaches Analytical Writing (lib/topics/analytical-writing.ts).
 
-Mei drops a sixteen-word Romeo and Juliet quote onto the floor of her essay as its own sentence,
+Mei drops a seventeen-word Romeo and Juliet quote onto the floor of her essay as its own sentence,
 causing Quotey (a glamorous pair of golden quotation marks) to crash onto the tiles in outrage,
 while Zoom (a jeweller's loupe) inspects her zero-analysis 'This shows he loves her'. With Mr H,
 Will, Nib and Kevin, Mei learns the four levels from retelling to perceptive analysis, arguable
@@ -50,7 +50,7 @@ CHAPTERS = [
             L("crash", "quotey", "OW! My serifs! You just **dropped** me onto the floor with no sentence holding me up!", 0.35),
             L("who", "mei", "Did... did my quotation marks just yell at me?", 0.25),
             L("iam", "quotey", "Quotey! Golden quotation marks! I am meant to be **woven into grammar**, not dumped between full stops like abandoned luggage!", 0.32),
-            L("loupe", "zoom", "Zoom. Jeweller's loupe. Worse: you copied sixteen words of Will's poetry and explained **none** of them.", 0.3),
+            L("loupe", "zoom", "Zoom. Jeweller's loupe. Worse: you copied seventeen words of Will's poetry and explained **none** of them.", 0.3),
             L("mrh", "mrh", "Retelling the plot, a **dropped quotation**, and 'this shows'. Level one, Mei.", 0.3),
             L("will", "will", "I wrote the greatest metaphor in Christendom, and she gave essay writing **one star**.", 0.32),
             L("conf", "mei", "I proved he loved her! What else do they want from me?!", 0.28),
@@ -150,7 +150,7 @@ CHAPTERS = [
             L("t4", "zoom", "Four. Swap tired 'shows' for precise **analytical verbs** — **suggests, implies, conveys, exposes** — and zoom in on **connotations**.", 0.3),
             L("t5", "will", "Five. Use '**perhaps**' and '**alternatively**' for second readings, and **integrate** context into the words — don't bolt on my birthday.", 0.32),
             L("t6", "kevin", "Six. Compare two texts **together** in each paragraph using **whereas**, **in contrast** and **similarly**!", 0.3),
-            L("rev", "mei", "Analytical Writing: **four stars**. Unpacking one word is way faster than copying sixteen.", 0.32),
+            L("rev", "mei", "Analytical Writing: **four stars**. Unpacking one word is way faster than copying seventeen.", 0.32),
             L("four", "quotey", "Four stars?! After I taught you square brackets?!", 0.28),
             L("hand", "mei", "My hand still hurts from PEEL rung three.", 0.9),
         ],
