@@ -1989,7 +1989,7 @@ export const poetryToolkit: Topic = {
               "Each stanza rhymes ABABCC (cloud / hills / crowd / daffodils / trees / breeze), ending in a rhyming couplet. The metre is iambic tetrameter: four da-DUM feet per line, as in 'i WAN-dered LONE-ly AS a CLOUD'.",
             markScheme: [
               { point: "Identifies the rhyme scheme ABABCC", keywords: ["ababcc", "abab cc", "rhyming couplet", "couplet"] },
-              { point: "Identifies iambic tetrameter", keywords: ["iambic tetrameter", "tetrameter", "four feet", "iambic", "eight syllables"] },
+              { point: "Identifies iambic tetrameter", keywords: ["iambic tetrameter", "tetrameter", "four feet", "eight syllables"] },
             ],
             commonError: "Writing 'iambic pentameter' automatically; these lines have eight syllables, not ten.",
             guideRef: "rhyme",

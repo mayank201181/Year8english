@@ -240,7 +240,7 @@ export const publicSpeakingExtraMcqPapers: Paper<MCQ>[] = [
         answerIndex: 2,
         hint: "Notice how Elizabeth responds to her advisers' warning about treachery, and feel the punch of three short words after a long clause.",
         explanation:
-          "After a long, cautious sentence describing her advisers' fears, the punchy three-word declarative 'Let tyrants fear.' contrasts Elizabeth with hated despots: she has nothing to fear because she trusts her people's loyalty, boosting her ethos. A common misreading is taking 'Let tyrants fear' as a threat aimed at her own troops.",
+          "After a long, cautious sentence describing her advisers' fears, the punchy three-word sentence 'Let tyrants fear.' contrasts Elizabeth with hated despots: she has nothing to fear because she trusts her people's loyalty, boosting her ethos. A common misreading is taking 'Let tyrants fear' as a threat aimed at her own troops.",
         guideRef: "rallying-speeches",
       },
       {
@@ -254,9 +254,9 @@ export const publicSpeakingExtraMcqPapers: Paper<MCQ>[] = [
           "It turns the solemn memorial service into a lighthearted personal anecdote about Lincoln's presidency",
         ],
         answerIndex: 1,
-        hint: "Think about how linking the nation's founding, its current crisis and its future mission changes the scale of a funeral speech.",
+        hint: "Think about how linking the nation's founding, its current crisis and its future mission changes the scale of a memorial speech.",
         explanation:
-          "Moving smoothly from past (1776) to present (the Civil War) to future ('a new birth of freedom') lifts the ceremony beyond grief and turns a funeral into a national mission statement with a sense of destiny. A common trap is assuming a memorial speech only looks backward at the past.",
+          "Moving smoothly from past (1776) to present (the Civil War) to future ('a new birth of freedom') lifts the ceremony beyond grief and turns a cemetery dedication into a national mission statement with a sense of destiny. A common trap is assuming a memorial speech only looks backward at the past.",
         guideRef: "gettysburg-and-modern-voices",
       },
       {
