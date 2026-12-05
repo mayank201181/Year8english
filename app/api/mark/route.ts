@@ -11,6 +11,7 @@ import {
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
+export const maxDuration = 60;
 
 const MODEL = process.env.AI_MARK_MODEL || "claude-sonnet-5-5";
 const PER_IP_DAILY_LIMIT = 60;
@@ -136,10 +137,11 @@ export async function POST(req: Request) {
 
   try {
     const client = new Anthropic();
+    const isClaude5 = /\bclaude-[a-z]+-[5-9]\b/.test(MODEL);
     const msg = await client.messages.create({
       model: MODEL,
       max_tokens: 1000,
-      temperature: 0,
+      ...(isClaude5 ? { output_config: { effort: "low" as const } } : { temperature: 0 }),
       system: SYSTEM,
       messages: [{ role: "user", content: userPrompt }],
     });
@@ -152,6 +154,7 @@ export async function POST(req: Request) {
 
     const validated = validateAiMarkResponse(text, markScheme, marks);
     if (!validated) {
+      console.error("AI mark parse failed", { model: MODEL, preview: text.slice(0, 300) });
       return NextResponse.json(
         { error: "Could not parse AI marking result.", code: "failed" },
         { status: 502 },
@@ -161,10 +164,16 @@ export async function POST(req: Request) {
     return NextResponse.json(validated);
   } catch (e) {
     if (e instanceof Anthropic.RateLimitError) {
+      console.error("AI mark rate limited", { model: MODEL, message: e.message });
       return NextResponse.json(
         { error: "AI marker is busy right now.", code: "rate_limited" },
         { status: 429 },
       );
+    }
+    if (e instanceof Anthropic.APIError) {
+      console.error("AI mark API error", { model: MODEL, status: e.status, message: e.message });
+    } else {
+      console.error("AI mark unexpected error", e);
     }
     return NextResponse.json(
       { error: "AI marking failed temporarily.", code: "failed" },
