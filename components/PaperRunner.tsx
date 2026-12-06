@@ -7,9 +7,11 @@ import { useStore, type AttemptState } from "@/lib/store";
 import { scoreSelfAssessment, claimAssessment } from "@/lib/selfAssessment";
 import { MAX_STUDENT_ANSWER_CHARS, requestAiMark, type AiMarkResult } from "@/lib/aiMark";
 import { optionOrder } from "@/lib/optionOrder";
+import { shouldHideVoiceAnswer } from "@/lib/useSpeechToText";
 import { MarkdownLite } from "./MarkdownLite";
 import { AskAI } from "./AskAI";
 import { ExtractBox, PassageBox } from "./EnglishBlocks";
+import { VoiceAnswerButton } from "./VoiceAnswerButton";
 
 type Props = {
   storageKey: string;
@@ -636,6 +638,15 @@ function QaBody({
           placeholder="Write your answer here…"
           className="w-full rounded-xl border border-slate-300 bg-slate-50 p-3 text-slate-800 outline-none focus:border-indigo-400 focus:ring-2 focus:ring-indigo-100 disabled:opacity-75"
         />
+        {!checked && (
+          <VoiceAnswerButton
+            value={draft}
+            onText={onChange}
+            disabled={marking}
+            hidden={shouldHideVoiceAnswer(qa, "english")}
+            resetKey={qa.id}
+          />
+        )}
         {!checked && draft.length > 0 && (
           <p
             role={draft.length > MAX_STUDENT_ANSWER_CHARS ? "alert" : undefined}
